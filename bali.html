@@ -21,11 +21,11 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.7;
     }
 
     .container {
-      max-width: 880px;
+      max-width: 860px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -98,7 +98,7 @@
     }
 
     h1 {
-      font-size: clamp(1.9rem, 4.5vw, 2.7rem);
+      font-size: clamp(2rem, 5vw, 2.8rem);
       line-height: 1.15;
       letter-spacing: -0.03em;
       margin-bottom: 12px;
@@ -116,7 +116,7 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 22px;
-      margin: 24px 0;
+      margin: 24px 0 8px;
     }
 
     .toc-title {
@@ -131,7 +131,7 @@
     .toc-main {
       list-style: none;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 14px 20px;
     }
 
@@ -167,26 +167,34 @@
     }
 
     .guide-section {
-      padding: 30px 0;
+      padding: 36px 0;
       border-bottom: 1px solid var(--border);
     }
 
+    /* Títulos principales de sección más grandes */
     h2 {
-      font-size: 1.45rem;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
-
-    h3 {
-      font-size: 1.2rem;
-      margin: 24px 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
+      font-size: clamp(1.65rem, 3.5vw, 2.05rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
       color: var(--text);
     }
 
+    /* Títulos de subzona bien diferenciados del resto */
+    .zone-heading {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+      margin: 34px 0 18px;
+      letter-spacing: -0.015em;
+    }
+
     p {
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       color: var(--text);
     }
 
@@ -200,47 +208,68 @@
     }
 
     li {
-      margin-bottom: 6px;
+      margin-bottom: 7px;
     }
 
-    .spot-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 20px;
-      margin-bottom: 16px;
+    /* Lugar en formato fluido sin caja de tarjeta */
+    .spot-entry {
+      padding: 24px 0;
+      border-bottom: 1px dashed var(--border);
     }
 
-    .spot-title {
-      font-size: 1.1rem;
+    .spot-entry:last-child {
+      border-bottom: none;
+    }
+
+    .spot-name {
+      font-size: 1.24rem;
       font-weight: 800;
-      margin-bottom: 10px;
+      letter-spacing: -0.015em;
+      margin-bottom: 8px;
       color: var(--text);
     }
 
-    .spot-meta {
-      list-style: none;
-      padding-left: 0;
-      margin-bottom: 10px;
+    .spot-summary {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 14px;
     }
 
-    .spot-meta li {
-      margin-bottom: 7px;
-      font-size: 0.95rem;
+    .spot-photo-slot {
+      width: 100%;
+      max-width: 520px;
+      aspect-ratio: 4 / 5;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #ece8e0;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
     }
 
-    .spot-label {
-      font-weight: 700;
-      color: var(--accent);
+    .spot-photo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .spot-block-label {
+      font-weight: 800;
+      color: var(--text);
     }
 
     .map-link {
       display: inline-block;
-      font-size: 0.88rem;
+      font-size: 0.94rem;
       font-weight: 700;
       color: var(--accent);
       text-decoration: none;
-      margin-top: 4px;
+      margin-top: 6px;
     }
 
     .callout {
@@ -278,7 +307,7 @@
         <a href="index.html">Inicio</a> / <a href="index.html#asia">Asia</a> / Bali y alrededores
       </div>
       <h1>Guía práctica de Bali y Nusa Penida</h1>
-      <p class="lead">Cómo organizar el viaje por libre, repartir bases sin ir a las carreras y qué ver en Bali y Nusa Penida con contexto, funcionamiento, curiosidades y ubicación.</p>
+      <p class="lead">Cómo organizar el viaje por libre, repartir bases sin ir a las carreras y qué ver en Bali y Nusa Penida contado desde nuestra experiencia.</p>
 
       <!-- ÍNDICE DESGLOSADO -->
       <nav class="toc" aria-label="Contenido de la guía">
@@ -326,237 +355,217 @@
 
     <section id="zonas" class="guide-section">
       <h2>2. Qué ver y hacer por zonas</h2>
-      <p class="muted-p">Cada ficha reúne historia, funcionamiento práctico, curiosidades y ubicación para planificar por libre.</p>
+      <p class="muted-p">Te cuento cada sitio tal y como lo vivimos y lo que conviene saber para organizarlo sin vueltas.</p>
 
       <!-- UBUD Y CENTRO -->
-      <h3 id="zona-ubud">Ubud y centro de Bali</h3>
+      <h3 id="zona-ubud" class="zone-heading">Ubud y centro de Bali</h3>
 
-      <article class="spot-card">
-        <div class="spot-title">Campuhan Ridge Walk</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Camino tradicional sobre la cresta entre dos ramales del río Wos, usado históricamente como paso de conexión y sendero de peregrinación y paseo en las inmediaciones de Ubud.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Es un recorrido a pie de ida y vuelta sobre un lomo despejado de vegetación; no requiere entrada compleja, pero apenas tiene sombra en las horas centrales.</li>
-          <li><span class="spot-label">Curiosidades:</span> El nombre «Campuhan» hace referencia a la confluencia de cursos de agua, y el contraste entre el perfil despejado de la loma y las palmeras a ambos lados es muy fotogénico al amanecer y al atardecer.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Bangkiang Sidem, Kelusa, Kec. Payangan, Gianyar, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Campuhan Ridge Walk</div>
+        <p class="spot-summary">Un paseo tranquilo sobre una loma abierta rodeada de vegetación tropical a las afueras del centro de Ubud, perfecto para estirarse y cambiar de chip.</p>
+        <div class="spot-photo-slot">Foto de Campuhan Ridge Walk (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Este sendero sigue la cresta natural entre dos brazos del río Wos y durante generaciones ha sido un paso sencillo de conexión y paseo en el entorno de Ubud.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> El nombre «Campuhan» viene de la unión de cursos de agua y lo que más llama la atención es ir caminando por un lomo despejado rodeado de palmeras y selva a ambos lados.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Es un recorrido a pie de ida y vuelta sin complicaciones de entrada; no hay apenas sombra en el tramo más alto, así que te compensa ir temprano o al caer la tarde para no comerte el sol de mediodía.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Campuhan+Ridge+Walk+Ubud+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Pura Dalem Ubud y Puri Agung Ubud (Ubud Palace)</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Puri Agung Ubud es la residencia histórica de la familia real de Ubud, vinculada al poder tradicional y cultural de la zona; Pura Dalem Ubud forma parte del entramado de templos comunitarios ligados al ciclo vital y ritual balinés.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se recorren a pie en el centro de Ubud, respetando la vestimenta adecuada en zonas de culto y comprobando horarios de apertura y espectáculos tradicionales si se visita por la tarde/noche.</li>
-          <li><span class="spot-label">Curiosidades:</span> La arquitectura balinesa combina piedra volcánica tallada con motivos mitológicos y patios escalonados que reflejan la jerarquía y cosmología hindú-balinesa.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Raya Ubud No.8, Ubud, Gianyar, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Pura Dalem Ubud y Puri Agung Ubud (Ubud Palace)</div>
+        <p class="spot-summary">Dos paradas muy a mano en el centro de Ubud para tomarle el pulso a la historia local, la arquitectura tradicional y el lado más ceremonial del pueblo.</p>
+        <div class="spot-photo-slot">Foto de Ubud Palace y Pura Dalem Ubud (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Puri Agung Ubud es el antiguo palacio de la familia real de Ubud, clave en la historia política y artística de la zona, mientras que Pura Dalem se integra en la red de templos tradicionales vinculados al ciclo vital balinés.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Solo con fijarte en las tallas de piedra volcánica, los patios escalonados y los detalles dorados ya notas cuánto peso tiene la estética y la tradición en el día a día de Ubud.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Se encajan muy fácil andando por el centro; revisa horarios de apertura y, si te interesa ver danza tradicional por la tarde/noche, consulta con antelación qué días hay función.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ubud+Palace+Puri+Agung+Ubud+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Pura Taman Saraswati</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Templo consagrado a Saraswati, deidad hindú de la sabiduría, las artes y la literatura, levantado en el corazón de Ubud con un diseño de jardín acuático.</li>
-          <li><span class="spot-label">Cómo funciona:</span> El acceso peatonal atraviesa un estanque rectangular flanqueado por flores de loto hasta el patio del templo; por las noches suele acoger actuaciones de danza tradicional balinesa.</li>
-          <li><span class="spot-label">Curiosidades:</span> Es uno de los templos urbanos más reconocibles de Ubud por la simetría de su estanque y la talla detallada de sus puertas y relieves.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Kajeng No.24, Ubud, Gianyar, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Pura Taman Saraswati</div>
+        <p class="spot-summary">Uno de los templos más bonitos y fotogénicos del centro de Ubud, con un estanque lleno de lotos justo delante de su entrada.</p>
+        <div class="spot-photo-slot">Foto de Pura Taman Saraswati (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Está dedicado a Saraswati, la deidad hindú vinculada al conocimiento, las artes y las letras, muy querida en una zona tan artística como Ubud.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> El pasillo central cruzando el estanque de flores de loto hace que la estampa sea muy distinta a la de otros templos más recogidos.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> El acceso es rápido y céntrico; respeta las normas de vestimenta si entras al recinto y ten en cuenta que por las noches suele haber espectáculos culturales en el patio.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Taman+Saraswati+Ubud+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Sacred Monkey Forest Sanctuary</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Reserva natural y complejo de templos sagrados en Ubud gestionado bajo la filosofía balinesa de <em>Tri Hita Karana</em> (armonía entre personas, naturaleza y lo espiritual).</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se compra entrada en taquilla y se camina por senderos sombreados entre árboles centenarios y templos; conviene no llevar comida visible ni objetos sueltos al alcance de los macacos.</li>
-          <li><span class="spot-label">Curiosidades:</span> En el recinto conviven cientos de macacos cangrejeros de cola larga junto a estructuras rituales cubiertas de musgo y raíces.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Monkey Forest, Ubud, Gianyar, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Sacred Monkey Forest Sanctuary</div>
+        <p class="spot-summary">Un bosque frondoso en pleno Ubud lleno de templos cubiertos de vegetación y monos moviéndose a su aire.</p>
+        <div class="spot-photo-slot">Foto de Sacred Monkey Forest Sanctuary (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Funciona como reserva natural y espacio sagrado gestionado bajo la idea balinesa de <em>Tri Hita Karana</em>, que busca el equilibrio entre las personas, la naturaleza y lo espiritual.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Ver cómo las raíces de los árboles abrazan esculturas y estructuras de piedra en medio del bosque le da un aire súper selvático, aunque los protagonistas indiscutibles son los macacos.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Pagas entrada, sigues los caminos marcados y vas con mil ojos: no lleves comida a la vista ni gafas, gorras o botellas sueltas si no quieres que un mono intente quitártelas.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Sacred+Monkey+Forest+Sanctuary+Ubud+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Goa Gajah</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Yacimiento arqueológico y lugar de meditación/purificación con orígenes que se remontan a épocas antiguas de la historia balinesa, redescubierto y documentado en el siglo XX.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se accede con entrada y sarong si corresponde; incluye la cueva con su portada tallada, patios con estanques y un sendero que baja hacia zonas de vegetación y relieve.</li>
-          <li><span class="spot-label">Curiosidades:</span> Aunque popularmente se la conoce como la «Cueva del Elefante», la figura tallada sobre la boca de la gruta presenta rasgos demoníacos/protectores de la iconografía antigua más que un elefante literal.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Raya Goa Gajah, Bedulu, Blahbatuh, Gianyar, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Goa Gajah</div>
+        <p class="spot-summary">Un rincón arqueológico algo más apartado del centro de Ubud, con su fachada tallada en piedra, estanques y un entorno muy tranquilo.</p>
+        <div class="spot-photo-slot">Foto de Goa Gajah (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Es un enclave antiguo de meditación y agua sagrada que se remonta a siglos atrás en la historia de Bali y que volvió a cobrar protagonismo tras excavaciones del siglo XX.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Aunque se le llama «Cueva del Elefante», el rostro tallado sobre la entrada no es un elefante tal cual, sino una figura protectora/mitológica de la tradición antigua.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Se visita con entrada (y sarong si accedes a zonas de templo); además de la cueva y las piscinas rituales, merece la pena bajar por el sendero interior hacia la zona más verde.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Goa+Gajah+Gianyar+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Mancingan Rice Terrace y Tegalalang</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Paisajes agrícolas moldeados mediante el <em>subak</em>, el sistema cooperativo tradicional de irrigación de Bali reconocido como Patrimonio Cultural de la UNESCO.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se recorren a pie por senderos estrechos entre bancales; en zonas como Tegalalang existen miradores, pasarelas y atracciones adicionales con tarifas propias.</li>
-          <li><span class="spot-label">Curiosidades:</span> El <em>subak</em> organiza el reparto del agua entre parcelas y templos del agua, uniendo ingeniería hidráulica y ritual comunitario.</li>
-          <li><span class="spot-label">Dirección:</span> Zona norte de Ubud / Tegallalang, Gianyar, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Mancingan Rice Terrace y Tegalalang</div>
+        <p class="spot-summary">Bancales de arroz escalonados que resumen el paisaje agrícola más clásico del interior de Bali.</p>
+        <div class="spot-photo-slot">Foto de terrazas de arroz en Bali (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Forman parte del sistema tradicional de riego <em>subak</em>, una forma de organización comunitaria del agua y del cultivo del arroz reconocida por la UNESCO.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Más allá de la foto, el <em>subak</em> es un ejemplo de cómo la agricultura en Bali está ligada a templos y acuerdos entre campesinos para repartir el agua.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Se camina por senderos estrechos entre terrazas; ten en cuenta que en puntos como Tegalalang hay distintos accesos y extras (columpios, pasarelas o miradores) con costes aparte, así que pregunta antes para no llevarte sorpresas.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Tegalalang+Rice+Terrace+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Gunung Kawi Tampaksiring y Pura Tirta Empul</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Gunung Kawi reúne monumentos funerarios/conmemorativos excavados en la roca junto al río Pakerisan; Pura Tirta Empul es un templo de manantial sagrado fundado en el siglo X (año 962 d. C. según crónicas locales).</li>
-          <li><span class="spot-label">Cómo funciona:</span> En Gunung Kawi se baja y sube por escalinatas entre arrozales y nichos tallados en piedra; en Tirta Empul se accede con sarong y, si se participa en el baño ritual, se sigue el orden de los caños habilitados.</li>
-          <li><span class="spot-label">Curiosidades:</span> Las aguas cristalinas del manantial de Tirta Empul alimentan estanques y fuentes que los fieles utilizan para la purificación espiritual (<em>melukat</em>).</li>
-          <li><span class="spot-label">Dirección:</span> Tampaksiring, Gianyar, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Gunung Kawi Tampaksiring y Pura Tirta Empul</div>
+        <p class="spot-summary">Dos visitas muy complementarias en la zona de Tampaksiring: monumentos tallados en la roca junto al valle y un templo famoso por sus fuentes de agua sagrada.</p>
+        <div class="spot-photo-slot">Foto de Pura Tirta Empul y Gunung Kawi (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Gunung Kawi reúne santuarios y nichos excavados en la roca junto al río Pakerisan, mientras que Pura Tirta Empul es un templo de manantial histórico cuya fundación se sitúa en el siglo X.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> En Tirta Empul el agua brota de un manantial natural y alimenta los estanques donde tanta gente acude a hacer el ritual de purificación.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> En Gunung Kawi hay bastantes escaleras para bajar y subir entre arrozales; en Tirta Empul necesitas sarong para entrar y, si haces el baño ritual, conviene llevar ropa de cambio y seguir el orden indicado.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Tirta+Empul+Tampaksiring+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Santuario de elefantes y Alas Harum</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Recintos situados al norte de Ubud orientados al contacto con fauna y al turismo de miradores y experiencias en entornos tropicales.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Funcionan con entrada y franjas horarias o recorridos internos; conviene revisar condiciones de visita y elegir opciones responsables con los animales.</li>
-          <li><span class="spot-label">Curiosidades:</span> Combinan rutas ajardinadas con puntos panorámicos sobre valles y plantaciones de café/cultivos locales.</li>
-          <li><span class="spot-label">Dirección:</span> Norte de Ubud, Gianyar / Tegallalang, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Santuario de elefantes y Alas Harum</div>
+        <p class="spot-summary">Paradas al norte de Ubud pensadas para combinar entorno natural, miradores y actividades organizadas.</p>
+        <div class="spot-photo-slot">Foto de la zona norte de Ubud (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Son recintos desarrollados en el entorno rural al norte de Ubud para canalizar visitas hacia zonas de vegetación, cultivos y miradores panorámicos.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> En este corredor del interior se mezclan plantaciones de café/especias con miradores y pasarelas sobre valles verdes.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Funcionan con entrada y, según el recinto, horarios o recorridos concretos; si vas a ver fauna, revisa bien las condiciones de la visita para elegir siempre opciones respetuosas.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Alas+Harum+Agro+Tourism+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
       <!-- ESTE, INTERIOR Y NORTE -->
-      <h3 id="zona-este-norte">Este, interior y norte de Bali</h3>
+      <h3 id="zona-este-norte" class="zone-heading">Este, interior y norte de Bali</h3>
 
-      <article class="spot-card">
-        <div class="spot-title">Penataran Agung Lempuyang Temple</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Uno de los complejos de templos más antiguos y venerados de Bali, ubicado en las laderas del monte Lempuyang en Karangasem (este de la isla).</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se llega en coche hasta el acceso y se sube por escalinatas (con opción de transporte local en tramos y turnos organizados en los puntos más concurridos); es obligatorio llevar sarong.</li>
-          <li><span class="spot-label">Curiosidades:</span> En días despejados, la puerta partida (<em>candi bentar</em>) enmarca la silueta del monte Agung a lo lejos, un efecto que se ha vuelto célebre en fotografía.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Pura Telaga Mas Lempuyang, Tribuana, Abang, Karangasem, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Penataran Agung Lempuyang Temple</div>
+        <p class="spot-summary">Uno de los templos más conocidos del este de Bali, en altura, famoso por sus escalinatas y por enmarcar las vistas hacia el volcán Agung.</p>
+        <div class="spot-photo-slot">Foto de Lempuyang Temple (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Forma parte de los grandes complejos de templos históricos de Karangasem, con una larga tradición espiritual en las laderas del monte Lempuyang.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> La famosa puerta partida con el volcán Agung de fondo es una de las fotos más buscadas de Bali, aunque en días nublados el volcán puede quedar tapado.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Hay que ir con margen de tiempo porque está lejos, hay escaleras y en los puntos concurridos se organizan turnos; lleva sarong y ten paciencia con las esperas si vas en horas punta.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Penataran+Agung+Lempuyang+Temple+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Tirta Gangga</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Antiguo palacio real y complejo de fuentes construido en 1948 por el último rajá de Karangasem, Anak Agung Anglurah Ketut Karangasem.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se visita con entrada en un recorrido a pie por estanques escalonados, fuentes y caminos de piedra sobre el agua; hay zonas con peces y carpas de gran tamaño.</li>
-          <li><span class="spot-label">Curiosidades:</span> Su nombre significa literalmente «agua del Ganges», uniendo referencias hindúes, diseño paisajístico balinés y elementos ornamentales de influencia europea y china.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Raya Abang Desa Adat, Ababi, Abang, Karangasem, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Tirta Gangga</div>
+        <p class="spot-summary">Un antiguo palacio real de agua en el este de la isla lleno de estanques, fuentes, escalones y caminos sobre el agua.</p>
+        <div class="spot-photo-slot">Foto de Tirta Gangga (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Fue mandado construir en 1948 por el último rajá de Karangasem como residencia y espacio de jardines acuáticos.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> El nombre hace referencia al Ganges y el diseño mezcla estética balinesa con guiños ornamentales de otras influencias; en los estanques nadan peces enormes.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Se recorre a pie con entrada; es un sitio muy llevadero para pasear y hacer fotos, ideal para combinar en la misma jornada con la zona este.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Tirta+Gangga+Karangasem+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Pura Jati Batur y Templo Madre de Besakih</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Besakih es el complejo de templos más grande e importante del hinduismo balinés, en las laderas del monte Agung; en la zona de Batur, la cultura local convive con la caldera y el lago volcánico.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Requieren entrada, sarong y calzado cómodo para caminar entre patios y escaleras; en Besakih conviene ir con calma y claridad sobre los servicios de guía/transporte incluidos.</li>
-          <li><span class="spot-label">Curiosidades:</span> Besakih agrupa decenas de santuarios dedicados a distintas deidades y clanes, convirtiéndose en escenario de grandes ceremonias de la isla.</li>
-          <li><span class="spot-label">Dirección:</span> Besakih, Rendang, Karangasem / Kintamani, Bangli, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Pura Jati Batur y Templo Madre de Besakih</div>
+        <p class="spot-summary">Grandes referentes espirituales de la isla, ligados al entorno volcánico de Batur y a las laderas del monte Agung.</p>
+        <div class="spot-photo-slot">Foto de Besakih y zona de Batur (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Besakih es el complejo de templos más grande y central del hinduismo balinés, levantado en las faldas del monte Agung, el volcán más alto de Bali.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> No es un solo templo aislado, sino un conjunto amplísimo de santuarios vinculados a distintos linajes y deidades que concentran grandes celebraciones.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Requiere entrada, sarong y calzado cómodo para caminar entre patios y escaleras; aclara bien de antemano qué incluye el transporte o guía si vas con conductor.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Agung+Besakih+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Kanto Lampo y Sekumpul Waterfall</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Cascadas naturales enclavadas en gargantas y valles verdes del centro y norte de Bali, ligadas al relieve volcánico y a los cursos de agua de la isla.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se paga entrada local y se baja a pie hasta la base o miradores; el terreno puede estar resbaladizo y en Sekumpul el descenso y ascenso exigen algo más de tiempo y esfuerzo físico.</li>
-          <li><span class="spot-label">Curiosidades:</span> Kanto Lampo destaca por el agua cayendo en escalones sobre roca oscura, mientras que Sekumpul es célebre por la potencia de sus saltos rodeados de selva.</li>
-          <li><span class="spot-label">Dirección:</span> Beng, Gianyar (Kanto Lampo) / Lemukih, Sawan, Buleleng (Sekumpul), Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Kanto Lampo y Sekumpul Waterfall</div>
+        <p class="spot-summary">Dos cascadas con personalidades muy distintas: Kanto Lampo más accesible y escalonada, y Sekumpul en un entorno mucho más selvático hacia el norte.</p>
+        <div class="spot-photo-slot">Foto de Kanto Lampo / Sekumpul Waterfall (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Son saltos de agua naturales moldeados por el relieve volcánico y los barrancos húmedos del interior y norte de Bali.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Kanto Lampo llama la atención por cómo el agua cae en escalones sobre roca oscura, mientras que Sekumpul impresiona por la fuerza del entorno verde que la rodea.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Ambas tienen entrada local y tramos a pie con humedad y piedra resbaladiza; en Sekumpul calcula más tiempo y energía para bajar y subir.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Kanto+Lampo+Waterfall+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Pura Ulun Danu Bratan, Handara Gate y Twin Lakes</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Pura Ulun Danu Bratan se alza a orillas del lago Bratan en Bedugul desde el siglo XVII, dedicada a Dewi Danu, diosa de las aguas y los lagos; cerca se abren los lagos gemelos Buyan y Tamblingan y la puerta de Handara.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se accede por carretera de montaña hacia el interior/norte; la altitud hace que el clima sea más fresco que en la costa, por lo que conviene llevar algo de abrigo ligero.</li>
-          <li><span class="spot-label">Curiosidades:</span> La silueta del templo de Ulun Danu sobre el agua del lago Bratan es una de las estampas más clásicas de Bali y ha aparecido en billetes de rupia indonesia.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Raya Candi Kuning, Candikuning, Baturiti, Tabanan, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Pura Ulun Danu Bratan, Handara Gate y Twin Lakes</div>
+        <p class="spot-summary">Una ruta de tierras altas y lagos de cráter con un aire más fresco que en el resto de Bali y vistas muy abiertas.</p>
+        <div class="spot-photo-slot">Foto de Pura Ulun Danu Bratan (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Pura Ulun Danu Bratan se levantó en el siglo XVII junto al lago Bratan, en la zona de Bedugul, dedicada a Dewi Danu, diosa de las aguas que nutren los cultivos.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Es uno de los templos más fotografiados de Bali por parecer flotar sobre el lago, y en la misma zona se asoman los lagos gemelos Buyan y Tamblingan y la puerta de Handara.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Al estar en altura se nota más fresco y a veces hay niebla o lluvia ligera; lleva algo de manga larga o chaqueta fina y agrupa estos puntos en el mismo día de ruta.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Ulun+Danu+Beratan+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Pura Taman Ayun</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Templo real construido en 1634 por el rey de Mengwi, rodeado por un foso artificial que simboliza el océano cósmico.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se recorre por amplios jardines y senderos perimetrales con entrada; los patios interiores principales suelen observarse desde el exterior en días sin ceremonia.</li>
-          <li><span class="spot-label">Curiosidades:</span> Destaca por sus torres de techos escalonados de paja (<em>meru</em>) y su ambiente tranquilo en comparación con otros templos más masificados.</li>
-          <li><span class="spot-label">Dirección:</span> Jl. Ayodya No.10, Mengwi, Kec. Mengwi, Badung, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Pura Taman Ayun</div>
+        <p class="spot-summary">Un complejo de templos y jardines rodeado de agua en Mengwi, mucho más sereno y espacioso que otros templos más saturados.</p>
+        <div class="spot-photo-slot">Foto de Pura Taman Ayun (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Fue construido en 1634 por orden del rey de Mengwi y el canal que lo rodea simboliza el océano en la cosmología balinesa.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Sus torres de techos escalonados en fibra oscura contrastan con el césped y los canales amplios, dando una sensación muy despejada.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Se entra con ticket y se recorre tranquilamente por los jardines y pasillos exteriores; viene muy bien como parada intermedia al moverte entre el centro y otras zonas.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Taman+Ayun+Mengwi+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
       <!-- SUR DE BALI -->
-      <h3 id="zona-sur">Sur de Bali (Uluwatu y costa oeste/Canggu)</h3>
+      <h3 id="zona-sur" class="zone-heading">Sur de Bali (Uluwatu y costa oeste/Canggu)</h3>
 
-      <article class="spot-card">
-        <div class="spot-title">Templo de Uluwatu y danza del fuego (Kecak)</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Pura Luhur Uluwatu es uno de los seis templos direccionales clave de Bali, levantado al borde de un acantilado de unos 70 metros sobre el océano Índico.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se entra con ticket y sarong; para la representación de danza Kecak al atardecer conviene comprar entrada con antelación y llegar con tiempo para coger sitio.</li>
-          <li><span class="spot-label">Curiosidades:</span> La danza Kecak no usa instrumentos musicales tradicionales como el gamelán, sino un coro masculino rítmico («cak») que acompaña episodios del <em>Ramayana</em> frente a la puesta de sol.</li>
-          <li><span class="spot-label">Dirección:</span> Pecatu, South Kuta, Badung Regency, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Templo de Uluwatu y danza del fuego (Kecak)</div>
+        <p class="spot-summary">Un templo sobre un acantilado de vértigo frente al Índico y uno de los mejores planes de atardecer en el sur de Bali.</p>
+        <div class="spot-photo-slot">Foto de Uluwatu Temple (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Pura Luhur Uluwatu es uno de los templos direccionales fundamentales de Bali, levantado sobre un acantilado de unos 70 metros en la península de Bukit.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> En la danza Kecak no hay orquesta tradicional de gamelán, sino decenas de voces masculinas marcando el ritmo mientras se representa un episodio del <em>Ramayana</em> con el sol cayendo detrás.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Necesitas entrada y sarong; para la danza del fuego conviene sacar entrada con antelación e ir temprano porque se llena rápido, y ojo con los monos en el entorno del templo.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Uluwatu+Temple+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Playas y calas del sur: Pantai Blue Point, Balangan, Bingin, Thomas, Dreamland, Nunggalan y Nyang Nyang</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Calas y playas de la península de Bukit (Uluwatu), muchas de ellas escondidas bajo acantilados calizos y popularizadas primero por la comunidad surfera.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Varias exigen bajar y subir escaleras pronunciadas o caminos en pendiente, y en algunas hay accesos o aparcamientos con pequeñas tarifas; revisa las mareas si buscas arena o baño.</li>
-          <li><span class="spot-label">Curiosidades:</span> Nyang Nyang y Nunggalan conservan un aire más salvaje y abierto, mientras que Bingin, Balangan o Blue Point combinan ambiente surfero, miradores sobre el acantilado y atardeceres muy abiertos.</li>
-          <li><span class="spot-label">Dirección:</span> Península de Bukit / Uluwatu, Badung, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Playas y calas del sur: Pantai Blue Point, Balangan, Bingin, Thomas, Dreamland, Nunggalan y Nyang Nyang</div>
+        <p class="spot-summary">La cara más costera y de acantilados del sur, mezclando calas escondidas, ambiente surfero y miradores al atardecer.</p>
+        <div class="spot-photo-slot">Foto de playas de Uluwatu (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Muchas de estas calas en la península de Bukit se hicieron populares primero entre surfistas y viajeros que buscaban rincones menos urbanos que las playas más masificadas del suroeste.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Cada playa tiene su rollo: Nyang Nyang o Nunggalan se sienten más salvajes y abiertas, mientras que Bingin, Balangan o Blue Point son geniales para mirar el mar y despedir el día.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Varias implican bajar y luego subir escaleras o cuestas pronunciadas, y la marea cambia bastante la playa; elige dos o tres bien situadas cada día en vez de intentar verlas todas corriendo.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Balangan+Beach+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Templo de Tanah Lot</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Santuario costero de larga tradición en la costa suroeste de Bali, asociado a la figura del sacerdote javanés Dang Hyang Nirartha en el siglo XVI.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se visita con entrada en un recinto ajardinado frente al mar; el acceso al islote rocoso del templo depende de la marea y suele reservarse a fieles o momentos puntuales.</li>
-          <li><span class="spot-label">Curiosidades:</span> Queda aislado por el agua cuando sube la marea, creando una estampa muy característica al caer la tarde en la ruta entre el sur y Canggu.</li>
-          <li><span class="spot-label">Dirección:</span> Beraban, Kediri, Tabanan Regency, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Templo de Tanah Lot</div>
+        <p class="spot-summary">Un templo costero muy característico sobre una formación rocosa junto al mar, ideal para encajar en ruta entre Uluwatu y la zona de Canggu.</p>
+        <div class="spot-photo-slot">Foto de Tanah Lot Temple (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Está ligado a la tradición religiosa costera de Bali y a la figura del sacerdote Dang Hyang Nirartha en el siglo XVI.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Cuando sube la marea, el islote queda rodeado de agua y el templo parece aislado frente al oleaje.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Se accede con entrada a los jardines y miradores costeros; el paso hacia la base rocosa depende de la marea y suele tener restricciones para visitantes, así que disfrútalo desde los miradores y calcula bien el tráfico hacia Canggu o el sur.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Tanah+Lot+Temple+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
       <!-- NUSA PENIDA -->
-      <h3 id="zona-penida">Nusa Penida</h3>
+      <h3 id="zona-penida" class="zone-heading">Nusa Penida</h3>
 
-      <article class="spot-card">
-        <div class="spot-title">Diamond Beach y Atuh Beach</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Dos calas vecinas en la costa sureste de Nusa Penida, rodeadas de paredes de roca caliza escarpada y vegetación costera.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se llega por carretera desde el oeste/centro de la isla (lleva tiempo) y para bajar hasta la orilla en Diamond Beach hay que recorrer una escalera excavada en el acantilado; el oleaje y las corrientes piden prudencia.</li>
-          <li><span class="spot-label">Curiosidades:</span> Diamond Beach toma su nombre de la formación rocosa puntiaguda con forma de diamante que emerge junto a la orilla.</li>
-          <li><span class="spot-label">Dirección:</span> Pejukutan, Nusa Penida, Klungkung Regency, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Diamond Beach y Atuh Beach</div>
+        <p class="spot-summary">Dos calas espectaculares en la zona sureste de Nusa Penida, rodeadas de paredes de roca y un mar de un azul muy intenso.</p>
+        <div class="spot-photo-slot">Foto de Diamond Beach en Nusa Penida (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Son enclaves naturales de la costa este/sureste de la isla que durante años estuvieron apartados y hoy son de los grandes atractivos de Nusa Penida.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Diamond Beach destaca por la formación rocosa en punta que asoma junto a la orilla, dándole su nombre.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Llegar desde otras partes de la isla lleva tiempo por el tipo de carretera; bajar a la arena en Diamond Beach implica una escalera tallada en el acantilado y hay que tener mucho cuidado con el mar y las corrientes.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Diamond+Beach+Nusa+Penida" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Rumah Pohon (Tree House)</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Mirador y estructura elevada en madera construida en el sector oriental de Nusa Penida, cerca de Atuh y Diamond Beach.</li>
-          <li><span class="spot-label">Cómo funciona:</span> Se accede con entrada local y, si hay afluencia, se suele esperar turno para subir a la plataforma/mirador con vistas hacia los acantilados y el mar.</li>
-          <li><span class="spot-label">Curiosidades:</span> Desde lo alto se domina una perspectiva aérea de los islotes y la línea de costa este de la isla.</li>
-          <li><span class="spot-label">Dirección:</span> Pejukutan, Nusa Penida, Klungkung Regency, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Rumah Pohon (Tree House)</div>
+        <p class="spot-summary">Un mirador y estructura elevada en el este de Nusa Penida desde donde se dominan los acantilados y la costa.</p>
+        <div class="spot-photo-slot">Foto de Rumah Pohon en Nusa Penida (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Nació como mirador y alojamiento/estructura elevada en la ladera oriental de la isla, cerca de Atuh y Diamond Beach.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> Desde arriba tienes una vista aérea muy chula de los islotes y de cómo cae el acantilado hacia el agua.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Se paga entrada local y, si coincide con horas de paso, suele haber cola para subir a la plataforma; combínalo con Atuh y Diamond Beach para no hacer viajes en balde.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Rumah+Pohon+Tree+House+Nusa+Penida" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
-      <article class="spot-card">
-        <div class="spot-title">Kelingking Beach</div>
-        <ul class="spot-meta">
-          <li><span class="spot-label">Historia:</span> Uno de los enclaves naturales más emblemáticos de Nusa Penida, en la costa suroeste, conocido por el perfil de su acantilado costero.</li>
-          <li><span class="spot-label">Cómo funciona:</span> La mayoría de visitantes se quedan en los miradores superiores; bajar hasta la playa implica un sendero empinado, irregular y exigente que requiere mucho tiempo y precaución.</li>
-          <li><span class="spot-label">Curiosidades:</span> La lengua de roca que se adentra en el mar recuerda al perfil del lomo/cabeza de un tiranosaurio («T-Rex»), lo que la ha hecho mundialmente reconocible.</li>
-          <li><span class="spot-label">Dirección:</span> Bunga Mekar, Nusa Penida, Klungkung Regency, Bali.</li>
-        </ul>
+      <article class="spot-entry">
+        <div class="spot-name">Kelingking Beach</div>
+        <p class="spot-summary">El mirador más famoso de Nusa Penida, con un acantilado que se adentra en el mar y unas vistas brutales desde arriba.</p>
+        <div class="spot-photo-slot">Foto de Kelingking Beach en Nusa Penida (próximamente)</div>
+        <p><span class="spot-block-label">Historia:</span> Es uno de los puntos naturales más emblemáticos de la costa suroeste de Nusa Penida, convertido en imagen imprescindible de la isla.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> A la lengua de roca se la conoce como el «T-Rex» por su silueta alargada sobre el mar.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Verlo desde los miradores superiores es rápido y cómodo, pero bajar hasta la playa es una paliza física por lo empinado e irregular del camino; valora bien el tiempo y el calor antes de bajar.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Kelingking+Beach+Nusa+Penida" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
     </section>
