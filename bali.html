@@ -1,9 +1,9 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ruta por Bali — Puro Turisteo</title>
+  <title>Guía de Bali y alrededores — Puro Turisteo</title>
   <style>
     :root {
       --bg: #faf8f5;
@@ -25,7 +25,7 @@
     }
 
     .container {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -33,7 +33,10 @@
     header {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 16px 0;
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
 
     .nav {
@@ -44,10 +47,26 @@
       flex-wrap: wrap;
     }
 
-    .back-link {
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a:not(.btn) {
       color: var(--text);
       text-decoration: none;
       font-weight: 600;
+      font-size: 0.95rem;
     }
 
     .btn {
@@ -61,90 +80,193 @@
       font-size: 0.92rem;
     }
 
-    main {
-      padding: 40px 0 60px;
+    .guide-header {
+      padding: 40px 0 24px;
+      border-bottom: 1px solid var(--border);
     }
 
-    .tag {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 0.82rem;
-      padding: 5px 11px;
-      border-radius: 999px;
+    .breadcrumb {
+      font-size: 0.88rem;
+      color: var(--muted);
       margin-bottom: 12px;
+    }
+
+    .breadcrumb a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
     }
 
     h1 {
       font-size: clamp(1.9rem, 4.5vw, 2.7rem);
       line-height: 1.15;
+      letter-spacing: -0.03em;
       margin-bottom: 12px;
     }
 
-    .intro {
+    .lead {
       color: var(--muted);
       font-size: 1.05rem;
-      margin-bottom: 28px;
+      max-width: 680px;
     }
 
-    .box {
+    .toc {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 20px;
+      padding: 18px 20px;
+      margin: 24px 0;
     }
 
-    .box h2 {
-      font-size: 1.25rem;
+    .toc-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      font-weight: 800;
       margin-bottom: 10px;
     }
 
-    .box ul {
-      padding-left: 20px;
+    .toc-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      list-style: none;
+    }
+
+    .toc-list a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .guide-section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      margin: 18px 0 6px;
+    }
+
+    p {
+      margin-bottom: 12px;
       color: var(--text);
     }
 
-    .box li {
-      margin-bottom: 8px;
+    .muted-p {
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
     }
   </style>
 </head>
 <body>
   <header>
     <div class="container nav">
-      <a class="back-link" href="./">← Volver a Puro Turisteo</a>
-      <a class="btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver en Instagram</a>
+      <a class="brand" href="index.html">@puroturisteo</a>
+      <nav class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="#zonas">Zonas</a>
+        <a href="#consejos">Consejos</a>
+        <a class="btn" href="index.html#recursos">Recursos</a>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <span class="tag">Guía de viaje • Ruta real</span>
-    <h1>Ruta por Bali: zonas, tiempos y consejos prácticos</h1>
-    <p class="intro">Resumen directo con cómo repartir los días, dónde dormir según el plan y qué tener en cuenta para moverte sin perder tiempo.</p>
+    <section class="guide-header">
+      <div class="breadcrumb">
+        <a href="index.html">Inicio</a> / <a href="index.html#asia">Asia</a> / Bali y alrededores
+      </div>
+      <h1>Guía práctica de Bali, Nusa Penida, Gili Trawangan y Uluwatu</h1>
+      <p class="lead">Cómo organizar el viaje por libre, repartir bases sin ir a las carreras y qué tener en cuenta de nuestra ruta de 15 días.</p>
 
-    <article class="box">
-      <h2>1. Cómo repartir las zonas</h2>
+      <nav class="toc" aria-label="Contenido de la guía">
+        <div class="toc-title">En esta guía</div>
+        <ul class="toc-list">
+          <li><a href="#organizacion">1. Organización y traslados</a></li>
+          <li><a href="#zonas">2. Qué ver por zonas</a></li>
+          <li><a href="#consejos">3. Consejos prácticos</a></li>
+          <li><a href="#recursos-bali">4. Enlaces y recursos</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section id="organizacion" class="guide-section">
+      <h2>1. Organización y traslados</h2>
+      <p class="muted-p">Aquí irán los detalles reales de cómo repartimos los días entre Bali, las islas y el sur, junto con los tiempos de carretera y barcos.</p>
+      <div class="callout">
+        <strong>Idea clave:</strong> Si vas a moverte a islas o hacer tramos largos, prioriza dormir en el lugar en vez de encadenar traslados límites el mismo día.
+      </div>
+    </section>
+
+    <section id="zonas" class="guide-section">
+      <h2>2. Qué ver y hacer por zonas</h2>
+
+      <h3>Ubud, centro y norte</h3>
+      <p class="muted-p">Cascadas, templos y miradores (por ejemplo Kanto Lampo, Handara Gate, Pura Ulun Danu Beratan o vistas hacia Sekumpul) y dónde alojarse/comer sin perder horas en atascos.</p>
+
+      <h3>Nusa Penida</h3>
+      <p class="muted-p">Miradores y playas como Diamond Beach o Kelingking Beach, restaurantes de paso y cómo plantear la estancia.</p>
+
+      <h3>Gili Trawangan</h3>
+      <p class="muted-p">Ambiente de isla, ritmo más relajado y cómo encajar el barco dentro de la ruta.</p>
+
+      <h3>Uluwatu</h3>
+      <p class="muted-p">Acantilados, atardeceres y tramo final para cerrar el viaje con calma.</p>
+    </section>
+
+    <section id="consejos" class="guide-section">
+      <h2>3. Consejos prácticos y errores a evitar</h2>
       <ul>
-        <li><strong>Zona interior / naturaleza:</strong> Ideal como base para cascadas, templos y arrozales.</li>
-        <li><strong>Islas cercanas:</strong> Mejor ir con calma y prever bien los horarios de barcos.</li>
-        <li><strong>Costa / cierre de viaje:</strong> Buen tramo para bajar revoluciones antes de volver.</li>
+        <li><strong>Tiempos reales:</strong> las distancias en el mapa no equivalen a las horas de coche o moto.</li>
+        <li><strong>Clima y madrugones:</strong> salir temprano ayuda con el calor y la afluencia en puntos muy concurridos.</li>
+        <li><strong>Logística básica:</strong> efectivo, conectividad, salud/seguro y reservas clave.</li>
       </ul>
-    </article>
+    </section>
 
-    <article class="box">
-      <h2>2. Consejos y errores a evitar</h2>
-      <ul>
-        <li><strong>Tiempos de traslado:</strong> Las distancias en el mapa engañan; calcula siempre margen extra.</li>
-        <li><strong>Logística sin prisas:</strong> Evita encadenar demasiados saltos en el mismo día.</li>
-      </ul>
-    </article>
-
-    <article class="box">
-      <h2>3. Recursos y recomendaciones</h2>
-      <p>Aquí puedes añadir tus alojamientos recomendados, el enlace a tu Reel o guía de Instagram y tus recursos habituales de viaje.</p>
-    </article>
+    <section id="recursos-bali" class="guide-section">
+      <h2>4. Enlaces y recursos útiles</h2>
+      <p class="muted-p">Aquí podremos enlazar tus Reels y guías de <strong>@puroturisteo</strong> sobre Bali y tu enlace habitual de seguro de viaje.</p>
+      <a class="btn" href="index.html">← Volver a todos los destinos</a>
+    </section>
   </main>
+
+  <footer>
+    <div class="container">
+      Puro Turisteo • Guía de Bali y alrededores.
+    </div>
+  </footer>
 </body>
 </html>
