@@ -154,13 +154,26 @@
       border-radius: 999px;
     }
 
+    /* 3 columnas iguales en escritorio/iPad para mantener el tamaño de Europa */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 18px;
     }
 
-    /* Tarjetas de destino con foto vertical de fondo y degradado negro hasta 30% */
+    @media (max-width: 760px) {
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 500px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Tarjetas de destino: título arriba y descripción + enlace abajo */
     .destination-card {
       position: relative;
       aspect-ratio: 4 / 5;
@@ -169,7 +182,8 @@
       background: #222;
       border: 1px solid var(--border);
       display: flex;
-      align-items: flex-end;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
     .destination-card img {
@@ -188,38 +202,49 @@
       inset: 0;
       background: linear-gradient(
         to bottom,
-        rgba(0, 0, 0, 0) 35%,
+        rgba(0, 0, 0, 0.30) 0%,
+        rgba(0, 0, 0, 0) 32%,
+        rgba(0, 0, 0, 0) 62%,
         rgba(0, 0, 0, 0.30) 100%
       );
       z-index: 2;
       pointer-events: none;
     }
 
-    .destination-content {
+    .destination-top {
       position: relative;
       z-index: 3;
       width: 100%;
-      padding: 18px;
+      padding: 16px 18px 10px;
       color: #ffffff;
-      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
     }
 
-    .destination-content h3 {
+    .destination-top h3 {
       font-size: 1.15rem;
-      margin-bottom: 6px;
+      line-height: 1.25;
       color: #ffffff;
     }
 
-    .destination-content h3 a {
+    .destination-top h3 a {
       color: #ffffff;
       text-decoration: none;
     }
 
-    .destination-content p {
-      font-size: 0.9rem;
-      line-height: 1.45;
-      color: rgba(255, 255, 255, 0.95);
-      margin-bottom: 10px;
+    .destination-bottom {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      padding: 10px 18px 18px;
+      color: #ffffff;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+    }
+
+    .destination-bottom p {
+      font-size: 0.88rem;
+      line-height: 1.4;
+      color: #ffffff;
+      margin-bottom: 8px;
     }
 
     .destination-link {
@@ -227,12 +252,12 @@
       color: #ffffff;
       font-weight: 700;
       text-decoration: none;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
 
     .destination-status {
       display: inline-block;
-      color: rgba(255, 255, 255, 0.88);
+      color: #ffffff;
       font-size: 0.82rem;
       font-weight: 600;
     }
@@ -311,36 +336,44 @@
       </div>
       <div class="grid">
         <article class="destination-card">
-          <img src="bali.heic" alt="Bali, Nusa Penida, Gili Trawangan y Uluwatu" />
-          <div class="destination-content">
+          <img src="bali.jpeg" alt="Bali, Nusa Penida, Gili Trawangan y Uluwatu" />
+          <div class="destination-top">
             <h3><a href="bali.html">Bali y alrededores</a></h3>
+          </div>
+          <div class="destination-bottom">
             <p>Bali, Nusa Penida, Gili Trawangan y Uluwatu: zonas, traslados y consejos del viaje.</p>
             <a class="destination-link" href="bali.html">Abrir guía →</a>
           </div>
         </article>
 
         <article class="destination-card">
-          <img src="japon.heic" alt="Japón: Tokio, Osaka, Nara, Hiroshima y Kioto" />
-          <div class="destination-content">
+          <img src="japon.jpeg" alt="Japón: Tokio, Osaka, Nara, Hiroshima y Kioto" />
+          <div class="destination-top">
             <h3>Japón</h3>
+          </div>
+          <div class="destination-bottom">
             <p>Tokio, Osaka, Nara, Hiroshima y Kioto: recorridos, desplazamientos y consejos.</p>
             <span class="destination-status">Próximamente</span>
           </div>
         </article>
 
         <article class="destination-card">
-          <img src="shanghai-escala.heic" alt="Escala de 8 horas en Shanghái" />
-          <div class="destination-content">
+          <img src="shanghai-escala.jpeg" alt="Escala de 8 horas en Shanghái" />
+          <div class="destination-top">
             <h3>Escala en Shanghái (8 h)</h3>
+          </div>
+          <div class="destination-bottom">
             <p>Cómo aprovechar una escala larga de 8 horas en Shanghái con margen y organización.</p>
             <span class="destination-status">Próximamente</span>
           </div>
         </article>
 
         <article class="destination-card">
-          <img src="disneyland-shanghai.heic" alt="Disneyland Shanghái" />
-          <div class="destination-content">
+          <img src="disneyland-shanghai.jpeg" alt="Disneyland Shanghái" />
+          <div class="destination-top">
             <h3>Disneyland Shanghái</h3>
+          </div>
+          <div class="destination-bottom">
             <p>Experiencia en el parque, organización del día y consejos útiles para visitarlo.</p>
             <span class="destination-status">Próximamente</span>
           </div>
@@ -356,27 +389,33 @@
       </div>
       <div class="grid">
         <article class="destination-card">
-          <img src="amsterdam.heic" alt="Ámsterdam" />
-          <div class="destination-content">
+          <img src="amsterdam.jpeg" alt="Ámsterdam" />
+          <div class="destination-top">
             <h3>Ámsterdam</h3>
+          </div>
+          <div class="destination-bottom">
             <p>Paseos, zonas, museos, alrededores y recomendaciones prácticas de la escapada.</p>
             <span class="destination-status">Próximamente</span>
           </div>
         </article>
 
         <article class="destination-card">
-          <img src="paris.heic" alt="París" />
-          <div class="destination-content">
+          <img src="paris.jpeg" alt="París" />
+          <div class="destination-top">
             <h3>París</h3>
+          </div>
+          <div class="destination-bottom">
             <p>Recorrido por la ciudad, organización de tiempos y planes recomendados.</p>
             <span class="destination-status">Próximamente</span>
           </div>
         </article>
 
         <article class="destination-card">
-          <img src="disneyland-paris.heic" alt="Disneyland París" />
-          <div class="destination-content">
+          <img src="disneyland-paris.jpeg" alt="Disneyland París" />
+          <div class="destination-top">
             <h3>Disneyland París</h3>
+          </div>
+          <div class="destination-bottom">
             <p>Consejos prácticos, organización de días y detalles útiles para el parque.</p>
             <span class="destination-status">Próximamente</span>
           </div>
@@ -392,9 +431,11 @@
       </div>
       <div class="grid">
         <article class="destination-card">
-          <img src="nueva-york.heic" alt="Nueva York" />
-          <div class="destination-content">
+          <img src="nueva-york.jpeg" alt="Nueva York" />
+          <div class="destination-top">
             <h3>Nueva York</h3>
+          </div>
+          <div class="destination-bottom">
             <p>Planes por zonas, organización del itinerario y consejos prácticos.</p>
             <span class="destination-status">Próximamente</span>
           </div>
