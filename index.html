@@ -25,7 +25,7 @@
     }
 
     .container {
-      max-width: 960px;
+      max-width: 1000px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -79,7 +79,7 @@
     }
 
     .hero {
-      padding: 52px 0 36px;
+      padding: 48px 0 32px;
     }
 
     .badge {
@@ -103,8 +103,8 @@
     .hero p {
       color: var(--muted);
       font-size: 1.06rem;
-      max-width: 680px;
-      margin-bottom: 24px;
+      max-width: 700px;
+      margin-bottom: 22px;
     }
 
     section {
@@ -112,7 +112,7 @@
     }
 
     h2 {
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       margin-bottom: 8px;
       letter-spacing: -0.02em;
     }
@@ -120,42 +120,91 @@
     .section-intro {
       color: var(--muted);
       font-size: 0.98rem;
-      margin-bottom: 20px;
-      max-width: 700px;
-    }
-
-    .region-block {
       margin-bottom: 24px;
+      max-width: 720px;
     }
 
-    .region-title {
-      font-size: 0.9rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
+    .continent-section {
+      padding: 24px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .continent-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .continent-title {
+      font-size: 1.3rem;
       font-weight: 800;
-      margin-bottom: 12px;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    .continent-count {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
+      border-radius: 16px;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+
+    /* Hueco listo para sustituir por <img src="..." alt="..." class="card-img"> */
+    .card-photo-slot {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, #ece7de 0%, #e1ece9 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
       gap: 12px;
     }
 
     .card h3 {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       margin-bottom: 6px;
     }
 
@@ -166,7 +215,7 @@
 
     .card p {
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.92rem;
     }
 
     .card-link {
@@ -178,7 +227,7 @@
 
     .status-note {
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
     }
 
@@ -196,7 +245,9 @@
     <div class="container nav">
       <div class="brand">@puroturisteo</div>
       <nav class="nav-links">
-        <a href="#destinos">Guías</a>
+        <a href="#asia">Asia</a>
+        <a href="#europa">Europa</a>
+        <a href="#america">América</a>
         <a href="#recursos">Recursos</a>
         <a class="btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver Instagram</a>
       </nav>
@@ -207,83 +258,160 @@
     <section class="hero">
       <span class="badge">Rutas reales • Viajar por libre</span>
       <h1>Viajar más y sin líos: rutas, experiencias y lo que no te cuentan.</h1>
-      <p>Guías prácticas basadas en experiencia real para planificar por tu cuenta: cómo repartir los días, tiempos de traslado, consejos para no tropezar en lo típico y recomendaciones útiles.</p>
-      <a class="btn" href="#destinos">Ver guías por destino</a>
+      <p>Mis viajes, rutas y recomendaciones prácticas ordenadas por continentes para planificar por tu cuenta con información real, tiempos y consejos útiles.</p>
+      <a class="btn" href="#asia">Explorar destinos</a>
     </section>
 
-    <section id="destinos">
-      <h2>Guías de viaje por zonas</h2>
-      <p class="section-intro">Empiezo ordenando los destinos por regiones para que encuentres rápido lo que buscas y vayas sumando rutas sin desorden.</p>
-
-      <div class="region-block">
-        <div class="region-title">Asia</div>
-        <div class="grid">
-          <article class="card">
+    <!-- CONTINENTE: ASIA -->
+    <section id="asia" class="continent-section">
+      <div class="continent-header">
+        <h2 class="continent-title">Asia</h2>
+        <span class="continent-count">4 destinos</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: Bali, Nusa Penida, Gili Trawangan y Uluwatu</div>
+          <div class="card-body">
             <div>
-              <h3><a href="bali.html">Bali</a></h3>
-              <p>Cómo repartir zonas, cascadas, islas cercanas, tiempos reales y consejos para moverte sin prisas.</p>
+              <h3><a href="bali.html">Bali y alrededores</a></h3>
+              <p>Bali, Nusa Penida, Gili Trawangan y Uluwatu: zonas, traslados, cascadas y consejos del viaje.</p>
             </div>
             <a class="card-link" href="bali.html">Abrir guía de Bali →</a>
-          </article>
+          </div>
+        </article>
 
-          <article class="card">
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: Japón (Tokio, Osaka, Nara, Hiroshima y Kioto)</div>
+          <div class="card-body">
             <div>
               <h3>Japón</h3>
-              <p>Recorridos por ciudades, templos, desplazamientos y recomendaciones prácticas para aprovechar el viaje.</p>
+              <p>Tokio, Osaka, Nara, Hiroshima y Kioto: recorridos, desplazamientos y recomendaciones prácticas.</p>
             </div>
             <span class="status-note">Próximamente</span>
-          </article>
-        </div>
-      </div>
+          </div>
+        </article>
 
-      <div class="region-block">
-        <div class="region-title">Europa y Estados Unidos</div>
-        <div class="grid">
-          <article class="card">
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: Escala de 8 horas en Shanghái</div>
+          <div class="card-body">
             <div>
-              <h3>Ámsterdam</h3>
-              <p>Escapada, paseos, alrededores y datos directos para organizarlo a tu ritmo.</p>
+              <h3>Escala en Shanghái (8 h)</h3>
+              <p>Cómo aprovechar una escala larga de 8 horas en Shanghái con margen y organización.</p>
             </div>
             <span class="status-note">Próximamente</span>
-          </article>
+          </div>
+        </article>
 
-          <article class="card">
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: Disneyland Shanghái</div>
+          <div class="card-body">
             <div>
-              <h3>Nueva York</h3>
-              <p>Planes por zonas, organización de días y consejos útiles para no perder tiempo.</p>
+              <h3>Disneyland Shanghái</h3>
+              <p>Experiencia en el parque, organización del día y consejos útiles para visitarlo.</p>
             </div>
             <span class="status-note">Próximamente</span>
-          </article>
-        </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="recursos">
-      <h2>Recursos útiles para planificar</h2>
+    <!-- CONTINENTE: EUROPA -->
+    <section id="europa" class="continent-section">
+      <div class="continent-header">
+        <h2 class="continent-title">Europa</h2>
+        <span class="continent-count">3 destinos</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: Ámsterdam</div>
+          <div class="card-body">
+            <div>
+              <h3>Ámsterdam</h3>
+              <p>Paseos, zonas, museos, alrededores y recomendaciones prácticas de la escapada.</p>
+            </div>
+            <span class="status-note">Próximamente</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: París</div>
+          <div class="card-body">
+            <div>
+              <h3>París</h3>
+              <p>Recorrido por la ciudad, organización de tiempos y planes recomendados.</p>
+            </div>
+            <span class="status-note">Próximamente</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: Disneyland París</div>
+          <div class="card-body">
+            <div>
+              <h3>Disneyland París</h3>
+              <p>Consejos prácticos, organización de días y detalles útiles para el parque.</p>
+            </div>
+            <span class="status-note">Próximamente</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTINENTE: AMÉRICA -->
+    <section id="america" class="continent-section">
+      <div class="continent-header">
+        <h2 class="continent-title">América</h2>
+        <span class="continent-count">1 destino</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-photo-slot">Foto pendiente: Nueva York</div>
+          <div class="card-body">
+            <div>
+              <h3>Nueva York</h3>
+              <p>Planes por zonas, organización del itinerario y consejos prácticos para aprovechar el viaje.</p>
+            </div>
+            <span class="status-note">Próximamente</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RECURSOS ÚTILES -->
+    <section id="recursos" class="continent-section">
+      <div class="continent-header">
+        <h2 class="continent-title">Recursos útiles para planificar</h2>
+      </div>
       <p class="section-intro">Un espacio fijo para tener siempre a mano lo que uso o recomiendo al preparar un viaje.</p>
       <div class="grid">
         <article class="card">
-          <div>
-            <h3>Seguro de viaje</h3>
-            <p>Aquí podrás dejar tu enlace y descuento habitual para viajar cubierto sin quebraderos de cabeza.</p>
+          <div class="card-body">
+            <div>
+              <h3>Seguro de viaje</h3>
+              <p>Espacio listo para dejar tu enlace y descuento habitual de viaje.</p>
+            </div>
+            <span class="status-note">Listo para enlazar</span>
           </div>
-          <span class="status-note">Espacio listo para enlazar</span>
         </article>
 
         <article class="card">
-          <div>
-            <h3>Rutas y guías en Instagram</h3>
-            <p>Complemento visual con Reels, recomendaciones puntuales y experiencias directas en @puroturisteo.</p>
+          <div class="card-body">
+            <div>
+              <h3>Rutas y guías en Instagram</h3>
+              <p>Reels, recomendaciones puntuales y experiencias directas en @puroturisteo.</p>
+            </div>
+            <a class="card-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ir a @puroturisteo →</a>
           </div>
-          <a class="card-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ir a @puroturisteo →</a>
         </article>
 
         <article class="card">
-          <div>
-            <h3>Consejos prácticos</h3>
-            <p>Detalles de logística, reservas y errores frecuentes que ayudan a afinar cualquier itinerario.</p>
+          <div class="card-body">
+            <div>
+              <h3>Consejos prácticos</h3>
+              <p>Detalles de logística, reservas y errores frecuentes para afinar cualquier ruta.</p>
+            </div>
+            <span class="status-note">En preparación</span>
           </div>
-          <span class="status-note">En preparación</span>
         </article>
       </div>
     </section>
