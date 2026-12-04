@@ -180,6 +180,14 @@
       color: var(--text);
     }
 
+    .sub-heading {
+      font-size: 1.28rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      margin: 26px 0 12px;
+      color: var(--text);
+    }
+
     /* Títulos de subzona bien diferenciados del resto */
     .zone-heading {
       font-size: 1.32rem;
@@ -209,6 +217,78 @@
 
     li {
       margin-bottom: 7px;
+    }
+
+    /* Imágenes de guía y mapas respetando proporción original */
+    .guide-media {
+      margin: 16px 0 22px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      max-width: 680px;
+    }
+
+    .guide-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Tarjetas blancas con imagen a la izquierda para las 4 zonas de Bali */
+    .macro-zone-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .macro-zone-thumb {
+      flex: 0 0 150px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ece8e0;
+      border: 1px solid var(--border);
+    }
+
+    .macro-zone-thumb img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .macro-zone-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .macro-zone-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .macro-zone-body p {
+      margin-bottom: 0;
+      font-size: 0.96rem;
+    }
+
+    @media (max-width: 600px) {
+      .macro-zone-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .macro-zone-thumb {
+        width: 100%;
+        max-width: 280px;
+        flex: none;
+      }
     }
 
     /* Lugar en formato fluido sin caja de tarjeta */
@@ -303,8 +383,9 @@
       <a class="brand" href="index.html">@puroturisteo</a>
       <nav class="nav-links">
         <a href="index.html">Inicio</a>
+        <a href="#bienvenidos">Bienvenidos</a>
         <a href="#zonas">Zonas</a>
-        <a href="#consejos">Consejos</a>
+        <a href="#organizacion">Traslados</a>
         <a class="btn" href="index.html#recursos">Recursos</a>
       </nav>
     </div>
@@ -323,10 +404,11 @@
         <div class="toc-title">En esta guía</div>
         <ul class="toc-main">
           <li>
-            <a href="#organizacion">1. Organización y traslados</a>
+            <a href="#bienvenidos">1. Bienvenidos a Bali</a>
             <ul class="toc-sub">
-              <li><a href="#organizacion">Bases y tiempos de movimiento</a></li>
-              <li><a href="#organizacion">Ejemplo de orientación en ruta</a></li>
+              <li><a href="#bali-mapa">Bali en el mapa</a></li>
+              <li><a href="#bali-zonas-resumen">Grandes zonas de la isla</a></li>
+              <li><a href="#bali-epocas">Épocas para planear tu viaje</a></li>
             </ul>
           </li>
           <li>
@@ -340,9 +422,10 @@
             </ul>
           </li>
           <li>
-            <a href="#consejos">3. Consejos prácticos y errores a evitar</a>
+            <a href="#organizacion">3. Organización y traslados</a>
             <ul class="toc-sub">
-              <li><a href="#consejos">Tiempos, madrugones y barcos</a></li>
+              <li><a href="#organizacion">Bases, tiempos y consejos clave</a></li>
+              <li><a href="#organizacion">Ejemplo de orientación en ruta</a></li>
             </ul>
           </li>
           <li>
@@ -355,14 +438,67 @@
       </nav>
     </section>
 
-    <section id="organizacion" class="guide-section">
-      <h2>1. Organización y traslados</h2>
-      <p class="muted-p">Aquí irán los detalles de cómo repartir bases por la isla, moverse entre zonas y encajar el salto en barco a Nusa Penida con margen.</p>
-      <div class="callout">
-        <strong>Ejemplo de orientación en ruta:</strong> En nuestro viaje planteamos varios días base en Ubud para recorrer el centro, este y norte, noche en Nusa Penida al cruzar en barco y cierre en la zona de Uluwatu con escapada hacia Canggu y Tanah Lot.
+    <!-- 1. BIENVENIDOS A BALI -->
+    <section id="bienvenidos" class="guide-section">
+      <h2>1. Bienvenidos a Bali</h2>
+      <p>Bali es una de las islas que componen el archipiélago Indonesio famosa por sus playas de arena fina y sus olas deseadas por los surfistas de todo el mundo. El interior no se queda atrás tampoco con sus montañas cubiertas de bosques, volcanes y sus grandes lagos.</p>
+      <p>Recorre sus templos y empápate de sus tradiciones, teatro, danza, música, arte y artesanía. Tienes multitud de opciones para organizar y disfrutar de tu viaje según el tiempo del que dispongas.</p>
+      <p>La Isla de los Dioses es tu escapada perfecta tanto si buscas playas paradisíacas como si lo que te mueve es adentrarte en la selva y descubrir paisajes y templos impresionantes.</p>
+
+      <h3 id="bali-mapa" class="sub-heading">Bali en el mapa</h3>
+      <div class="guide-media">
+        <img src="img/bali/bali-mapa.jpeg" alt="Mapa de Bali, sus zonas e islas cercanas como Nusa Penida y Lombok" />
+      </div>
+
+      <div id="bali-zonas-resumen">
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb">
+            <img src="img/bali/zona-centro.jpeg" alt="Centro de Bali y Ubud" />
+          </div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Centro de Bali</div>
+            <p>El alma cultural, artística y verde de Bali. Entre arrozales, bosques, gargantas y templos de agua destaca Ubud, donde se concentran galerías, mercados, danzas tradicionales y espacios pensados para desconectar mediante el yoga o los paseos por la naturaleza.</p>
+          </div>
+        </article>
+
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb">
+            <img src="img/bali/zona-sur.jpeg" alt="Sur de Bali y península de Bukit" />
+          </div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Sur de Bali y península Bukit</div>
+            <p>La cara más conocida y hotelera de la isla, con playas de arena blanca, acantilados y buena oferta de deportes acuáticos. Destacan la península de Bukit y Uluwatu, con su templo al borde del mar y playas de surf, además de las vecinas islas Nusa, un poco más tranquilas.</p>
+          </div>
+        </article>
+
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb">
+            <img src="img/bali/zona-este.jpeg" alt="Este de Bali y volcanes" />
+          </div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Este de Bali</div>
+            <p>La alternativa más calmada para huir de las aglomeraciones, combinando aguas cristalinas, palacios reales y jardines acuáticos con rutas de montaña y arrozales alrededor de los volcanes Gunung Agung y Gunung Batur (en Kintamani).</p>
+          </div>
+        </article>
+
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb">
+            <img src="img/bali/zona-norte-oeste.jpeg" alt="Norte y Oeste de Bali" />
+          </div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Norte y Oeste de Bali</div>
+            <p>El lado más salvaje y apartado de Bali, con la naturaleza del Parque Nacional Bali Barat, lagos de montaña y cascadas. Combina playas de arena negra y olas potentes al oeste con aguas calmas, buceo y delfines en el norte.</p>
+          </div>
+        </article>
+      </div>
+
+      <h3 id="bali-epocas" class="sub-heading">Épocas para planear tu viaje</h3>
+      <div class="guide-media">
+        <img src="img/bali/bali-temporadas.jpeg" alt="Temporadas, clima y valoración por meses en Bali" />
       </div>
     </section>
 
+    <!-- 2. QUÉ VER Y HACER POR ZONAS -->
     <section id="zonas" class="guide-section">
       <h2>2. Qué ver y hacer por zonas</h2>
       <p class="muted-p">Te cuento cada sitio tal y como lo vivimos y lo que conviene saber para organizarlo sin vueltas. Los precios en rupias (IDR) y horarios son orientativos y pueden cambiar en taquilla.</p>
@@ -423,297 +559,4 @@
       <article class="spot-entry">
         <div class="spot-name">Goa Gajah</div>
         <p class="spot-summary">Un rincón arqueológico algo más apartado del centro de Ubud, con su fachada tallada en piedra, estanques y un entorno muy tranquilo.</p>
-        <div class="spot-photo-slot"><img src="img/bali/goa-gajah.jpeg" alt="Goa Gajah en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Es un enclave antiguo de meditación y agua sagrada que se remonta a siglos atrás en la historia de Bali y que volvió a cobrar protagonismo tras excavaciones del siglo XX.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Aunque se le llama «Cueva del Elefante», el rostro tallado sobre la entrada no es un elefante tal cual, sino una figura protectora/mitológica de la tradición antigua.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir todos los días aproximadamente de 8:00 a 17:00/18:00, con entrada orientativa alrededor de 50.000 IDR adultos y 25.000 IDR niños. Lleva sarong si accedes a zonas de templo y merece la pena bajar por el sendero interior hacia la zona más verde.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Goa+Gajah+Gianyar+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Cretya Ubud (zona de Tegallalang)</div>
-        <p class="spot-summary">Un complejo de piscinas escalonadas y miradores rodeado de bancales en la zona de Tegallalang, muy orientado al plan de relax y fotos.</p>
-        <div class="spot-photo-slot"><img src="img/bali/cretya-ubud.jpeg" alt="Cretya Ubud en la zona de Tegallalang" /></div>
-        <p><span class="spot-block-label">Historia:</span> Forma parte de la nueva generación de espacios de ocio y miradores construidos sobre las laderas verdes de Tegallalang, al norte de Ubud.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Está ubicado en la zona de Tegallalang (no es la zona en sí, sino un recinto concreto sobre las terrazas) y destaca por sus niveles de piscinas escalonadas mirando hacia el valle.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir a diario aproximadamente de 8:00 a 20:00/21:00, con entrada o consumo mínimo orientativo que varía según zona de piscina o hamaca (habitualmente desde unos 100.000-150.000 IDR en adelante, y los columpios o extras se pagan aparte). Conviene reservar o llegar con tiempo si buscas sitio en primera línea.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Cretya+Ubud+Tegallalang+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Alas Harum (zona de Tegallalang)</div>
-        <p class="spot-summary">Un recinto de miradores, columpios y recorridos paisajísticos en la zona de Tegallalang, muy orientado al turismo de postureo; en mi opinión ha perdido su esencia y no merece la pena.</p>
-        <div class="spot-photo-slot"><img src="img/bali/alas-harum.jpeg" alt="Alas Harum en la zona de Tegallalang" /></div>
-        <p><span class="spot-block-label">Historia:</span> Se levantó en el corredor agrícola de Tegallalang, al norte de Ubud, combinando senderos ajardinados y espacios de cultivos con atracciones pensadas para redes sociales.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Pertenece a la zona de Tegallalang y reúne esculturas, miradores y columpios artificiales; sinceramente, se nota demasiado montado para la foto rápida y, bajo mi punto de vista, ha perdido la esencia y no merece la pena frente a otros lugares más auténticos.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir en horario diurno (aprox. de 7:00/8:00 a 19:00), con entrada básica orientativa en torno a 50.000 IDR y precios aparte para columpios, tirolinas o fotos especiales.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Alas+Harum+Tegallalang+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Mason Elephant Park (Santuario de elefantes)</div>
-        <p class="spot-summary">Un parque y recinto dedicado a los elefantes en el interior de Bali, con amplios jardines y zonas de visita organizadas.</p>
-        <div class="spot-photo-slot"><img src="img/bali/mason-elephant-park.jpeg" alt="Mason Elephant Park en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Se desarrolló como un complejo temático y de alojamiento/visita centrado en elefantes en el entorno verde de Taro, al norte de Ubud.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> En el recinto hay zonas ajardinadas con esculturas y espacios dedicados a la historia y el cuidado de estos animales en la isla.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Opera en horario diurno (habitualmente de 8:00 a 18:00) con entradas y pases organizados que varían según lo que incluya la visita (acceso al parque, alimentación o baño, con tarifas orientativas que suelen empezar en torno a varios cientos de miles de rupias). Revisa bien qué incluye cada pase y las condiciones de la visita antes de ir.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Mason+Elephant+Park+Taro+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Mancingan Rice Terrace (zona de Tegallalang)</div>
-        <p class="spot-summary">Un tramo de terrazas de arroz escalonadas en la zona de Tegallalang, más tranquilo para pasear entre bancales que los puntos más saturados.</p>
-        <div class="spot-photo-slot"><img src="img/bali/mancingan-rice-terrace.jpeg" alt="Mancingan Rice Terrace en la zona de Tegallalang" /></div>
-        <p><span class="spot-block-label">Historia:</span> Como el resto de bancales de la zona de Tegallalang, forma parte del legado agrícola del <em>subak</em>, el sistema tradicional de riego de Bali reconocido por la UNESCO.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Está en la zona de Tegallalang y permite ver de cerca los canales de agua y los escalones verdes sin tanta parafernalia de atracciones añadidas.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Se recorre a pie en horario diurno (aprox. de 7:00/8:00 a 18:00), con entrada o contribución local modesta orientativa (en torno a 25.000-50.000 IDR si aplica) y lleva calzado cómodo porque los bordes de los bancales pueden estar húmedos o irregulares.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Mancingan+Rice+Terrace+Tegallalang+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Gunung Kawi Tampaksiring</div>
-        <p class="spot-summary">Un conjunto de antiguos monumentos excavados en la roca junto a un valle verde y arrozales en Tampaksiring.</p>
-        <div class="spot-photo-slot"><img src="img/bali/gunung-kawi.jpeg" alt="Gunung Kawi Tampaksiring en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Sus nichos y fachadas talladas directamente en la pared de roca junto al río Pakerisan se vinculan a la dinastía Warmadewa y a la memoria real de la Bali antigua.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Las grandes hornacinas excavadas en la piedra imponen mucho por el entorno en el que están encajadas, rodeadas de palmeras y terrazas agrícolas.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir a diario aproximadamente de 8:00 a 17:00/18:00, con entrada orientativa en torno a 75.000 IDR adultos y 40.000 IDR niños (lleva sarong si entras a zonas de templo). Hay bastantes escaleras para bajar y subir, así que calcula tiempo con calma.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Gunung+Kawi+Tampaksiring+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Pura Tirta Empul</div>
-        <p class="spot-summary">Uno de los templos de agua más conocidos de Bali en Tampaksiring, famoso por su manantial sagrado y sus estanques de purificación.</p>
-        <div class="spot-photo-slot"><img src="img/bali/pura-tirta-empul.jpeg" alt="Pura Tirta Empul en Tampaksiring" /></div>
-        <p><span class="spot-block-label">Historia:</span> Es un templo histórico de manantial cuya fundación tradicional se sitúa en el siglo X (año 962 d. C.) en torno a una fuente natural considerada sagrada.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> El agua cristalina brota de un manantial en el interior y alimenta los estanques con caños donde fieles y visitantes realizan el ritual de purificación (<em>melukat</em>).</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Abre todos los días de 8:00 a 18:00 con entrada orientativa de 75.000 IDR adultos y 50.000 IDR niños. Es obligatorio llevar sarong (suele proporcionarse con la visita), y si vas a bañarte en los caños lleva ropa de cambio y ten en cuenta que taquilla o extras pueden tener coste aparte.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Tirta+Empul+Tampaksiring+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <!-- ESTE, INTERIOR Y NORTE -->
-      <h3 id="zona-este-norte" class="zone-heading">Este, interior y norte de Bali</h3>
-
-      <article class="spot-entry">
-        <div class="spot-name">Penataran Agung Lempuyang Temple</div>
-        <p class="spot-summary">Uno de los templos más conocidos del este de Bali, en altura, famoso por sus escalinatas y por enmarcar las vistas hacia el volcán Agung.</p>
-        <div class="spot-photo-slot"><img src="img/bali/lempuyang-temple.jpeg" alt="Penataran Agung Lempuyang Temple en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Forma parte de los grandes complejos de templos históricos de Karangasem, con una larga tradición espiritual en las laderas del monte Lempuyang.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> La famosa puerta partida con el volcán Agung de fondo es una de las fotos más buscadas de Bali, aunque en días nublados el volcán puede quedar tapado.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir a diario de 7:00 a 17:00/18:00, con entrada orientativa alrededor de 75.000 IDR por persona y transporte lanzadera/local si aplica (unos 50.000 IDR orientativos). Es obligatorio llevar sarong y conviene ir con margen de tiempo porque está lejos, hay escaleras y en los puntos concurridos se organizan turnos.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Penataran+Agung+Lempuyang+Temple+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Tirta Gangga</div>
-        <p class="spot-summary">Un antiguo palacio real de agua en el este de la isla lleno de estanques, fuentes, escalones y caminos sobre el agua.</p>
-        <div class="spot-photo-slot"><img src="img/bali/tirta-gangga.jpeg" alt="Tirta Gangga en Karangasem, Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Fue mandado construir en 1948 por el último rajá de Karangasem como residencia y espacio de jardines acuáticos.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> El nombre hace referencia al Ganges y el diseño mezcla estética balinesa con guiños ornamentales de otras influencias; en los estanques nadan peces enormes.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Abre todos los días de 6:00 a 19:00, con entrada orientativa de 90.000 IDR adultos y 45.000 IDR niños (y pequeños extras opcionales como comida para peces/barca o aparcamiento). Se recorre a pie con calma y encaja muy bien en la misma jornada por el este.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Tirta+Gangga+Karangasem+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Pura Jati Batur</div>
-        <p class="spot-summary">Un templo vinculado a la zona volcánica de Batur en el interior de Bali, enmarcado por un paisaje de montaña y caldera.</p>
-        <div class="spot-photo-slot"><img src="img/bali/pura-jati-batur.jpeg" alt="Pura Jati Batur en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> En el entorno de Batur la devoción local está estrechamente ligada al volcán y al lago, con santuarios que forman parte de la tradición espiritual de la zona.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Subir hacia la zona de Batur cambia por completo el paisaje respecto a Ubud, con aire de montaña y vistas amplias hacia el relieve volcánico.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir en horario diurno (aprox. de 8:00 a 17:00), con entrada o donativo local orientativo (en torno a 50.000 IDR si aplica) y uso de sarong; ten en cuenta que en altura puede hacer algo más de fresco.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Jati+Batur+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Templo Madre de Besakih (Pura Agung Besakih)</div>
-        <p class="spot-summary">El mayor y más importante complejo de templos del hinduismo balinés, situado en las laderas del monte Agung.</p>
-        <div class="spot-photo-slot"><img src="img/bali/templo-besakih.jpeg" alt="Templo Madre de Besakih en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Es el santuario principal de Bali, asentado en las faldas del monte Agung, el volcán más alto de la isla, con siglos de historia ceremonial.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> No es un templo único sino un conjunto amplísimo de santuarios dedicados a distintas deidades y clanes, donde se celebran las grandes festividades de Bali.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele operar en horario diurno (aprox. de 8:00 a 17:00), con entrada orientativa en torno a 150.000 IDR adultos y 80.000 IDR niños. Requiere sarong y calzado cómodo para caminar entre patios y escaleras; aclara bien de antemano qué incluye el transporte o guía si vas con conductor.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Agung+Besakih+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Kanto Lampo (cascada)</div>
-        <p class="spot-summary">Una cascada escalonada muy accesible en Gianyar, con el agua cayendo sobre roca oscura y un entorno verde muy resultón.</p>
-        <div class="spot-photo-slot"><img src="img/bali/kanto-lampo.jpeg" alt="Cascada Kanto Lampo en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Se trata de un salto de agua natural en la red de arroyos y barrancos volcánicos del centro de Bali, popularizado por su forma escalonada.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> A diferencia de cascadas de un único chorro vertical, aquí el agua se reparte en escalones de piedra oscura que generan un efecto muy característico.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir a diario aproximadamente de 7:00 a 17:00/18:00, con entrada local orientativa en torno a 25.000 IDR por persona. El descenso es corto pero las piedras pueden resbalar, así que lleva calzado con buen agarre.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Kanto+Lampo+Waterfall+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Sekumpul Waterfall (cascadas)</div>
-        <p class="spot-summary">Un conjunto de cascadas en el norte de Bali rodeado de selva y barrancos, con mucha fuerza y un entorno más salvaje.</p>
-        <div class="spot-photo-slot"><img src="img/bali/sekumpul-waterfall.jpeg" alt="Cascadas Sekumpul Waterfall en el norte de Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Ubicadas en la regencia de Buleleng, al norte de la isla, estas cascadas forman parte del relieve húmedo y montañoso del interior septentrional de Bali.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Más que una caída aislada, en el entorno de Sekumpul destacan varios saltos de agua entre vegetación densa y paredes húmedas que impresiona ver de cerca.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir en horario diurno (aprox. de 7:00/8:00 a 17:00), con entrada base orientativa en torno a 30.000 IDR (y posibles suplementos si se contrata guía o transporte interno en el recinto). Calcula bastante tiempo y energía porque hay tramos de bajada y subida con humedad y escalones.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Sekumpul+Waterfall+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Pura Ulun Danu Bratan</div>
-        <p class="spot-summary">Uno de los templos más icónicos de Bali, situado a orillas del lago Bratan en Bedugul con un ambiente de montaña más fresco.</p>
-        <div class="spot-photo-slot"><img src="img/bali/pura-ulun-danu-bratan.jpeg" alt="Pura Ulun Danu Bratan en el lago Bratan" /></div>
-        <p><span class="spot-block-label">Historia:</span> Fue levantado en el siglo XVII junto al lago Bratan y está dedicado a Dewi Danu, deidad de las aguas y los lagos vitales para la agricultura.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> La imagen del templo junto al agua del lago es una de las más conocidas de la isla y ha aparecido en billetes de rupia indonesia.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir a diario aproximadamente de 7:00 a 19:00, con entrada orientativa en torno a 100.000 IDR adultos y 75.000 IDR niños. Al estar en altura suele hacer más fresco que en la costa, así que lleva algo de abrigo ligero.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Pura+Ulun+Danu+Beratan+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Handara Gate</div>
-        <p class="spot-summary">La conocida puerta tradicional balinesa en la zona de Bedugul, enmarcada por vegetación de montaña y carretera de interior.</p>
-        <div class="spot-photo-slot"><img src="img/bali/handara-gate.jpeg" alt="Handara Gate en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Es la puerta de acceso tradicional situada en el entorno de Handara, en el corredor de montaña de Bedugul hacia el norte de Bali.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Su silueta simétrica y la carretera que lleva hacia ella la han convertido en una parada fotográfica muy habitual de paso por la zona.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Funciona en horario diurno (habitualmente de 7:00/8:00 a 17:00/18:00), con entrada orientativa en torno a 50.000 IDR por persona (y a veces esperas para hacerse la foto en horas punta). Encaja mejor como parada de paso al moverte por Bedugul.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Handara+Gate+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Twin Lakes (Lagos Buyan y Tamblingan)</div>
-        <p class="spot-summary">Dos lagos de cráter vecinos en las tierras altas del centro-norte de Bali, rodeados de bosque y miradores panorámicos.</p>
-        <div class="spot-photo-slot"><img src="img/bali/twin-lakes.jpeg" alt="Twin Lakes Buyan y Tamblingan en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Buyan y Tamblingan se formaron en una antigua caldera volcánica y forman parte del paisaje natural y tradicional de las tierras altas de Buleleng.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Aunque se les llama «lagos gemelos», están separados por una franja de bosque y desde los miradores de la carretera se aprecia bien el contraste entre ambos cuerpos de agua.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Los miradores y accesos de la zona son diurnos (aprox. de 7:00 a 18:00), con acceso libre en puntos de carretera y pequeñas tarifas o donativos puntuales si entras a miradores concretos o actividades en la orilla. Suele haber brisa fresca o niebla según la hora.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Twin+Lake+View+Point+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <!-- ULUWATU -->
-      <h3 id="zona-uluwatu" class="zone-heading">Uluwatu</h3>
-
-      <article class="spot-entry">
-        <div class="spot-name">Templo de Uluwatu (Pura Luhur Uluwatu)</div>
-        <p class="spot-summary">Un templo espectacular sobre un acantilado de unos 70 metros frente al océano Índico en la península de Bukit.</p>
-        <div class="spot-photo-slot"><img src="img/bali/uluwatu-temple.jpeg" alt="Templo de Uluwatu en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Es uno de los seis templos direccionales clave de Bali, levantado al borde del acantilado en el extremo suroeste de la península de Bukit con una larga tradición espiritual vinculada al mar.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Caminar junto al borde del acantilado con el oleaje rompiendo abajo y las vistas abiertas al Índico hace que sea uno de los enclaves costeros más imponentes de Bali.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> El templo abre todos los días de 7:00 a 19:00, con entrada orientativa de 60.000 IDR adultos y 40.000 IDR niños (sarong incluido y aparcamiento aparte). Vigila bien gafas, gorras y mochilas porque los monos son bastante listos en los senderos del templo.</p>
-        <div class="callout">
-          <strong>Danza del fuego (Kecak) en Uluwatu:</strong> Es muy famosa al atardecer en el anfiteatro del templo. Suele celebrarse a diario en torno a las <strong>18:00</strong> (y en ocasiones con una segunda sesión hacia las <strong>19:00</strong>, abriendo accesos desde las 16:00), con entrada aparte orientativa de 150.000 IDR adultos y 75.000 IDR niños. Conviene comprar entrada con antelación y llegar con margen para coger buen sitio.
-        </div>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Uluwatu+Temple+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Playas y calas de Uluwatu</div>
-        <p class="spot-summary">El litoral de la península de Bukit combina calas bajo acantilados, ambiente surfero y miradores al atardecer. Aquí tienes cada playa por separado para ubicarla mejor:</p>
-        <div class="spot-photo-slot"><img src="img/bali/playas-uluwatu.jpeg" alt="Playas y acantilados de Uluwatu en Bali" /></div>
-
-        <div class="beach-subblock">
-          <h4>Pantai Blue Point (Suluban)</h4>
-          <p>Conocida en el mundo del surf y por sus miradores y escalones entre formaciones rocosas junto al acantilado; tiene un ambiente muy surfero y vistas directas al mar.</p>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Blue+Point+Beach+Uluwatu+Bali" target="_blank" rel="noopener">Ver Pantai Blue Point en Google Maps →</a>
-        </div>
-
-        <div class="beach-subblock">
-          <h4>Balangan Beach</h4>
-          <p>Una playa amplia y alargada en la costa oeste de Bukit, muy cómoda para pasear, tomar algo junto a la arena y ver el atardecer con horizonte despejado.</p>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Balangan+Beach+Bali" target="_blank" rel="noopener">Ver Balangan Beach en Google Maps →</a>
-        </div>
-
-        <div class="beach-subblock">
-          <h4>Bingin Beach</h4>
-          <p>Una cala recogida con ambiente relajado y surfero a la que se baja por escaleras y callejones estrechos; con marea baja es más cómoda para caminar por la orilla.</p>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Bingin+Beach+Bali" target="_blank" rel="noopener">Ver Bingin Beach en Google Maps →</a>
-        </div>
-
-        <div class="beach-subblock">
-          <h4>Thomas Beach</h4>
-          <p>Una cala algo más tranquila y discreta cerca de Padang Padang/Uluwatu, rodeada de roca y con un acceso escalonado que ayuda a mantenerla menos bulliciosa.</p>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Thomas+Beach+Uluwatu+Bali" target="_blank" rel="noopener">Ver Thomas Beach en Google Maps →</a>
-        </div>
-
-        <div class="beach-subblock">
-          <h4>Dreamland Beach</h4>
-          <p>Una playa abierta enmarcada por acantilados claros y arena amplia, muy conocida entre quienes buscan espacio y oleaje en la zona de Pecatu.</p>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Dreamland+Beach+Bali" target="_blank" rel="noopener">Ver Dreamland Beach en Google Maps →</a>
-        </div>
-
-        <div class="beach-subblock">
-          <h4>Nunggalan Beach</h4>
-          <p>Una playa extensa y poco urbanizada en el sur de la península de Bukit; la bajada lleva su rato a pie, pero se siente mucho más salvaje y abierta que otras calas.</p>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Nunggalan+Beach+Bali" target="_blank" rel="noopener">Ver Nunggalan Beach en Google Maps →</a>
-        </div>
-
-        <div class="beach-subblock">
-          <h4>Nyang Nyang Beach</h4>
-          <p>Un arenal largo y muy abierto en la costa sur, con un entorno salvaje y acantilados; conviene revisar bien la bajada/subida y el mar antes de ir.</p>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Nyang+Nyang+Beach+Bali" target="_blank" rel="noopener">Ver Nyang Nyang Beach en Google Maps →</a>
-        </div>
-      </article>
-
-      <!-- CANGGU Y COSTA OESTE -->
-      <h3 id="zona-canggu" class="zone-heading">Canggu y costa oeste</h3>
-
-      <article class="spot-entry">
-        <div class="spot-name">Templo de Tanah Lot</div>
-        <p class="spot-summary">Uno de los templos costeros más icónicos de Bali, situado sobre una formación rocosa frente al mar en la costa oeste, en el camino/entorno hacia Canggu.</p>
-        <div class="spot-photo-slot"><img src="img/bali/tanah-lot.jpeg" alt="Templo de Tanah Lot en Bali" /></div>
-        <p><span class="spot-block-label">Historia:</span> Está vinculado a la tradición religiosa costera de Bali y a la figura del sacerdote javanés Dang Hyang Nirartha en el siglo XVI, convirtiéndose en un santuario emblemático del litoral oeste.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Cuando sube la marea, la roca queda rodeada por el agua y el templo parece aislado sobre el mar, creando una estampa muy clásica al caer la tarde.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir a diario aproximadamente de 6:00 a 19:00, con entrada orientativa en torno a 75.000 IDR adultos y 40.000 IDR niños. El acceso a la base rocosa depende de la marea y suele tener restricciones para visitantes, así que disfrútalo desde los miradores y calcula bien el tráfico de la zona de Canggu.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Tanah+Lot+Temple+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <!-- NUSA PENIDA -->
-      <h3 id="zona-penida" class="zone-heading">Nusa Penida</h3>
-
-      <article class="spot-entry">
-        <div class="spot-name">Diamond Beach y Atuh Beach</div>
-        <p class="spot-summary">Dos calas espectaculares en la zona sureste de Nusa Penida, rodeadas de paredes de roca y un mar de un azul muy intenso.</p>
-        <div class="spot-photo-slot"><img src="img/bali/diamond-atuh-beach.jpeg" alt="Diamond Beach y Atuh Beach en Nusa Penida" /></div>
-        <p><span class="spot-block-label">Historia:</span> Son enclaves naturales de la costa este/sureste de la isla que durante años estuvieron apartados y hoy son de los grandes atractivos de Nusa Penida.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Diamond Beach destaca por la formación rocosa en punta que asoma junto a la orilla, dándole su nombre.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Son visitas de día (habitualmente de 7:00/8:00 a 17:00/18:00), con entrada combinada orientativa en torno a 60.000 IDR por persona para Diamond y Atuh (además de posibles tasas insulares o aparcamiento). Llegar lleva tiempo por la carretera, bajar a la arena en Diamond Beach implica una escalera tallada en el acantilado y hay que tener mucho cuidado con el mar y las corrientes.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Diamond+Beach+Nusa+Penida" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Rumah Pohon (Tree House)</div>
-        <p class="spot-summary">Un mirador y estructura elevada en el este de Nusa Penida desde donde se dominan los acantilados y la costa.</p>
-        <div class="spot-photo-slot"><img src="img/bali/rumah-pohon.jpeg" alt="Rumah Pohon o Tree House en Nusa Penida" /></div>
-        <p><span class="spot-block-label">Historia:</span> Nació como mirador y alojamiento/estructura elevada en la ladera oriental de la isla, cerca de Atuh y Diamond Beach.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Desde arriba tienes una vista aérea muy chula de los islotes y de cómo cae el acantilado hacia el agua.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Funciona en horario diurno (aprox. de 7:00/8:00 a 17:00/18:00), con acceso al área orientativo en torno a 25.000 IDR por persona y un suplemento aparte si quieres hacer la foto/turno concreto en la estructura (alrededor de 75.000 IDR adicionales orientativos). Combínalo con Atuh y Diamond Beach para no hacer viajes en balde.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Rumah+Pohon+Tree+House+Nusa+Penida" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-
-      <article class="spot-entry">
-        <div class="spot-name">Kelingking Beach</div>
-        <p class="spot-summary">El mirador más famoso de Nusa Penida, con un acantilado que se adentra en el mar y unas vistas brutales desde arriba.</p>
-        <div class="spot-photo-slot"><img src="img/bali/kelingking-beach.jpeg" alt="Kelingking Beach en Nusa Penida" /></div>
-        <p><span class="spot-block-label">Historia:</span> Es uno de los puntos naturales más emblemáticos de la costa suroeste de Nusa Penida, convertido en imagen imprescindible de la isla.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> A la lengua de roca se la conoce como el «T-Rex» por su silueta alargada sobre el mar.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Suele abrir en horario diurno (aprox. de 7:00 a 17:00/18:00), con entrada orientativa en torno a 25.000 IDR adultos y 15.000 IDR niños (sin contar posibles tasas locales o aparcamiento). Verlo desde los miradores superiores es rápido y cómodo, pero bajar hasta la playa es una paliza física por lo empinado e irregular del camino; valora bien el tiempo y el calor antes de bajar.</p>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Kelingking+Beach+Nusa+Penida" target="_blank" rel="noopener">Ver en Google Maps →</a>
-      </article>
-    </section>
-
-    <section id="consejos" class="guide-section">
-      <h2>3. Consejos prácticos y errores a evitar</h2>
-      <ul>
-        <li><strong>Tiempos reales de desplazamiento:</strong> En Bali y Nusa Penida las distancias cortas en el mapa pueden llevar mucho más tiempo de lo previsto por el tráfico o el estado de las carreteras y accesos.</li>
-        <li><strong>Salir temprano y agrupar por zonas:</strong> Empezar pronto ayuda a evitar horas de mayor calor y aglomeraciones en templos, cascadas y miradores.</li>
-        <li><strong>Margen en traslados marítimos:</strong> Al cruzar a Nusa Penida o moverse entre bases, llevar margen horario evita apuros innecesarios.</li>
-      </ul>
-    </section>
-
-    <section id="recursos-bali" class="guide-section">
-      <h2>4. Enlaces y recursos útiles</h2>
-      <p class="muted-p">Próximamente iremos completando esta sección con los enlaces a las publicaciones y rutas de <strong>@puroturisteo</strong> y recursos prácticos para planificar el viaje.</p>
-      <a class="btn" href="index.html">← Volver a todos los destinos</a>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      Puro Turisteo • Guía de Bali y Nusa Penida.
-    </div>
-  </footer>
-</body>
-</html>
+        <div class="
