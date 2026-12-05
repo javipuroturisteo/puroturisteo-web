@@ -263,6 +263,38 @@
       margin-bottom: 7px;
     }
 
+    /* Tarjetas blancas para apartados informativos */
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    .info-card-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .info-card p:last-child,
+    .info-card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .inline-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(15, 118, 110, 0.35);
+    }
+
+    .inline-link:hover {
+      border-bottom-color: var(--accent);
+    }
+
     /* Imágenes de guía y mapas respetando proporción original */
     .guide-media {
       margin: 16px 0 22px;
@@ -559,13 +591,92 @@
     <!-- 2. PREPARA TU VIAJE -->
     <section id="prepara-viaje" class="guide-section">
       <h2>2. Prepara tu viaje</h2>
-      <p class="muted-p">Todo lo práctico que conviene dejar cerrado antes de subir al avión para entrar al país sin sorpresas y viajar tranquilo.</p>
+      <p>Todo lo que conviene dejar cerrado antes de subir al avión para entrar al país sin sorpresas y tener un viaje tranquilo.</p>
 
       <h3 id="visados-requisitos" class="zone-heading">Visados, documentación y requisitos de entrada</h3>
-      <p class="muted-p">Aquí añadiremos los detalles sobre pasaporte, visado a la llegada (VoA / e-VOA), declaración de aduanas, tasa turística de Bali y seguros recomendados.</p>
+
+      <article class="info-card">
+        <div class="info-card-title">Pasaporte</div>
+        <p>Ten listo tu pasaporte para viajar. El gobierno de Indonesia solicita una validez mínima de 6 meses en el momento de entrar en el país.</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Visado turístico (e-VOA)</div>
+        <p>Es el permiso de entrada a Indonesia. Permite una estancia de 30 días (prorrogable una vez por otros 30 días).</p>
+        <ul>
+          <li><strong>Precio:</strong> 500.000 IDR por persona (unos 28–32 € según el cambio).</li>
+          <li><strong>Cuándo hacerlo:</strong> Antes del viaje (tiene una validez de 90 días desde que se emite) o al llegar al aeropuerto (Visa on Arrival).</li>
+          <li><strong>Web oficial:</strong> <a class="inline-link" href="https://evisa.imigrasi.go.id" target="_blank" rel="noopener">evisa.imigrasi.go.id</a></li>
+          <li><strong>Consejo:</strong> Sácalo online antes de viajar. Te ahorrarás las colas de pago al aterrizar y podrás pasar directamente por las puertas automáticas (<em>autogates</em>) de inmigración en el aeropuerto de Denpasar.</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">All Indonesia Arrival Card</div>
+        <p>Es el formulario digital de entrada donde se unifican los datos de inmigración, la declaración de aduanas y el registro sanitario en un único documento.</p>
+        <ul>
+          <li><strong>Precio:</strong> Gratuito (nunca pagues por este trámite).</li>
+          <li><strong>Cuándo hacerlo:</strong> Dentro de los 3 días (72 horas) previos a tu llegada a Indonesia.</li>
+          <li><strong>Web / App oficial:</strong> <a class="inline-link" href="https://allindonesia.imigrasi.go.id" target="_blank" rel="noopener">allindonesia.imigrasi.go.id</a> (o a través de la app All Indonesia).</li>
+          <li><strong>Consejo:</strong> Al rellenarlo se genera un código QR por persona. Guárdalo en el móvil (haz captura de pantalla por si acaso) porque te lo pedirán al pasar el control tras recoger el equipaje.</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Tasa turística de Bali (Love Bali)</div>
+        <p>Es un impuesto provincial independiente del visado destinado a financiar la conservación cultural y medioambiental de la isla.</p>
+        <ul>
+          <li><strong>Precio:</strong> 150.000 IDR por persona (unos 8–10 €).</li>
+          <li><strong>Cuándo hacerlo:</strong> Antes de volar o al aterrizar en los mostradores habilitados del aeropuerto.</li>
+          <li><strong>Web / App oficial:</strong> <a class="inline-link" href="https://lovebali.baliprov.go.id" target="_blank" rel="noopener">lovebali.baliprov.go.id</a> (o en la app Love Bali).</li>
+          <li><strong>Consejo:</strong> Se paga por persona (incluidos niños) y por entrada a la provincia de Bali. Si visitas Nusa Penida o Nusa Lembongan no tienes que volver a pagarla porque forman parte de Bali; en cambio, si viajas a Lombok, las islas Gili o Java y regresas a Bali, vuelve a aplicarse. Guarda siempre el justificante con su QR en el teléfono.</li>
+        </ul>
+      </article>
 
       <h3 id="info-adicional" class="zone-heading">Información adicional</h3>
-      <p class="muted-p">Aquí iremos completando moneda y cambio (IDR), tarjetas sin comisiones, eSIM/internet, enchufes, botiquín básico y normas culturales en templos.</p>
+
+      <article class="info-card">
+        <div class="info-card-title">Moneda y cambio</div>
+        <ul>
+          <li><strong>Moneda:</strong> Rupia indonesia (IDR). Comprueba aquí <a class="inline-link" href="https://www.xe.com/currencyconverter/convert/?Amount=1&From=IDR&To=EUR" target="_blank" rel="noopener">el cambio a euros</a>.</li>
+          <li><strong>Efectivo:</strong> Imprescindible para <em>warungs</em>, templos, cascadas y aparcamientos. Lleva siempre billetes pequeños (10k–50k).</li>
+          <li><strong>Dónde sacar/cambiar:</strong> Evita el aeropuerto. Usa cajeros de bancos oficiales (BCA, BNI, Mandiri) o casas de cambio con el cartel <em>Authorized Money Changer</em> (cuenta siempre el dinero delante de ellos antes de irte).</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Tarjetas sin comisiones</div>
+        <p>Llevar siempre, en todos tus viajes, una tarjeta para pagos internacionales sin comisiones. Yo siempre uso <a class="inline-link" href="https://revolut.com/referral/?referral-code=francilloi!NOV2-26-VR-ES&geo-redirect" target="_blank" rel="noopener">Revolut</a>.</p>
+      </article>
+
+      <div class="callout">
+        <strong>Consejo:</strong> En cajeros y datáfonos elige siempre pagar en <strong>IDR</strong> si te dan a elegir. Así no te cobrarán comisiones disparatadas.
+      </div>
+
+      <article class="info-card">
+        <div class="info-card-title">eSIM e internet movil</div>
+        <ul>
+          <li><strong>eSIM:</strong> Recomiendo comprarla antes de viajar para tener datos nada más aterrizar. Yo siempre uso Holafly (<a class="inline-link" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">cómprala aquí</a> y tendrás un 5% con el código <strong>PUROTURISTEO</strong>).</li>
+          <li><strong>SIM física:</strong> Si prefieres comprarla allí, elige Telkomsel, la compañía con mejor cobertura en Bali e islas cercanas.</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Enchufes y electricidad</div>
+        <p>Usan clavijas tipo C y F (dos pines redondos) y voltaje de 230 V / 50 Hz. Exactamente igual que en España; puedes conectar tus cargadores directamente.</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Botiquín básico</div>
+        <ul>
+          <li><strong>Estómago:</strong> Probióticos, suero oral y antidiarreicos el Bali Belly puede estar en cualquier lado. Bebe y lávate los dientes siempre con agua embotellada.</li>
+          <li><strong>Imprescindibles:</strong> Repelente de mosquitos tropical, protector solar alto, analgésicos, tiritas/antiséptico y biodramina para los barcos a Nusa Penida o las Gili.</li>
+        </ul>
+      </article>
+
+      <div class="callout">
+        El <strong>Bali Belly</strong> es como se conoce de manera general en Indonesia a la diarrea del viajero. Suele afectar a los turistas en sus primeros días de viaje.
+      </div>
     </section>
 
     <!-- 3. CÓMO LLEGAR Y MOVERSE -->
