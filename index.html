@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Puro Turisteo — Guías de viaje por libre y sin postureo</title>
+  <title>Puro Turisteo — Guías de viaje</title>
   <style>
     :root {
       --bg: #faf8f5;
@@ -88,20 +88,8 @@
       font-size: 0.92rem;
     }
 
-    .btn-outline {
-      display: inline-block;
-      background: var(--surface);
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      text-decoration: none;
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-
     .hero {
-      padding: 48px 0 32px;
+      padding: 48px 0 34px;
       border-bottom: 1px solid var(--border);
     }
 
@@ -145,7 +133,7 @@
       font-size: clamp(1.6rem, 3.5vw, 2rem);
       line-height: 1.2;
       letter-spacing: -0.02em;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .section-intro {
@@ -154,68 +142,6 @@
       max-width: 700px;
     }
 
-    /* Tarjeta de presentación personal */
-    .about-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      display: flex;
-      gap: 22px;
-      align-items: center;
-    }
-
-    .about-photo {
-      flex: 0 0 180px;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #ece8e0;
-      border: 1px solid var(--border);
-    }
-
-    .about-photo img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .about-body {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .about-title {
-      font-size: 1.2rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
-    .about-body p {
-      margin-bottom: 10px;
-      font-size: 0.97rem;
-    }
-
-    .about-actions {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 12px;
-    }
-
-    @media (max-width: 620px) {
-      .about-card {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      .about-photo {
-        width: 100%;
-        max-width: 240px;
-        flex: none;
-      }
-    }
-
-    /* Rejilla de destinos */
     .destinations-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -275,56 +201,42 @@
       color: var(--muted);
     }
 
-    /* Tarjetas de descuentos y afiliados */
-    .perks-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
+    .status-pill {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
     }
 
-    .perk-card {
+    .info-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 18px 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
     }
 
-    .perk-badge {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
+    .info-card-title {
+      font-size: 1.12rem;
       font-weight: 800;
-      font-size: 0.8rem;
-      padding: 3px 9px;
-      border-radius: 8px;
       margin-bottom: 8px;
     }
 
-    .perk-title {
-      font-size: 1.1rem;
-      font-weight: 800;
+    .info-card p:last-child,
+    .info-card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
       margin-bottom: 6px;
-    }
-
-    .perk-desc {
-      font-size: 0.93rem;
-      color: var(--muted);
-    }
-
-    .promo-code {
-      display: inline-block;
-      background: var(--accent-soft);
-      border: 1px dashed var(--accent);
-      color: var(--text);
-      font-weight: 800;
-      font-size: 0.86rem;
-      padding: 4px 8px;
-      border-radius: 6px;
-      margin-top: 8px;
     }
 
     .inline-link {
@@ -332,12 +244,6 @@
       font-weight: 700;
       text-decoration: none;
       border-bottom: 1px solid rgba(15, 118, 110, 0.35);
-    }
-
-    .perk-note {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-top: 14px;
     }
 
     footer {
@@ -353,45 +259,25 @@
     <div class="container nav">
       <a class="brand" href="index.html">@puroturisteo</a>
       <nav class="nav-links">
-        <a href="#sobre-mi">Quién soy</a>
-        <a href="#asia">Destinos</a>
-        <a href="#recursos">Descuentos</a>
-        <a class="btn" href="bali.html">Guía de Bali</a>
+        <a href="#asia">Asia</a>
+        <a href="#europa">Europa</a>
+        <a href="#america">América</a>
+        <a id="recursos" class="btn" href="bali.html">Guía de Bali</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <div class="eyebrow">Viajes por libre • Sin postureo</div>
-      <h1>Guías prácticas para organizar tus viajes a tu ritmo</h1>
-      <p class="hero-lead">Aquí reúno lo que de verdad importa cuando preparas un viaje: tiempos reales, requisitos al día, qué merece la pena y qué se puede ahorrar.</p>
-      <a class="btn" href="bali.html">Ir a la guía de Bali y Nusa Penida →</a>
+      <div class="eyebrow">Puro Turisteo</div>
+      <h1>Guías prácticas para viajar por libre</h1>
+      <p class="hero-lead">Itinerarios, requisitos de entrada, desplazamientos y visitas organizadas por zonas para preparar tus viajes sin rodeos.</p>
+      <a class="btn" href="bali.html">Ver guía de Bali y Nusa Penida →</a>
     </section>
 
-    <!-- PRESENTACIÓN PERSONAL -->
-    <section id="sobre-mi" class="home-section">
-      <h2>Quién hay detrás de @puroturisteo</h2>
-      <div class="about-card">
-        <div class="about-photo">
-          <img src="img/sobre-mi.jpeg" alt="Javi, creador de Puro Turisteo, de viaje" />
-        </div>
-        <div class="about-body">
-          <div class="about-title">Hola, soy Javi</div>
-          <p>Me gusta planificar los viajes con cabeza, cuadrar rutas sin ir corriendo de un lado a otro y contar las cosas tal como son, con lo bueno y con lo que no convence tanto.</p>
-          <p>En Instagram comparto rutas, detalles culturales y rincones reales; aquí dejo las guías ordenadas para que tengas toda la información a mano cuando estés montando tu viaje.</p>
-          <div class="about-actions">
-            <a class="btn-outline" href="bali.html">Ver guía de Bali</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DESTINOS -->
     <section id="asia" class="home-section">
-      <h2>Guías por destino</h2>
-      <p class="section-intro">Empezamos por Asia con la guía completa de Bali y Nusa Penida, pensada para organizar bases, traslados y visitas sin perder tiempo.</p>
-
+      <h2>Asia</h2>
+      <p class="section-intro">Destinos asiáticos con información práctica para organizar rutas, transportes y visitas por zonas.</p>
       <div class="destinations-grid">
         <article class="dest-card">
           <div class="dest-thumb">
@@ -399,66 +285,97 @@
           </div>
           <div class="dest-body">
             <div>
-              <div class="dest-tag">Asia • Guía activa</div>
+              <div class="dest-tag">Indonesia</div>
               <div class="dest-title">Bali y Nusa Penida</div>
-              <p class="dest-desc">Requisitos de entrada, cómo moverse, visitas por zonas, gastronomía, rutas y recursos prácticos.</p>
+              <p class="dest-desc">Documentación, cómo moverse, visitas por zonas, gastronomía, rutas y recursos útiles.</p>
             </div>
             <div>
               <a class="btn" href="bali.html">Abrir guía →</a>
             </div>
           </div>
         </article>
+
+        <article class="dest-card">
+          <div class="dest-body">
+            <div>
+              <div class="dest-tag">Próximamente</div>
+              <div class="dest-title">Japón</div>
+              <p class="dest-desc">Guía en preparación con rutas, pases, barrios y visitas esenciales.</p>
+            </div>
+            <div>
+              <span class="status-pill">En preparación</span>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- DESCUENTOS Y AFILIADOS -->
-    <section id="recursos" class="home-section">
-      <h2>Descuentos y básicos que uso en mis viajes</h2>
-      <p class="section-intro">Servicios que llevo o utilizo cuando viajo, reunidos aquí por si te ayudan a ahorrar algo en tu preparación.</p>
-
-      <div class="perks-grid">
-        <article class="perk-card">
-          <div>
-            <div class="perk-badge">Seguro de viaje</div>
-            <div class="perk-title">Heymondo</div>
-            <p class="perk-desc">Cobertura médica y de viaje para moverte con tranquilidad fuera de casa.</p>
-          </div>
-          <div>
-            <a class="inline-link" href="#enlace-heymondo">Ver descuento Heymondo →</a>
-          </div>
-        </article>
-
-        <article class="perk-card">
-          <div>
-            <div class="perk-badge">Internet y eSIM</div>
-            <div class="perk-title">Holafly</div>
-            <p class="perk-desc">Datos desde el aterrizaje sin depender de wifi ni buscar SIM en el aeropuerto.</p>
-            <div class="promo-code">Código: PUROTURISTEO (5% dto.)</div>
-          </div>
-          <div>
-            <a class="inline-link" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">Ir a Holafly con descuento →</a>
+    <section id="europa" class="home-section">
+      <h2>Europa</h2>
+      <p class="section-intro">Escapadas y rutas por ciudades y regiones europeas.</p>
+      <div class="destinations-grid">
+        <article class="dest-card">
+          <div class="dest-body">
+            <div>
+              <div class="dest-tag">Próximamente</div>
+              <div class="dest-title">Ámsterdam y alrededores</div>
+              <p class="dest-desc">Guía en preparación con recorridos a pie, museos, canales y excursiones cercanas.</p>
+            </div>
+            <div>
+              <span class="status-pill">En preparación</span>
+            </div>
           </div>
         </article>
 
-        <article class="perk-card">
-          <div>
-            <div class="perk-badge">Pagos en viaje</div>
-            <div class="perk-title">Revolut</div>
-            <p class="perk-desc">Tarjeta práctica para pagos y retiradas en moneda extranjera evitando comisiones innecesarias.</p>
-          </div>
-          <div>
-            <a class="inline-link" href="https://revolut.com/referral/?referral-code=francilloi!NOV2-26-VR-ES&geo-redirect" target="_blank" rel="noopener">Abrir Revolut →</a>
+        <article class="dest-card">
+          <div class="dest-body">
+            <div>
+              <div class="dest-tag">Próximamente</div>
+              <div class="dest-title">París y Disneyland Paris</div>
+              <p class="dest-desc">Guía en preparación para organizar la ciudad y los parques sin perder tiempo.</p>
+            </div>
+            <div>
+              <span class="status-pill">En preparación</span>
+            </div>
           </div>
         </article>
       </div>
+    </section>
 
-      <p class="perk-note">Algunos enlaces de esta página son de afiliación: si reservas o contratas a través de ellos, a ti te cuesta lo mismo (o tienes descuento) y a mí me ayuda a mantener el proyecto.</p>
+    <section id="america" class="home-section">
+      <h2>América</h2>
+      <p class="section-intro">Grandes ciudades y rutas al otro lado del charco.</p>
+      <div class="destinations-grid">
+        <article class="dest-card">
+          <div class="dest-body">
+            <div>
+              <div class="dest-tag">Próximamente</div>
+              <div class="dest-title">Nueva York</div>
+              <p class="dest-desc">Guía en preparación con planificación por barrios, transportes y visitas clave.</p>
+            </div>
+            <div>
+              <span class="status-pill">En preparación</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <h2>Recursos básicos de viaje</h2>
+      <article class="info-card">
+        <div class="info-card-title">Conectividad y pagos</div>
+        <ul>
+          <li><strong>eSIM Holafly:</strong> <a class="inline-link" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">Enlace con descuento</a> (5% con el código <strong>PUROTURISTEO</strong>).</li>
+          <li><strong>Tarjeta Revolut:</strong> <a class="inline-link" href="https://revolut.com/referral/?referral-code=francilloi!NOV2-26-VR-ES&geo-redirect" target="_blank" rel="noopener">Enlace de invitación</a> para pagos y retiradas en viaje.</li>
+        </ul>
+      </article>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      Puro Turisteo • Guías de viaje por libre y sin postureo.
+      Puro Turisteo • Guías de viaje.
     </div>
   </footer>
 </body>
