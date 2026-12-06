@@ -14,6 +14,12 @@
       --accent-soft: #e6f4f1;
       --border: #e6e2da;
       --hero-image: url("img/bali/hero-bali.jpeg");
+      --yellow-bg: #fef9c3;
+      --yellow-text: #713f12;
+      --yellow-border: #fde047;
+      --green-bg: #dcfce7;
+      --green-text: #14532d;
+      --green-border: #86efac;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -272,17 +278,126 @@
       margin-bottom: 16px;
     }
 
+    .info-card-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
     .info-card-title {
       font-size: 1.14rem;
       font-weight: 800;
       color: var(--text);
-      margin-bottom: 8px;
+      margin-bottom: 0;
     }
 
     .info-card p:last-child,
     .info-card ul:last-child,
-    .info-card .tip-card:last-child {
+    .info-card .tip-card:last-child,
+    .info-card .green-tag-card:last-child {
       margin-bottom: 0;
+    }
+
+    /* Etiqueta amarilla */
+    .yellow-tag {
+      display: inline-block;
+      background: var(--yellow-bg);
+      color: var(--yellow-text);
+      border: 1px solid var(--yellow-border);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 999px;
+      line-height: 1.35;
+    }
+
+    /* Etiqueta verde */
+    .green-tag-card {
+      position: relative;
+      background: var(--green-bg);
+      color: var(--green-text);
+      border: 1px solid var(--green-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    .green-tag-title {
+      font-weight: 800;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .travel-times-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 18px;
+      padding-right: 28px;
+    }
+
+    .travel-times-list li {
+      margin-bottom: 0;
+      font-weight: 600;
+      font-size: 0.93rem;
+    }
+
+    @media (max-width: 560px) {
+      .travel-times-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .clock-corner {
+      position: absolute;
+      right: 12px;
+      bottom: 10px;
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    /* Iconos centrados Grab y Gojek */
+    .ride-apps-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      margin: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .ride-app-item {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .civitatis-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(15, 118, 110, 0.25);
+      color: var(--accent);
+      font-weight: 800;
+      text-decoration: none;
+      font-size: 0.94rem;
+    }
+
+    .civitatis-box:hover {
+      background: #d6ece7;
     }
 
     /* Tarjeta verde independiente para consejos dentro de tarjetas blancas */
@@ -529,6 +644,7 @@
             <ul class="toc-sub">
               <li><a href="#transporte-aeropuerto">Transporte desde el aeropuerto</a></li>
               <li><a href="#muevete-isla">Muévete por la isla</a></li>
+              <li><a href="#muevete-islas">Muévete entre islas</a></li>
             </ul>
           </li>
           <li>
@@ -714,17 +830,132 @@
     <!-- 3. CÓMO LLEGAR Y MOVERSE -->
     <section id="llegar-moverse" class="guide-section">
       <h2>3. Cómo llegar y moverse</h2>
-      <p class="muted-p">Cómo salir del aeropuerto de Denpasar y moverse entre zonas de Bali y hacia Nusa Penida sin perder medio viaje en traslados.</p>
+      <p>Aquí te cuento cuales son las opciones que tienes para ir desde el aeropuerto de Denpasar (único aeropuerto de la isla) hacia tu hotel así como los tiempos estimados de viaje.</p>
+      <p>Ya te aviso que en Bali desarrollarás tu paciencia con el tráfico si no la tienes.</p>
 
       <h3 id="transporte-aeropuerto" class="zone-heading">Transporte desde el aeropuerto</h3>
-      <p class="muted-p">Aquí detallaremos las opciones desde el Aeropuerto Internacional Ngurah Rai (DPS) hacia Ubud o el sur: conductor privado acordado, Grab/Gojek y tiempos orientativos.</p>
 
-      <h3 id="muevete-isla" class="zone-heading">Muévete por la isla</h3>
-      <ul>
-        <li><strong>Tiempos reales de desplazamiento:</strong> En Bali y Nusa Penida las distancias cortas en el mapa pueden llevar mucho más tiempo de lo previsto por el tráfico o el estado de las carreteras y accesos.</li>
-        <li><strong>Salir temprano y agrupar por zonas:</strong> Empezar pronto ayuda a evitar horas de mayor calor y aglomeraciones en templos, cascadas y miradores.</li>
-        <li><strong>Margen en traslados marítimos:</strong> Al cruzar en barco rápido a Nusa Penida o moverse entre bases, llevar margen horario evita apuros innecesarios.</li>
-      </ul>
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Traslado privado</span>
+        </div>
+        <p>Resérvalo antes de comenzar tu viaje. Pregunta en tu hotel o resérvalo en alguna web de experiencias antes.</p>
+        <p>El conductor te esperará en la zona de llegadas con un cartel con tu nombre.</p>
+        <p>Es la alternativa más cómoda si llegas de noche o llevas bastante equipaje.</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Taxi oficial</span>
+        </div>
+        <p>En el aeropuerto encontrarás mostradores de taxis donde puedes contratar el trayecto hasta tu hotel.</p>
+        <p>Te aconsejo confirmar el precio antes de subir.</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Grab o Gojek</span>
+          <span class="yellow-tag">Mi recomendación🤩</span>
+        </div>
+        <p>Son el Uber de Indonesia. Puedes solicitar un coche desde el móvil, consultar el precio y pagar a través de la aplicación o en efectivo, según las opciones disponibles.</p>
+
+        <div class="ride-apps-center" aria-label="Iconos de las apps Grab y Gojek">
+          <div class="ride-app-item">
+            <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true">
+              <rect width="56" height="56" rx="14" fill="#00B14F" />
+              <text x="28" y="34" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="14">Grab</text>
+            </svg>
+            <span>Grab</span>
+          </div>
+
+          <div class="ride-app-item">
+            <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true">
+              <rect width="56" height="56" rx="14" fill="#00AA13" />
+              <circle cx="28" cy="28" r="14.5" fill="none" stroke="#ffffff" stroke-width="3.2" />
+              <circle cx="28" cy="28" r="4.5" fill="#ffffff" />
+            </svg>
+            <span>Gojek</span>
+          </div>
+        </div>
+
+        <p>Ambas cuentan con puntos de recogida específicos en el aeropuerto.</p>
+      </article>
+
+      <div class="green-tag-card" aria-label="Tiempos estimados de viaje">
+        <span class="green-tag-title">Tiempos estimados de viaje</span>
+        <ul class="travel-times-list">
+          <li>Kuta 15-30 min</li>
+          <li>Seminyak 30-60 min</li>
+          <li>Canggu 45-90 min</li>
+          <li>Uluwatu 45-75 min</li>
+          <li>Ubud 1-2 horas</li>
+          <li>Sanur 30-45 min</li>
+        </ul>
+        <span class="clock-corner" aria-hidden="true">🕒</span>
+      </div>
+
+      <h3 id="muevete-isla" class="zone-heading">Muévete por la Isla</h3>
+      <p>Tanto en Bali como en las islas de Nusa, aunque la distancia sea corta, los trayectos pueden llevarte mucho más tiempo del esperado. Principalmente por la cantidad de tráfico y el estado de las carreteras.</p>
+
+      <div class="green-tag-card">
+        <strong>Regla número 1:</strong> nunca te fíes de los tiempos de Google Maps 😅
+      </div>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Moto</span>
+        </div>
+        <p>La opción más habitual para moverte con libertad y evitar atascos. Puedes alquilar una por días, pero recuerda que necesitas permiso de conducir adecuado y experiencia. Son muy comunes los accidentes entre los turistas.</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Grab y Gojek</span>
+          <span class="yellow-tag">Mi recomendación para trayectos cortos🤩</span>
+        </div>
+        <p>Puedes pedir coche o moto para trayectos puntuales.</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Taxi</span>
+        </div>
+        <p>Acuerda el precio antes de iniciar el trayecto</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Conductor privado</span>
+          <span class="yellow-tag">Mi recomendación para rutas largas🤩</span>
+        </div>
+        <p>Puedes contratar un conductor por horas o para todo el día.</p>
+        <p>Yo los contraté a través de <a class="inline-link" href="https://www.viator.com/searchResults/all?text=ch%C3%B3fer%20Bali" target="_blank" rel="noopener">Viator (búsqueda de «chófer Bali»)</a>.</p>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Coche de alquiler</span>
+        </div>
+        <p>Recorre la isla a tu ritmo. Imprescindible alto nivel de paciencia.</p>
+      </article>
+
+      <h3 id="muevete-islas" class="zone-heading">Muévete entre islas</h3>
+
+      <article class="info-card">
+        <p>La forma más habitual de desplazarte entre Bali y las islas cercanas (Nusa Penida, Nusa Lembongan, Islas Gili o Lombok) es en barco rápido.</p>
+        <p>Yo reservé con Civitatis que tienen todas las opciones posibles y encima contacto directo durante todo el viaje y en español para resolverte cualquier problema.</p>
+        <a class="civitatis-box" href="https://www.civitatis.com/es/buscar/?q=traslado+Bali+Nusa+penida+Gili+lombok" target="_blank" rel="noopener">
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" rx="6" fill="#E11D48" />
+            <text x="12" y="16" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="11">C</text>
+          </svg>
+          <span>Civitatis: traslado Bali Nusa penida Gili lombok →</span>
+        </a>
+      </article>
+
+      <div class="green-tag-card">
+        <strong>Mi recomendación:</strong> reserva los desplazamientos en barco con tiempo sobre todo si viajas en temporada alta
+      </div>
     </section>
 
     <!-- 4. QUÉ VER Y HACER POR ZONAS -->
