@@ -162,24 +162,36 @@
       text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
     }
 
-    @media (max-width: 640px) {
+       @media (max-width: 640px) {
       .hero {
-        min-height: 380px;
+        min-height: 410px;
         align-items: flex-end;
-        padding: 36px 0 32px;
+        padding: 32px 0 28px;
       }
 
       .hero::before {
-        background-position: 68% 20%;
+        background-position: 76% 18%;
       }
 
       .hero::after {
         background: linear-gradient(
           to top,
-          rgba(10, 18, 17, 0.86) 0%,
-          rgba(10, 18, 17, 0.62) 55%,
-          rgba(10, 18, 17, 0.22) 100%
+          rgba(10, 18, 17, 0.88) 0%,
+          rgba(10, 18, 17, 0.64) 58%,
+          rgba(10, 18, 17, 0.16) 100%
         );
+      }
+
+      .hero-content {
+        max-width: 78%;
+      }
+
+      .hero h1 {
+        font-size: 1.75rem;
+      }
+
+      .hero p {
+        font-size: 0.94rem;
       }
     }
 
