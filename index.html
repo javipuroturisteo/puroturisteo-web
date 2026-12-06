@@ -13,9 +13,14 @@
       --accent: #0f766e;
       --accent-soft: #e6f4f1;
       --border: #e6e2da;
+      --hero-bg: url("img/portada-javi.jpeg");
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -36,7 +41,7 @@
       padding: 18px 0;
       position: sticky;
       top: 0;
-      z-index: 10;
+      z-index: 20;
     }
 
     .nav {
@@ -51,6 +56,8 @@
       font-weight: 800;
       font-size: 1.15rem;
       letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
     }
 
     .nav-links {
@@ -67,6 +74,10 @@
       font-size: 0.95rem;
     }
 
+    .nav-links a:not(.btn):hover {
+      color: var(--accent);
+    }
+
     .btn {
       display: inline-block;
       background: var(--accent);
@@ -78,13 +89,54 @@
       font-size: 0.95rem;
     }
 
+    /* Portada a ancho completo con una sola imagen */
     .hero {
-      padding: 48px 0 32px;
+      position: relative;
+      overflow: hidden;
+      min-height: 410px;
+      display: flex;
+      align-items: center;
+      background-color: #162422;
+      border-bottom: 1px solid var(--border);
+      padding: 48px 0;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--hero-bg);
+      background-size: cover;
+      background-position: center 25%;
+      z-index: 0;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(10, 18, 17, 0.78) 0%,
+        rgba(10, 18, 17, 0.54) 52%,
+        rgba(10, 18, 17, 0.18) 100%
+      );
+      z-index: 1;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+
+    .hero-content {
+      max-width: 560px;
     }
 
     .badge {
       display: inline-block;
-      background: var(--accent-soft);
+      background: rgba(230, 244, 241, 0.92);
       color: var(--accent);
       font-weight: 700;
       font-size: 0.85rem;
@@ -94,17 +146,111 @@
     }
 
     h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
+      font-size: clamp(2rem, 4.6vw, 2.85rem);
       line-height: 1.15;
       margin-bottom: 14px;
       letter-spacing: -0.03em;
+      color: #ffffff;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
     }
 
     .hero p {
-      color: var(--muted);
-      font-size: 1.06rem;
-      max-width: 700px;
+      color: rgba(255, 255, 255, 0.95);
+      font-size: 1.03rem;
+      line-height: 1.55;
       margin-bottom: 22px;
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        min-height: 380px;
+        align-items: flex-end;
+        padding: 36px 0 32px;
+      }
+
+      .hero::before {
+        background-position: 68% 20%;
+      }
+
+      .hero::after {
+        background: linear-gradient(
+          to top,
+          rgba(10, 18, 17, 0.86) 0%,
+          rgba(10, 18, 17, 0.62) 55%,
+          rgba(10, 18, 17, 0.22) 100%
+        );
+      }
+    }
+
+    /* Bloque de descuentos para tu viaje */
+    .discounts-section {
+      padding: 34px 0 14px;
+    }
+
+    .discounts-heading {
+      text-align: center;
+      font-size: clamp(1.5rem, 3.2vw, 1.9rem);
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .discounts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    @media (max-width: 640px) {
+      .discounts-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .discount-card {
+      background: #0b0d0c;
+      color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      min-height: 145px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      gap: 8px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .discount-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .discount-brand-heymondo {
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: #22c55e;
+      line-height: 1.1;
+    }
+
+    .discount-brand-holafly {
+      font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      color: #ff4d6d;
+      line-height: 1.1;
+    }
+
+    .discount-sub {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 600;
     }
 
     section {
@@ -309,7 +455,7 @@
 <body>
   <header>
     <div class="container nav">
-      <div class="brand">@puroturisteo</div>
+      <a class="brand" href="index.html">@puroturisteo</a>
       <nav class="nav-links">
         <a href="#asia">Asia</a>
         <a href="#europa">Europa</a>
@@ -320,168 +466,78 @@
     </div>
   </header>
 
-  <main class="container">
+  <main>
     <section class="hero">
-      <span class="badge">Rutas reales • Viajar por libre</span>
-      <h1>Viajar más y sin líos: rutas, experiencias y lo que no te cuentan.</h1>
-      <p>Mis viajes, rutas y recomendaciones prácticas ordenadas por continentes para planificar por tu cuenta con información real, tiempos y consejos útiles.</p>
-      <a class="btn" href="#asia">Explorar destinos</a>
-    </section>
-
-    <!-- CONTINENTE: ASIA -->
-    <section id="asia" class="continent-section">
-      <div class="continent-header">
-        <h2 class="continent-title">Asia</h2>
-        <span class="continent-count">4 destinos</span>
-      </div>
-      <div class="grid">
-        <article class="destination-card">
-          <img src="bali.jpeg" alt="Bali, Nusa Penida, Gili Trawangan y Uluwatu" />
-          <div class="destination-top">
-            <h3><a href="bali.html">Bali y alrededores</a></h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Bali, Nusa Penida, Gili Trawangan y Uluwatu: zonas, traslados y consejos del viaje.</p>
-            <a class="destination-link" href="bali.html">Abrir guía →</a>
-          </div>
-        </article>
-
-        <article class="destination-card">
-          <img src="japon.jpeg" alt="Japón: Tokio, Osaka, Nara, Hiroshima y Kioto" />
-          <div class="destination-top">
-            <h3>Japón</h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Tokio, Osaka, Nara, Hiroshima y Kioto: recorridos, desplazamientos y consejos.</p>
-            <span class="destination-status">Próximamente</span>
-          </div>
-        </article>
-
-        <article class="destination-card">
-          <img src="shanghai-escala.jpeg" alt="Escala de 8 horas en Shanghái" />
-          <div class="destination-top">
-            <h3>Escala en Shanghái (8 h)</h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Cómo aprovechar una escala larga de 8 horas en Shanghái con margen y organización.</p>
-            <span class="destination-status">Próximamente</span>
-          </div>
-        </article>
-
-        <article class="destination-card">
-          <img src="disneyland-shanghai.jpeg" alt="Disneyland Shanghái" />
-          <div class="destination-top">
-            <h3>Disneyland Shanghái</h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Experiencia en el parque, organización del día y consejos útiles para visitarlo.</p>
-            <span class="destination-status">Próximamente</span>
-          </div>
-        </article>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="badge">Rutas reales • Viajar por libre</span>
+          <h1>Viajar más y sin líos: rutas, experiencias y lo que no te cuentan.</h1>
+          <p>Soy Javi y te traigo mis viajes, rutas y recomendaciones prácticas ordenadas por continentes para planificar por tu cuenta con información real, tiempos y consejos útiles.</p>
+          <a class="btn" href="#asia">Explorar destinos</a>
+        </div>
       </div>
     </section>
 
-    <!-- CONTINENTE: EUROPA -->
-    <section id="europa" class="continent-section">
-      <div class="continent-header">
-        <h2 class="continent-title">Europa</h2>
-        <span class="continent-count">3 destinos</span>
-      </div>
-      <div class="grid">
-        <article class="destination-card">
-          <img src="amsterdam.jpeg" alt="Ámsterdam" />
-          <div class="destination-top">
-            <h3>Ámsterdam</h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Paseos, zonas, museos, alrededores y recomendaciones prácticas de la escapada.</p>
-            <span class="destination-status">Próximamente</span>
-          </div>
-        </article>
-
-        <article class="destination-card">
-          <img src="paris.jpeg" alt="París" />
-          <div class="destination-top">
-            <h3>París</h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Recorrido por la ciudad, organización de tiempos y planes recomendados.</p>
-            <span class="destination-status">Próximamente</span>
-          </div>
-        </article>
-
-        <article class="destination-card">
-          <img src="disneyland-paris.jpeg" alt="Disneyland París" />
-          <div class="destination-top">
-            <h3>Disneyland París</h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Consejos prácticos, organización de días y detalles útiles para el parque.</p>
-            <span class="destination-status">Próximamente</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- CONTINENTE: AMÉRICA -->
-    <section id="america" class="continent-section">
-      <div class="continent-header">
-        <h2 class="continent-title">América</h2>
-        <span class="continent-count">1 destino</span>
-      </div>
-      <div class="grid">
-        <article class="destination-card">
-          <img src="nueva-york.jpeg" alt="Nueva York" />
-          <div class="destination-top">
-            <h3>Nueva York</h3>
-          </div>
-          <div class="destination-bottom">
-            <p>Planes por zonas, organización del itinerario y consejos prácticos.</p>
-            <span class="destination-status">Próximamente</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- RECURSOS ÚTILES -->
-    <section id="recursos" class="continent-section">
-      <div class="continent-header">
-        <h2 class="continent-title">Recursos útiles para planificar</h2>
-      </div>
-      <p class="section-intro">Un espacio fijo para tener siempre a mano lo que uso o recomiendo al preparar un viaje.</p>
-      <div class="grid">
-        <article class="card">
-          <div>
-            <h3>Seguro de viaje</h3>
-            <p>Espacio listo para dejar tu enlace y descuento habitual de viaje.</p>
-          </div>
-          <span class="status-note">Listo para enlazar</span>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>Rutas y guías en Instagram</h3>
-            <p>Reels, recomendaciones puntuales y experiencias directas en @puroturisteo.</p>
-          </div>
-          <a class="card-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ir a @puroturisteo →</a>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>Consejos prácticos</h3>
-            <p>Detalles de logística, reservas y errores frecuentes para afinar cualquier ruta.</p>
-          </div>
-          <span class="status-note">En preparación</span>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer>
     <div class="container">
-      Puro Turisteo • Guías y rutas prácticas para viajar por libre.
-    </div>
-  </footer>
-</body>
-</html>
+      <!-- DESCUENTOS PARA TU VIAJE -->
+      <section class="discounts-section" aria-label="Descuentos para tu viaje">
+        <h2 class="discounts-heading">Descuentos para tu viaje</h2>
+        <div class="discounts-grid">
+          <!-- Sustituye el href="#enlace-heymondo" por tu enlace de afiliado de Heymondo -->
+          <a class="discount-card" href="#enlace-heymondo" target="_blank" rel="noopener">
+            <span class="discount-brand-heymondo">Heymondo</span>
+            <span class="discount-sub">Descuento en tu seguro de viaje</span>
+          </a>
 
+          <a class="discount-card" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">
+            <span class="discount-brand-holafly">Holafly</span>
+            <span class="discount-sub">5% dto. con el código PUROTURISTEO</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTINENTE: ASIA -->
+      <section id="asia" class="continent-section">
+        <div class="continent-header">
+          <h2 class="continent-title">Asia</h2>
+          <span class="continent-count">4 destinos</span>
+        </div>
+        <div class="grid">
+          <article class="destination-card">
+            <img src="bali.jpeg" alt="Bali, Nusa Penida, Gili Trawangan y Uluwatu" />
+            <div class="destination-top">
+              <h3><a href="bali.html">Bali y alrededores</a></h3>
+            </div>
+            <div class="destination-bottom">
+              <p>Bali, Nusa Penida, Gili Trawangan y Uluwatu: zonas, traslados y consejos del viaje.</p>
+              <a class="destination-link" href="bali.html">Abrir guía →</a>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <img src="japon.jpeg" alt="Japón: Tokio, Osaka, Nara, Hiroshima y Kioto" />
+            <div class="destination-top">
+              <h3>Japón</h3>
+            </div>
+            <div class="destination-bottom">
+              <p>Tokio, Osaka, Nara, Hiroshima y Kioto: recorridos, desplazamientos y consejos.</p>
+              <span class="destination-status">Próximamente</span>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <img src="shanghai-escala.jpeg" alt="Escala de 8 horas en Shanghái" />
+            <div class="destination-top">
+              <h3>Escala en Shanghái (8 h)</h3>
+            </div>
+            <div class="destination-bottom">
+              <p>Cómo aprovechar una escala larga de 8 horas en Shanghái con margen y organización.</p>
+              <span class="destination-status">Próximamente</span>
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <img src="disneyland-shanghai.jpeg" alt="Disneyland Shanghái" />
+            <div class="destination-top">
+              <h3>Disneyland Shanghái</h3>
+            </div>
