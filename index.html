@@ -256,13 +256,6 @@
       letter-spacing: -0.02em;
     }
 
-    .section-intro {
-      color: var(--muted);
-      font-size: 0.98rem;
-      margin-bottom: 24px;
-      max-width: 720px;
-    }
-
     .continent-section {
       padding: 24px 0;
       border-top: 1px solid var(--border);
@@ -312,7 +305,7 @@
       }
     }
 
-    /* Tarjetas de destino: título arriba y descripción + enlace abajo */
+    /* Tarjetas de destino y publicaciones destacadas: título arriba y descripción + enlace abajo */
     .destination-card {
       position: relative;
       aspect-ratio: 4 / 5;
@@ -401,39 +394,47 @@
       font-weight: 600;
     }
 
-    /* Tarjetas normales para recursos */
-    .card {
+    /* Cabecera de perfil para el bloque de Instagram */
+    .ig-showcase-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 18px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+
+    .ig-profile {
       display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
+      align-items: center;
+      gap: 14px;
     }
 
-    .card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 6px;
+    .ig-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
     }
 
-    .card p {
+    .ig-handle {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .ig-bio {
       color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .card-link {
-      color: var(--accent);
-      font-weight: 700;
-      text-decoration: none;
-      font-size: 0.92rem;
-    }
-
-    .status-note {
-      color: var(--muted);
-      font-size: 0.84rem;
-      font-weight: 600;
+      font-size: 0.9rem;
+      margin-top: 2px;
+      max-width: 520px;
     }
 
     footer {
@@ -453,7 +454,7 @@
         <a href="#asia">Asia</a>
         <a href="#europa">Europa</a>
         <a href="#america">América</a>
-        <a href="#recursos">Recursos</a>
+        <a href="#comunidad">Instagram</a>
         <a class="btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver Instagram</a>
       </nav>
     </div>
@@ -601,35 +602,56 @@
         </div>
       </section>
 
-      <!-- RECURSOS ÚTILES -->
-      <section id="recursos" class="continent-section">
+      <!-- COMUNIDAD E INSTAGRAM -->
+      <section id="comunidad" class="continent-section">
         <div class="continent-header">
-          <h2 class="continent-title">Recursos útiles para planificar</h2>
+          <h2 class="continent-title">En @puroturisteo</h2>
+          <span class="continent-count">3 destacadas</span>
         </div>
-        <p class="section-intro">Un espacio fijo para tener siempre a mano lo que uso o recomiendo al preparar un viaje.</p>
+
+        <div class="ig-showcase-head">
+          <div class="ig-profile">
+            <img class="ig-avatar" src="ig-avatar.jpeg" alt="Foto de perfil de @puroturisteo" />
+            <div>
+              <div class="ig-handle">@puroturisteo</div>
+              <p class="ig-bio">Rutas reales, episodios del viaje, curiosidades y adelantos antes de cerrar cada guía. Sin postureo.</p>
+            </div>
+          </div>
+          <a class="btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Seguir en Instagram</a>
+        </div>
+
         <div class="grid">
-          <article class="card">
-            <div>
-              <h3>Seguro de viaje</h3>
-              <p>Espacio listo para dejar tu enlace y descuento habitual de viaje.</p>
+          <article class="destination-card">
+            <img src="ig-post-1.jpeg" alt="Publicación destacada 1 en Instagram" />
+            <div class="destination-top">
+              <h3><a href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Título o gancho del post 1</a></h3>
             </div>
-            <span class="status-note">Listo para enlazar</span>
+            <div class="destination-bottom">
+              <p>Resumen corto de qué aporta este Reel o carrusel.</p>
+              <a class="destination-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver en Instagram →</a>
+            </div>
           </article>
 
-          <article class="card">
-            <div>
-              <h3>Rutas y guías en Instagram</h3>
-              <p>Reels, recomendaciones puntuales y experiencias directas en @puroturisteo.</p>
+          <article class="destination-card">
+            <img src="ig-post-2.jpeg" alt="Publicación destacada 2 en Instagram" />
+            <div class="destination-top">
+              <h3><a href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Título o gancho del post 2</a></h3>
             </div>
-            <a class="card-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ir a @puroturisteo →</a>
+            <div class="destination-bottom">
+              <p>Resumen corto de qué aporta este Reel o carrusel.</p>
+              <a class="destination-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver en Instagram →</a>
+            </div>
           </article>
 
-          <article class="card">
-            <div>
-              <h3>Consejos prácticos</h3>
-              <p>Detalles de logística, reservas y errores frecuentes para afinar cualquier ruta.</p>
+          <article class="destination-card">
+            <img src="ig-post-3.jpeg" alt="Publicación destacada 3 en Instagram" />
+            <div class="destination-top">
+              <h3><a href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Título o gancho del post 3</a></h3>
             </div>
-            <span class="status-note">En preparación</span>
+            <div class="destination-bottom">
+              <p>Resumen corto de qué aporta este Reel o carrusel.</p>
+              <a class="destination-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver en Instagram →</a>
+            </div>
           </article>
         </div>
       </section>
