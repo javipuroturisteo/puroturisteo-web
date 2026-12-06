@@ -38,13 +38,14 @@
       padding: 0 20px;
     }
 
+    /* Cabecera replicada de index con enlace a Inicio */
     header {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 18px 0;
+      padding: 16px 0;
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 30;
     }
 
     .nav {
@@ -52,29 +53,95 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      flex-wrap: wrap;
+      position: relative;
     }
 
     .brand {
       font-weight: 800;
-      font-size: 1.15rem;
+      font-size: 1.2rem;
       letter-spacing: -0.02em;
       color: var(--text);
       text-decoration: none;
     }
 
-    .nav-links {
+    .nav-actions {
       display: flex;
       align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
+      gap: 12px;
     }
 
-    .nav-links a:not(.btn) {
+    .nav-home-link {
       color: var(--text);
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
+      padding: 6px 8px;
+      border-radius: 8px;
+    }
+
+    .nav-home-link:hover {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .icon-btn svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+
+    /* Menú desplegable */
+    .menu-dropdown {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: calc(100% + 10px);
+      min-width: 240px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+      z-index: 40;
+    }
+
+    .menu-dropdown.open {
+      display: block;
+    }
+
+    .menu-dropdown a {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.93rem;
+    }
+
+    .menu-dropdown a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
     }
 
     .btn {
@@ -579,14 +646,36 @@
   <header>
     <div class="container nav">
       <a class="brand" href="index.html">@puroturisteo</a>
-      <nav class="nav-links">
-        <a href="index.html">Inicio</a>
-        <a href="#bienvenidos">Bienvenidos</a>
-        <a href="#prepara-viaje">Prepara tu viaje</a>
-        <a href="#zonas">Zonas</a>
-        <a href="#rutas">Rutas</a>
-        <a class="btn" href="index.html#recursos">Recursos</a>
-      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-home-link" href="index.html">Inicio</a>
+
+        <a class="icon-btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener" aria-label="Instagram de Puro Turisteo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+
+        <button class="icon-btn" id="menuToggle" type="button" aria-label="Abrir menú de la guía" aria-expanded="false" aria-controls="menuDropdown">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <nav class="menu-dropdown" id="menuDropdown" aria-label="Secciones de la guía">
+          <a href="#bienvenidos">1. Bienvenidos a Bali</a>
+          <a href="#prepara-viaje">2. Prepara tu viaje</a>
+          <a href="#llegar-moverse">3. Cómo llegar y moverse</a>
+          <a href="#zonas">4. Qué ver y hacer por zonas</a>
+          <a href="#que-probar">5. Qué tienes que probar</a>
+          <a href="#rutas">6. Rutas recomendadas</a>
+          <a href="#recursos-bali">7. Enlaces y recursos útiles</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -1281,5 +1370,32 @@
       Puro Turisteo • Guía de Bali y Nusa Penida.
     </div>
   </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const menuDropdown = document.getElementById("menuDropdown");
+
+    if (menuToggle && menuDropdown) {
+      menuToggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = menuDropdown.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      menuDropdown.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuDropdown.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!menuDropdown.contains(e.target) && e.target !== menuToggle) {
+          menuDropdown.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+  </script>
 </body>
 </html>
