@@ -17,9 +17,6 @@
       --yellow-bg: #fef9c3;
       --yellow-text: #713f12;
       --yellow-border: #fde047;
-      --green-bg: #dcfce7;
-      --green-text: #14532d;
-      --green-border: #86efac;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -290,13 +287,16 @@
       font-size: 1.14rem;
       font-weight: 800;
       color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .info-card-header .info-card-title {
       margin-bottom: 0;
     }
 
     .info-card p:last-child,
     .info-card ul:last-child,
-    .info-card .tip-card:last-child,
-    .info-card .green-tag-card:last-child {
+    .info-card .tip-card:last-child {
       margin-bottom: 0;
     }
 
@@ -313,22 +313,22 @@
       line-height: 1.35;
     }
 
-    /* Etiqueta verde */
-    .green-tag-card {
+    /* Tarjeta verde para consejos y avisos */
+    .tip-card {
       position: relative;
-      background: var(--green-bg);
-      color: var(--green-text);
-      border: 1px solid var(--green-border);
-      border-radius: 12px;
-      padding: 14px 18px;
-      margin: 14px 0;
-      font-size: 0.95rem;
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 0.94rem;
+      color: var(--text);
     }
 
-    .green-tag-title {
+    .tip-card-title {
       font-weight: 800;
       display: block;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .travel-times-list {
@@ -361,7 +361,7 @@
       line-height: 1;
     }
 
-    /* Iconos centrados Grab y Gojek */
+    /* Espacios centrados para logos de Grab y Gojek */
     .ride-apps-center {
       display: flex;
       justify-content: center;
@@ -371,44 +371,51 @@
       flex-wrap: wrap;
     }
 
-    .ride-app-item {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 5px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--muted);
-    }
-
-    .civitatis-box {
+    .ride-app-slot {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--border);
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      margin-top: 8px;
-      padding: 10px 14px;
-      border-radius: 12px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(15, 118, 110, 0.25);
-      color: var(--accent);
-      font-weight: 800;
-      text-decoration: none;
-      font-size: 0.94rem;
+      justify-content: center;
     }
 
-    .civitatis-box:hover {
-      background: #d6ece7;
+    .ride-app-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
     }
 
-    /* Tarjeta verde independiente para consejos dentro de tarjetas blancas */
-    .tip-card {
-      background: var(--accent-soft);
-      border-left: 4px solid var(--accent);
+    /* Bloque de enlace + logo de partner */
+    .partner-link-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .partner-logo-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 36px;
+      padding: 4px 10px;
       border-radius: 10px;
-      padding: 12px 15px;
-      margin: 12px 0;
-      font-size: 0.94rem;
-      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+    }
+
+    .partner-logo-link img {
+      height: 100%;
+      width: auto;
+      object-fit: contain;
+      display: block;
     }
 
     .inline-link {
@@ -859,30 +866,20 @@
         </div>
         <p>Son el Uber de Indonesia. Puedes solicitar un coche desde el móvil, consultar el precio y pagar a través de la aplicación o en efectivo, según las opciones disponibles.</p>
 
-        <div class="ride-apps-center" aria-label="Iconos de las apps Grab y Gojek">
-          <div class="ride-app-item">
-            <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true">
-              <rect width="56" height="56" rx="14" fill="#00B14F" />
-              <text x="28" y="34" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="14">Grab</text>
-            </svg>
-            <span>Grab</span>
+        <div class="ride-apps-center" aria-label="Logos de Grab y Gojek">
+          <div class="ride-app-slot">
+            <img src="img/bali/logo-grab.jpeg" alt="Logo de Grab" />
           </div>
-
-          <div class="ride-app-item">
-            <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true">
-              <rect width="56" height="56" rx="14" fill="#00AA13" />
-              <circle cx="28" cy="28" r="14.5" fill="none" stroke="#ffffff" stroke-width="3.2" />
-              <circle cx="28" cy="28" r="4.5" fill="#ffffff" />
-            </svg>
-            <span>Gojek</span>
+          <div class="ride-app-slot">
+            <img src="img/bali/logo-gojek.jpeg" alt="Logo de Gojek" />
           </div>
         </div>
 
         <p>Ambas cuentan con puntos de recogida específicos en el aeropuerto.</p>
       </article>
 
-      <div class="green-tag-card" aria-label="Tiempos estimados de viaje">
-        <span class="green-tag-title">Tiempos estimados de viaje</span>
+      <div class="tip-card" aria-label="Tiempos estimados de viaje">
+        <span class="tip-card-title">Tiempos estimados de viaje</span>
         <ul class="travel-times-list">
           <li>Kuta 15-30 min</li>
           <li>Seminyak 30-60 min</li>
@@ -897,7 +894,7 @@
       <h3 id="muevete-isla" class="zone-heading">Muévete por la Isla</h3>
       <p>Tanto en Bali como en las islas de Nusa, aunque la distancia sea corta, los trayectos pueden llevarte mucho más tiempo del esperado. Principalmente por la cantidad de tráfico y el estado de las carreteras.</p>
 
-      <div class="green-tag-card">
+      <div class="tip-card">
         <strong>Regla número 1:</strong> nunca te fíes de los tiempos de Google Maps 😅
       </div>
 
@@ -929,7 +926,12 @@
           <span class="yellow-tag">Mi recomendación para rutas largas🤩</span>
         </div>
         <p>Puedes contratar un conductor por horas o para todo el día.</p>
-        <p>Yo los contraté a través de <a class="inline-link" href="https://www.viator.com/searchResults/all?text=ch%C3%B3fer%20Bali" target="_blank" rel="noopener">Viator (búsqueda de «chófer Bali»)</a>.</p>
+        <div class="partner-link-row">
+          <a class="inline-link" href="https://www.viator.com/searchResults/all?text=ch%C3%B3fer%20Bali" target="_blank" rel="noopener">Yo los contraté a través de Viator</a>
+          <a class="partner-logo-link" href="https://www.viator.com/searchResults/all?text=ch%C3%B3fer%20Bali" target="_blank" rel="noopener" aria-label="Viator">
+            <img src="img/bali/logo-viator.jpeg" alt="Logo de Viator" />
+          </a>
+        </div>
       </article>
 
       <article class="info-card">
@@ -944,16 +946,15 @@
       <article class="info-card">
         <p>La forma más habitual de desplazarte entre Bali y las islas cercanas (Nusa Penida, Nusa Lembongan, Islas Gili o Lombok) es en barco rápido.</p>
         <p>Yo reservé con Civitatis que tienen todas las opciones posibles y encima contacto directo durante todo el viaje y en español para resolverte cualquier problema.</p>
-        <a class="civitatis-box" href="https://www.civitatis.com/es/buscar/?q=traslado+Bali+Nusa+penida+Gili+lombok" target="_blank" rel="noopener">
-          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
-            <rect width="24" height="24" rx="6" fill="#E11D48" />
-            <text x="12" y="16" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="11">C</text>
-          </svg>
-          <span>Civitatis: traslado Bali Nusa penida Gili lombok →</span>
-        </a>
+        <div class="partner-link-row">
+          <a class="inline-link" href="https://www.civitatis.com/es/buscar/?q=traslado+Bali+Nusa+penida+Gili+lombok" target="_blank" rel="noopener">Civitatis</a>
+          <a class="partner-logo-link" href="https://www.civitatis.com/es/buscar/?q=traslado+Bali+Nusa+penida+Gili+lombok" target="_blank" rel="noopener" aria-label="Civitatis">
+            <img src="img/bali/logo-civitatis.jpeg" alt="Logo de Civitatis" />
+          </a>
+        </div>
       </article>
 
-      <div class="green-tag-card">
+      <div class="tip-card">
         <strong>Mi recomendación:</strong> reserva los desplazamientos en barco con tiempo sobre todo si viajas en temporada alta
       </div>
     </section>
