@@ -617,10 +617,18 @@
       border-bottom: none;
     }
 
+    .beach-subblock-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
     .beach-subblock h4 {
       font-size: 1.08rem;
       font-weight: 800;
-      margin-bottom: 6px;
+      margin-bottom: 0;
       color: var(--text);
     }
 
@@ -644,7 +652,7 @@
 
     .callout-photo {
       width: 100%;
-      max-width: 460px;
+      max-width: 280px;
       border-radius: 12px;
       overflow: hidden;
       background: #ece8e0;
@@ -1034,15 +1042,11 @@
           <svg viewBox="0 0 124 124">
             <path d="M56 14 C61 14 65 18 65 23 L65 33 L74 33 C78 33 81 36 81 40 L81 52 C81 62 74 71 64 74 L64 81 C64 90 56 97 46 99 C37 101 31 105 27 110 C23 114 16 113 13 108 C10 103 11 96 16 93 C24 89 34 86 42 84 L42 74 C32 71 25 62 25 52 L25 40 C25 36 28 33 32 33 L41 33 L41 23 C41 18 45 14 50 14 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
             <g transform="rotate(-12 56 62)">
-              <!-- Clavijas superiores -->
               <rect x="39" y="13" width="7" height="22" rx="3" fill="#cfc9be" stroke="#2c2620" stroke-width="2.6"/>
               <rect x="62" y="13" width="7" height="22" rx="3" fill="#cfc9be" stroke="#2c2620" stroke-width="2.6"/>
-              <!-- Cuerpo del enchufe -->
               <path d="M29 41 Q54 34 79 41 L82 54 Q82 67 66 72 L63 81 L45 81 L42 72 Q26 67 26 54 Z" fill="#f7f0df" stroke="#2c2620" stroke-width="2.8" stroke-linejoin="round"/>
               <path d="M31 44 Q54 38 77 44 L78 49 Q54 44 30 49 Z" fill="#fffaf0" opacity="0.8"/>
-              <!-- Cuello y cable curvo -->
               <path d="M47 81 L61 81 L59 91 Q46 95 34 102 Q24 108 18 113 Q12 115 10 109 Q9 103 15 100 Q28 93 47 88 Z" fill="#c9c2b6" stroke="#2c2620" stroke-width="2.8" stroke-linejoin="round"/>
-              <!-- Destellos amarillos -->
               <line x1="91" y1="33" x2="105" y2="25" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
               <line x1="93" y1="46" x2="109" y2="45" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
             </g>
@@ -1057,18 +1061,13 @@
           <svg viewBox="0 0 132 114">
             <path d="M44 20 L84 20 C89 20 93 24 93 29 L93 34 L105 34 C112 34 117 39 117 46 L117 91 C117 98 112 103 105 103 L27 103 C20 103 15 98 15 91 L15 46 C15 39 20 34 27 34 L35 34 L35 29 C35 24 39 20 44 20 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
             <g transform="rotate(6 66 60)">
-              <!-- Asa superior -->
               <path d="M45 36 L45 24 C45 20.5 47.5 18 51 18 L77 18 C80.5 18 83 20.5 83 24 L83 36" fill="none" stroke="#e86f64" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
               <path d="M45 36 L45 24 C45 20.5 47.5 18 51 18 L77 18 C80.5 18 83 20.5 83 24 L83 36" fill="none" stroke="#2c2620" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <!-- Cierres -->
               <rect x="33" y="33" width="12" height="7" rx="2" fill="#8d8a84" stroke="#2c2620" stroke-width="2.2"/>
               <rect x="83" y="33" width="12" height="7" rx="2" fill="#8d8a84" stroke="#2c2620" stroke-width="2.2"/>
-              <!-- Maletín -->
               <rect x="17" y="36" width="94" height="62" rx="13" fill="#faf3e6" stroke="#2c2620" stroke-width="2.8"/>
               <rect x="22" y="41" width="84" height="52" rx="9" fill="none" stroke="#f0e4ce" stroke-width="2"/>
-              <!-- Cruz roja -->
               <path d="M58 51 L70 51 L70 61 L80 61 L80 73 L70 73 L70 83 L58 83 L58 73 L48 73 L48 61 L58 61 Z" fill="#e86f64"/>
-              <!-- Destellos amarillos -->
               <line x1="104" y1="22" x2="113" y2="12" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
               <line x1="113" y1="29" x2="124" y2="23" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
             </g>
@@ -1327,11 +1326,14 @@
 
       <article class="spot-entry">
         <div class="spot-name">Sacred Monkey Forest Sanctuary</div>
-        <p class="spot-summary">Un bosque frondoso en pleno Ubud lleno de templos cubiertos de vegetación y monos moviéndose a su aire.</p>
+        <p class="spot-summary">El gran atractivo de este bosque en pleno Ubud son los macacos que viven allí en libertad entre templos antiguos y vegetación selvática.</p>
         <div class="spot-photo-slot"><img src="img/bali/monkey-forest-ubud.jpeg" alt="Sacred Monkey Forest Sanctuary en Ubud" /></div>
-        <p><span class="spot-block-label">El entorno:</span> Es un bosque húmedo y sombreado en el corazón de Ubud, cruzado por caminos de piedra, puentes sobre arroyos, árboles centenarios y construcciones cubiertas de musgo y raíces.</p>
-        <p><span class="spot-block-label">Curiosidades:</span> Ver cómo las raíces de los árboles abrazan esculturas y estructuras de piedra en medio del bosque le da un aire súper selvático, aunque los protagonistas indiscutibles son los macacos.</p>
-        <p><span class="spot-block-label">Cómo funciona:</span> Abre todos los días de 9:00 a 18:00 (última entrada a las 17:00), con entrada orientativa alrededor de 130.000 IDR adultos y 100.000 IDR niños. Sigues los caminos marcados y vas con mil ojos: no lleves comida a la vista ni gafas, gorras o botellas sueltas al alcance de los monos.</p>
+        <p><span class="spot-block-label">El entorno:</span> Es un bosque húmedo y sombreado en el corazón de Ubud, cruzado por caminos de piedra, puentes sobre arroyos, árboles centenarios y templos cubiertos de musgo y raíces donde conviven cientos de monos.</p>
+        <p><span class="spot-block-label">Curiosidades:</span> La visita gira en torno a observar de cerca a los macacos en su hábitat mientras trepan por las raíces, juegan o descansan junto a esculturas y recintos sagrados.</p>
+        <p><span class="spot-block-label">Cómo funciona:</span> Abre todos los días de 9:00 a 18:00 (última entrada a las 17:00), con entrada orientativa alrededor de 130.000 IDR adultos y 100.000 IDR niños.</p>
+        <div class="tip-card">
+          <strong>Precaución con los monos:</strong> Son animales salvajes y están muy acostumbrados a la gente. Mantén la distancia, no los toques ni los mires fijamente a modo de reto, no les des comida (ni lleves bolsas o comida visible) y lleva bien cerradas o guardadas gafas, gorras, botellas, móviles y mochilas porque se suben encima o te los pueden quitar en un segundo.
+        </div>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Sacred+Monkey+Forest+Sanctuary+Ubud+Bali" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
@@ -1344,43 +1346,61 @@
         <div class="spot-photo-slot"><img src="img/bali/playas-uluwatu.jpeg" alt="Playas y acantilados de Uluwatu en Bali" /></div>
 
         <div class="beach-subblock">
-          <h4>Balangan Beach</h4>
+          <div class="beach-subblock-header">
+            <h4>Balangan Beach</h4>
+            <span class="yellow-tag">Perfecto para el atardecer🌅</span>
+          </div>
           <p>Una playa amplia y alargada en la costa oeste de Bukit, muy cómoda para pasear, tomar algo junto a la arena y ver el atardecer con horizonte despejado.</p>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Balangan+Beach+Bali" target="_blank" rel="noopener">Ver Balangan Beach en Google Maps →</a>
         </div>
 
         <div class="beach-subblock">
-          <h4>Bingin Beach</h4>
+          <div class="beach-subblock-header">
+            <h4>Bingin Beach</h4>
+            <span class="yellow-tag">Perfecto para el atardecer🌅</span>
+          </div>
           <p>Una cala recogida con ambiente relajado y surfero a la que se baja por escaleras y callejones estrechos; con marea baja es más cómoda para caminar por la orilla.</p>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Bingin+Beach+Bali" target="_blank" rel="noopener">Ver Bingin Beach en Google Maps →</a>
         </div>
 
         <div class="beach-subblock">
-          <h4>Dreamland Beach</h4>
+          <div class="beach-subblock-header">
+            <h4>Dreamland Beach</h4>
+            <span class="yellow-tag">Perfecto para el atardecer🌅</span>
+          </div>
           <p>Una playa abierta enmarcada por acantilados claros y arena amplia, muy conocida entre quienes buscan espacio y oleaje en la zona de Pecatu.</p>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Dreamland+Beach+Bali" target="_blank" rel="noopener">Ver Dreamland Beach en Google Maps →</a>
         </div>
 
         <div class="beach-subblock">
-          <h4>Nunggalan Beach</h4>
+          <div class="beach-subblock-header">
+            <h4>Nunggalan Beach</h4>
+          </div>
           <p>Una playa extensa y poco urbanizada en el sur de la península de Bukit; la bajada lleva su rato a pie, pero se siente mucho más salvaje y abierta que otras calas.</p>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Nunggalan+Beach+Bali" target="_blank" rel="noopener">Ver Nunggalan Beach en Google Maps →</a>
         </div>
 
         <div class="beach-subblock">
-          <h4>Nyang Nyang Beach</h4>
+          <div class="beach-subblock-header">
+            <h4>Nyang Nyang Beach</h4>
+          </div>
           <p>Un arenal largo y muy abierto en la costa sur, con un entorno salvaje y acantilados; conviene revisar bien la bajada/subida y el mar antes de ir.</p>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Nyang+Nyang+Beach+Bali" target="_blank" rel="noopener">Ver Nyang Nyang Beach en Google Maps →</a>
         </div>
 
         <div class="beach-subblock">
-          <h4>Pantai Blue Point (Suluban)</h4>
+          <div class="beach-subblock-header">
+            <h4>Pantai Blue Point (Suluban)</h4>
+            <span class="yellow-tag">Perfecto para el atardecer🌅</span>
+          </div>
           <p>Conocida en el mundo del surf y por sus miradores y escalones entre formaciones rocosas junto al acantilado; tiene un ambiente muy surfero y vistas directas al mar.</p>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Blue+Point+Beach+Uluwatu+Bali" target="_blank" rel="noopener">Ver Pantai Blue Point en Google Maps →</a>
         </div>
 
         <div class="beach-subblock">
-          <h4>Thomas Beach</h4>
+          <div class="beach-subblock-header">
+            <h4>Thomas Beach</h4>
+          </div>
           <p>Una cala algo más tranquila y discreta cerca de Padang Padang/Uluwatu, rodeada de roca y con un acceso escalonado que ayuda a mantenerla menos bulliciosa.</p>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Thomas+Beach+Uluwatu+Bali" target="_blank" rel="noopener">Ver Thomas Beach en Google Maps →</a>
         </div>
