@@ -38,10 +38,16 @@
     header {
       background: var(--surface);
       border-bottom: 1px solid var(--border);
-      padding: 18px 0;
+      padding: 16px 0;
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 30;
+      transition: padding 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    header.is-scrolled {
+      padding: 10px 0;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
     }
 
     .nav {
@@ -49,7 +55,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      flex-wrap: wrap;
+      position: relative;
     }
 
     .brand {
@@ -58,24 +64,138 @@
       letter-spacing: -0.02em;
       color: var(--text);
       text-decoration: none;
+      transition: font-size 0.2s ease;
     }
 
-    .nav-links {
+    header.is-scrolled .brand {
+      font-size: 1.05rem;
+    }
+
+    .header-controls {
       display: flex;
       align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
+      gap: 10px;
     }
 
-    .nav-links a:not(.btn) {
+    .ig-icon-link {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      text-decoration: none;
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      transition: transform 0.16s ease, opacity 0.2s ease, width 0.2s ease, margin 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .ig-icon-link:hover {
+      transform: translateY(-1px);
+    }
+
+    header.is-scrolled .ig-icon-link {
+      opacity: 0;
+      width: 0;
+      height: 34px;
+      overflow: hidden;
+      pointer-events: none;
+      transform: scale(0.8);
+    }
+
+    header.is-scrolled .header-controls {
+      gap: 0;
+    }
+
+    .menu-toggle {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, width 0.2s ease, height 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle:hover {
+      border-color: var(--accent);
+      background: var(--bg);
+    }
+
+    header.is-scrolled .menu-toggle {
+      width: 34px;
+      height: 34px;
+    }
+
+    .menu-line {
+      width: 17px;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+      transition: transform 0.18s ease, opacity 0.18s ease;
+    }
+
+    .menu-toggle[aria-expanded="true"] .menu-line:nth-child(1) {
+      transform: translateY(6px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] .menu-line:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle[aria-expanded="true"] .menu-line:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg);
+    }
+
+    .nav-drawer {
+      display: none;
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      min-width: 220px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 8px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+      flex-direction: column;
+      gap: 2px;
+      z-index: 40;
+    }
+
+    .nav-drawer.is-open {
+      display: flex;
+    }
+
+    .nav-drawer a {
       color: var(--text);
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
+      padding: 10px 12px;
+      border-radius: 10px;
+      transition: background 0.15s ease, color 0.15s ease;
     }
 
-    .nav-links a:not(.btn):hover {
+    .nav-drawer a:hover {
+      background: var(--accent-soft);
       color: var(--accent);
+    }
+
+    .nav-drawer .drawer-ig {
+      margin-top: 4px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      color: var(--accent);
+      font-weight: 700;
     }
 
     .btn {
@@ -498,15 +618,32 @@
   </style>
 </head>
 <body>
-  <header>
+  <header id="siteHeader">
     <div class="container nav">
       <a class="brand" href="index.html">@puroturisteo</a>
-      <nav class="nav-links">
+
+      <div class="header-controls">
+        <a class="ig-icon-link" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener" aria-label="Instagram de @puroturisteo">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navDrawer">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+
+      <nav class="nav-drawer" id="navDrawer" aria-label="Navegación principal">
         <a href="#asia">Asia</a>
         <a href="#europa">Europa</a>
         <a href="#america">América</a>
         <a href="#comunidad">Instagram</a>
-        <a class="btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver Instagram</a>
+        <a class="drawer-ig" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ir a @puroturisteo →</a>
       </nav>
     </div>
   </header>
@@ -695,5 +832,53 @@
       Puro Turisteo • Guías y rutas prácticas para viajar por libre.
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const siteHeader = document.getElementById("siteHeader");
+      const menuToggle = document.getElementById("menuToggle");
+      const navDrawer = document.getElementById("navDrawer");
+
+      function updateHeaderOnScroll() {
+        if (window.scrollY > 40) {
+          siteHeader.classList.add("is-scrolled");
+        } else {
+          siteHeader.classList.remove("is-scrolled");
+        }
+      }
+
+      function setMenuState(open) {
+        navDrawer.classList.toggle("is-open", open);
+        menuToggle.setAttribute("aria-expanded", String(open));
+      }
+
+      menuToggle.addEventListener("click", function (event) {
+        event.stopPropagation();
+        const isOpen = navDrawer.classList.contains("is-open");
+        setMenuState(!isOpen);
+      });
+
+      navDrawer.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          setMenuState(false);
+        });
+      });
+
+      document.addEventListener("click", function (event) {
+        if (!siteHeader.contains(event.target)) {
+          setMenuState(false);
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          setMenuState(false);
+        }
+      });
+
+      window.addEventListener("scroll", updateHeaderOnScroll, { passive: true });
+      updateHeaderOnScroll();
+    })();
+  </script>
 </body>
 </html>
