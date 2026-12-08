@@ -23,6 +23,9 @@
       --peach-border: #e8c7b8;
       --holafly-pink: #ff4f5e;
       --holafly-pink-dark: #e63b4b;
+      --heymondo-green: #00e65b;
+      --heymondo-green-dark: #00c44d;
+      --heymondo-ink: #0b2415;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -785,6 +788,7 @@
       margin-top: 12px;
       margin-bottom: 12px;
       text-align: center;
+      overflow: hidden;
     }
 
     .widget-logo-center {
@@ -795,24 +799,10 @@
     }
 
     .widget-logo-center img {
-      max-width: 150px;
+      max-width: 165px;
+      width: 100%;
       height: auto;
       display: block;
-    }
-
-    .heymondo-brand-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: #fff3eb;
-      color: #ea580c;
-      border: 1px solid #fed7aa;
-      font-weight: 900;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 10px;
     }
 
     .custom-widget-heading {
@@ -842,19 +832,29 @@
 
     .widget-controls {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       gap: 10px;
       margin-bottom: 14px;
       text-align: left;
+      width: 100%;
+    }
+
+    .widget-field {
+      min-width: 0;
+      max-width: 100%;
     }
 
     .widget-controls-full {
       grid-column: 1 / -1;
     }
 
-    @media (max-width: 460px) {
+    @media (max-width: 520px) {
+      .custom-widget-card {
+        padding: 16px 14px;
+      }
+
       .widget-controls {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
       }
     }
 
@@ -867,15 +867,21 @@
     }
 
     .widget-input {
+      display: block;
       width: 100%;
-      padding: 8px 11px;
+      max-width: 100%;
+      min-width: 0;
+      padding: 8px 10px;
       border-radius: 9px;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-family: inherit;
+      line-height: 1.35;
+      -webkit-appearance: none;
+      appearance: none;
     }
 
     .widget-cta-wrap {
@@ -902,18 +908,18 @@
 
     .btn-heymondo {
       display: inline-block;
-      background: #ea580c;
-      color: #ffffff;
+      background: var(--heymondo-green);
+      color: var(--heymondo-ink);
       text-decoration: none;
       padding: 10px 20px;
       border-radius: 10px;
-      font-weight: 700;
+      font-weight: 800;
       font-size: 0.92rem;
       transition: background 0.15s ease;
     }
 
     .btn-heymondo:hover {
-      background: #c2410c;
+      background: var(--heymondo-green-dark);
     }
 
     /* Lista compacta de apps */
@@ -2167,7 +2173,9 @@
         <p>En destinos donde los traslados son largos, hay motos, barcos o excursiones y el <em>Bali Belly</em> puede aparecer en cualquier momento, llevar un buen seguro médico y de viaje da mucha tranquilidad. Además, por contratarlo desde aquí tienes un <strong>5 % de descuento adicional</strong>.</p>
 
         <div class="custom-widget-card" role="region" aria-label="Calculadora de seguro Heymondo">
-          <div class="heymondo-brand-badge">Heymondo</div>
+          <div class="widget-logo-center">
+            <img src="img/bali/logo-heymondo.png" alt="Logo de Heymondo" />
+          </div>
           <div class="custom-widget-heading">Calcula tu seguro de viaje con 5 % dto.</div>
           <div class="custom-widget-sub">Elige tus fechas y viajeros y te llevamos directo a Heymondo</div>
           <div class="widget-days-pill" id="heymondoDaysLabel">15 días de viaje</div>
