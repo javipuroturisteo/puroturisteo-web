@@ -370,7 +370,8 @@
     .info-card ul:last-child,
     .info-card .tip-card:last-child,
     .info-card .warn-card:last-child,
-    .info-card .curiosity-card:last-child {
+    .info-card .curiosity-card:last-child,
+    .info-card .holafly-custom-widget:last-child {
       margin-bottom: 0;
     }
 
@@ -770,31 +771,59 @@
       line-height: 1.35;
     }
 
-    /* Widget interactivo de apoyo para Holafly */
-    .holafly-widget {
+    /* Widget interactivo a medida para Holafly */
+    .holafly-custom-widget {
       background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
+      border-radius: 14px;
+      padding: 18px;
       margin-top: 12px;
+      max-width: 520px;
     }
 
-    .holafly-widget-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 10px;
+    .holafly-cw-badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
     }
 
-    .holafly-widget-top label {
+    .holafly-cw-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .holafly-cw-sub {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .holafly-cw-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .holafly-cw-field label {
+      display: block;
+      font-size: 0.84rem;
       font-weight: 700;
-      font-size: 0.94rem;
+      color: var(--text);
+      margin-bottom: 5px;
     }
 
     .holafly-select {
-      padding: 7px 12px;
+      width: 100%;
+      padding: 8px 12px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--surface);
@@ -803,10 +832,21 @@
       font-size: 0.92rem;
     }
 
-    .holafly-summary {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin-bottom: 12px;
+    .holafly-cw-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      margin-bottom: 14px;
+    }
+
+    .holafly-cw-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
     }
 
     /* Lista compacta de apps */
@@ -2055,8 +2095,16 @@
           <span class="yellow-tag">El que llevo yo</span>
         </div>
         <p>En destinos donde los traslados son largos, hay motos, barcos o excursiones y el <em>Bali Belly</em> puede aparecer en cualquier momento, llevar un buen seguro médico y de viaje da mucha tranquilidad.</p>
-        <!-- Pega aquí el widget oficial de Heymondo -->
-        <div id="heymondo-widget-bali"></div>
+        <div class="widget-heymondo" style="width:100%; max-width:500px; height:558px; margin-top:12px; margin-bottom:12px;">
+          <iframe
+            id="widget-heymondo"
+            style="width:100%; height:100%;"
+            frameborder="0"
+            scrolling="no"
+            sandbox="allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox allow-forms"
+            src="https://heymondo.es/widget-v2/?agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw&ag_campaign=ENTRADA-WIDGET"
+          ></iframe>
+        </div>
       </article>
 
       <article class="info-card">
@@ -2066,22 +2114,45 @@
         </div>
         <p>Tener datos al aterrizar en Denpasar te salva para pedir coche, revisar reservas o consultar mapas sin depender del wifi del aeropuerto.</p>
 
-        <div class="holafly-widget" role="region" aria-label="Calculadora orientativa de eSIM Holafly">
-          <div class="holafly-widget-top">
-            <label for="holaflyDays">¿Cuántos días dura tu viaje?</label>
-            <select id="holaflyDays" class="holafly-select">
-              <option value="5">5 días</option>
-              <option value="7">7 días</option>
-              <option value="10">10 días</option>
-              <option value="15" selected>15 días</option>
-              <option value="20">20 días</option>
-              <option value="30">30 días</option>
-            </select>
+        <div class="holafly-custom-widget" role="region" aria-label="Configurador de eSIM Holafly para tu viaje">
+          <div class="holafly-cw-header">
+            <span class="holafly-cw-badge">eSIM Datos Ilimitados</span>
+            <div class="holafly-cw-title">Configura tu conexión para Bali</div>
+            <p class="holafly-cw-sub">Ten internet al aterrizar en Denpasar sin depender del wifi del aeropuerto ni cambiar tu SIM física.</p>
           </div>
-          <p class="holafly-summary" id="holaflySummary">
-            Para <strong>15 días</strong> en Bali e Indonesia, activa la eSIM antes de volar y aplica el código <strong>PUROTURISTEO</strong> para obtener un <strong>5% de descuento</strong>.
-          </p>
-          <a class="btn" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">Ver planes de Holafly con 5% dto →</a>
+
+          <div class="holafly-cw-grid">
+            <div class="holafly-cw-field">
+              <label for="cwHolaflyDays">Duración del viaje</label>
+              <select id="cwHolaflyDays" class="holafly-select">
+                <option value="5">5 días</option>
+                <option value="7">7 días</option>
+                <option value="10">10 días</option>
+                <option value="15" selected>15 días</option>
+                <option value="20">20 días</option>
+                <option value="30">30 días</option>
+              </select>
+            </div>
+
+            <div class="holafly-cw-field">
+              <label for="cwHolaflyScope">Cobertura</label>
+              <select id="cwHolaflyScope" class="holafly-select">
+                <option value="indonesia" selected>Indonesia (Bali / Nusa Penida)</option>
+                <option value="asia">Asia (si combinas con otros países)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="holafly-cw-box" id="cwHolaflySummary">
+            <strong>Resumen para 15 días en Indonesia (Bali / Nusa Penida):</strong><br />
+            Instalación por QR antes de salir, mantienes tu WhatsApp de siempre y aplica <strong>PUROTURISTEO</strong> al pagar para un <strong>5 % de descuento</strong>.
+          </div>
+
+          <div class="holafly-cw-footer">
+            <a class="btn" id="cwHolaflyCta" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">
+              Ir a Holafly (5 % dto con PUROTURISTEO) →
+            </a>
+          </div>
         </div>
       </article>
 
@@ -2168,15 +2239,25 @@
       });
     }
 
-    const holaflyDays = document.getElementById("holaflyDays");
-    const holaflySummary = document.getElementById("holaflySummary");
+    const cwDays = document.getElementById("cwHolaflyDays");
+    const cwScope = document.getElementById("cwHolaflyScope");
+    const cwSummary = document.getElementById("cwHolaflySummary");
 
-    if (holaflyDays && holaflySummary) {
-      holaflyDays.addEventListener("change", () => {
-        const days = holaflyDays.value;
-        holaflySummary.innerHTML =
-          `Para <strong>${days} días</strong> en Bali e Indonesia, activa la eSIM antes de volar y aplica el código <strong>PUROTURISTEO</strong> para obtener un <strong>5% de descuento</strong>.`;
-      });
+    function updateHolaflyCustomWidget() {
+      if (!cwDays || !cwScope || !cwSummary) return;
+      const days = cwDays.value;
+      const zoneText = cwScope.value === "asia"
+        ? "Asia (ideal si haces escalas o combinas destinos)"
+        : "Indonesia (Bali / Nusa Penida)";
+
+      cwSummary.innerHTML =
+        `<strong>Resumen para ${days} días en ${zoneText}:</strong><br />` +
+        `Instalación por QR antes de salir, mantienes tu WhatsApp de siempre y aplica <strong>PUROTURISTEO</strong> al pagar para un <strong>5 % de descuento</strong>.`;
+    }
+
+    if (cwDays && cwScope) {
+      cwDays.addEventListener("change", updateHolaflyCustomWidget);
+      cwScope.addEventListener("change", updateHolaflyCustomWidget);
     }
   </script>
 </body>
