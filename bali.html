@@ -386,7 +386,7 @@
     .info-card .tip-card:last-child,
     .info-card .warn-card:last-child,
     .info-card .curiosity-card:last-child,
-    .info-card .holafly-widget-card:last-child {
+    .info-card .custom-widget-card:last-child {
       margin-bottom: 0;
     }
 
@@ -774,8 +774,8 @@
       display: block;
     }
 
-    /* Widget de Holafly con fondo blanco y contenido centrado */
-    .holafly-widget-card {
+    /* Tarjeta común estilo widget (fondo blanco y contenido centrado) */
+    .custom-widget-card {
       width: 100%;
       max-width: 500px;
       background: var(--surface);
@@ -787,42 +787,78 @@
       text-align: center;
     }
 
-    .holafly-logo-center {
+    .widget-logo-center {
       display: flex;
       justify-content: center;
       align-items: center;
       margin: 0 auto 12px;
     }
 
-    .holafly-logo-center img {
+    .widget-logo-center img {
       max-width: 150px;
       height: auto;
       display: block;
     }
 
-    .holafly-widget-heading {
+    .heymondo-brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff3eb;
+      color: #ea580c;
+      border: 1px solid #fed7aa;
+      font-weight: 900;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .custom-widget-heading {
       font-size: 1.04rem;
       font-weight: 800;
       color: var(--text);
       line-height: 1.3;
     }
 
-    .holafly-widget-sub {
+    .custom-widget-sub {
       font-size: 0.88rem;
       color: var(--muted);
       margin-top: 4px;
       margin-bottom: 14px;
     }
 
-    .holafly-controls {
+    .widget-days-pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .widget-controls {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       text-align: left;
     }
 
-    .holafly-field label {
+    .widget-controls-full {
+      grid-column: 1 / -1;
+    }
+
+    @media (max-width: 460px) {
+      .widget-controls {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .widget-field label {
       display: block;
       font-size: 0.82rem;
       font-weight: 700;
@@ -830,7 +866,7 @@
       margin-bottom: 4px;
     }
 
-    .holafly-select {
+    .widget-input {
       width: 100%;
       padding: 8px 11px;
       border-radius: 9px;
@@ -839,11 +875,13 @@
       color: var(--text);
       font-weight: 700;
       font-size: 0.9rem;
+      font-family: inherit;
     }
 
-    .holafly-cta-wrap {
+    .widget-cta-wrap {
       display: flex;
       justify-content: center;
+      margin-top: 4px;
     }
 
     .btn-holafly {
@@ -860,6 +898,22 @@
 
     .btn-holafly:hover {
       background: var(--holafly-pink-dark);
+    }
+
+    .btn-heymondo {
+      display: inline-block;
+      background: #ea580c;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: background 0.15s ease;
+    }
+
+    .btn-heymondo:hover {
+      background: #c2410c;
     }
 
     /* Lista compacta de apps */
@@ -2111,13 +2165,50 @@
           <span class="yellow-tag">5% dto adicional</span>
         </div>
         <p>En destinos donde los traslados son largos, hay motos, barcos o excursiones y el <em>Bali Belly</em> puede aparecer en cualquier momento, llevar un buen seguro médico y de viaje da mucha tranquilidad. Además, por contratarlo desde aquí tienes un <strong>5 % de descuento adicional</strong>.</p>
-        <div class="widget-heymondo" style="width:100%; max-width:500px; height:558px; margin-top:12px; margin-bottom:12px;">
-          <iframe
-            id="widget-heymondo"
-            style="width:100%; height:100%; border:0;"
-            scrolling="no"
-            src="https://heymondo.es/widget-v2/?agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw&ag_campaign=BLOGBALI-WIDGET"
-          ></iframe>
+
+        <div class="custom-widget-card" role="region" aria-label="Calculadora de seguro Heymondo">
+          <div class="heymondo-brand-badge">Heymondo</div>
+          <div class="custom-widget-heading">Calcula tu seguro de viaje con 5 % dto.</div>
+          <div class="custom-widget-sub">Elige tus fechas y viajeros y te llevamos directo a Heymondo</div>
+          <div class="widget-days-pill" id="heymondoDaysLabel">15 días de viaje</div>
+
+          <div class="widget-controls">
+            <div class="widget-field">
+              <label for="heymondoStart">Fecha de inicio</label>
+              <input type="date" id="heymondoStart" class="widget-input" />
+            </div>
+
+            <div class="widget-field">
+              <label for="heymondoEnd">Fecha de fin</label>
+              <input type="date" id="heymondoEnd" class="widget-input" />
+            </div>
+
+            <div class="widget-field">
+              <label for="heymondoTravelers">Viajeros</label>
+              <select id="heymondoTravelers" class="widget-input">
+                <option value="1">1 viajero</option>
+                <option value="2" selected>2 viajeros</option>
+                <option value="3">3 viajeros</option>
+                <option value="4">4 viajeros</option>
+                <option value="5+">5 o más viajeros</option>
+              </select>
+            </div>
+
+            <div class="widget-field">
+              <label for="heymondoType">Modalidad</label>
+              <select id="heymondoType" class="widget-input">
+                <option value="viaje" selected>Viaje / Tranquilidad</option>
+                <option value="top">Viaje Top</option>
+                <option value="premium">Viaje Premium</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="widget-cta-wrap">
+            <a id="heymondoCtaLink" class="btn-heymondo" href="https://heymondo.es/?utm_medium=Afiliado&amp;utm_source=PUROTURISTEO&amp;utm_campaign=PRINCIPAL&amp;cod_descuento=PUROTURISTEO&amp;ag_campaign=BLOGBALI&amp;agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw" target="_blank" rel="noopener">
+              Calcular precio en Heymondo →
+            </a>
+          </div>
         </div>
       </article>
 
@@ -2128,37 +2219,36 @@
         </div>
         <p>Tener datos al aterrizar en Denpasar te salva para pedir coche, revisar reservas o consultar mapas sin depender del wifi del aeropuerto.</p>
 
-        <div class="holafly-widget-card" role="region" aria-label="Widget de eSIM Holafly">
-          <div class="holafly-logo-center">
+        <div class="custom-widget-card" role="region" aria-label="Widget de eSIM Holafly">
+          <div class="widget-logo-center">
             <img src="img/bali/logo-holafly.png" alt="Logo de Holafly" />
           </div>
 
-          <div class="holafly-widget-heading">eSIM Holafly — Datos ilimitados</div>
-          <div class="holafly-widget-sub">5 % de descuento con el código <strong>PUROTURISTEO</strong></div>
+          <div class="custom-widget-heading">eSIM Holafly — Datos ilimitados</div>
+          <div class="custom-widget-sub">5 % de descuento con el código <strong>PUROTURISTEO</strong></div>
+          <div class="widget-days-pill" id="holaflyDaysLabel">15 días de viaje</div>
 
-          <div class="holafly-controls">
-            <div class="holafly-field">
-              <label for="holaflyDays">Duración</label>
-              <select id="holaflyDays" class="holafly-select">
-                <option value="5">5 días</option>
-                <option value="7">7 días</option>
-                <option value="10">10 días</option>
-                <option value="15" selected>15 días</option>
-                <option value="20">20 días</option>
-                <option value="30">30 días</option>
-              </select>
+          <div class="widget-controls">
+            <div class="widget-field">
+              <label for="holaflyStart">Fecha de inicio</label>
+              <input type="date" id="holaflyStart" class="widget-input" />
             </div>
 
-            <div class="holafly-field">
+            <div class="widget-field">
+              <label for="holaflyEnd">Fecha de fin</label>
+              <input type="date" id="holaflyEnd" class="widget-input" />
+            </div>
+
+            <div class="widget-field widget-controls-full">
               <label for="holaflyZone">Destino</label>
-              <select id="holaflyZone" class="holafly-select">
+              <select id="holaflyZone" class="widget-input">
                 <option value="indonesia" selected>Indonesia (Bali)</option>
                 <option value="asia">Asia multipaís</option>
               </select>
             </div>
           </div>
 
-          <div class="holafly-cta-wrap">
+          <div class="widget-cta-wrap">
             <a class="btn-holafly" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">
               Consigue tu eSIM Holafly
             </a>
@@ -2253,6 +2343,66 @@
           menuToggle.setAttribute("aria-expanded", "false");
         }
       });
+    }
+
+    function formatDateInput(dateObj) {
+      const year = dateObj.getFullYear();
+      const month = String(dateObj.getMonth() + 1).padStart(2, "0");
+      const day = String(dateObj.getDate()).padStart(2, "0");
+      return `${year}-${month}-${day}`;
+    }
+
+    function calculateTripDays(startInput, endInput, labelEl) {
+      if (!startInput || !endInput || !labelEl) return;
+      if (!startInput.value || !endInput.value) return;
+
+      const startDate = new Date(`${startInput.value}T00:00:00`);
+      let endDate = new Date(`${endInput.value}T00:00:00`);
+
+      if (endDate < startDate) {
+        endDate = new Date(startDate.getTime());
+        endInput.value = formatDateInput(endDate);
+      }
+
+      const diffMs = endDate.getTime() - startDate.getTime();
+      const days = Math.max(1, Math.round(diffMs / (1000 * 60 * 60 * 24)) + 1);
+      labelEl.textContent = days === 1 ? "1 día de viaje" : `${days} días de viaje`;
+    }
+
+    const defaultStart = new Date();
+    defaultStart.setDate(defaultStart.getDate() + 14);
+    const defaultEnd = new Date(defaultStart.getTime());
+    defaultEnd.setDate(defaultEnd.getDate() + 14);
+
+    const holaflyStart = document.getElementById("holaflyStart");
+    const holaflyEnd = document.getElementById("holaflyEnd");
+    const holaflyDaysLabel = document.getElementById("holaflyDaysLabel");
+
+    if (holaflyStart && holaflyEnd) {
+      holaflyStart.value = formatDateInput(defaultStart);
+      holaflyEnd.value = formatDateInput(defaultEnd);
+      calculateTripDays(holaflyStart, holaflyEnd, holaflyDaysLabel);
+
+      holaflyStart.addEventListener("change", () => calculateTripDays(holaflyStart, holaflyEnd, holaflyDaysLabel));
+      holaflyEnd.addEventListener("change", () => calculateTripDays(holaflyStart, holaflyEnd, holaflyDaysLabel));
+    }
+
+    const heymondoStart = document.getElementById("heymondoStart");
+    const heymondoEnd = document.getElementById("heymondoEnd");
+    const heymondoDaysLabel = document.getElementById("heymondoDaysLabel");
+    const heymondoCtaLink = document.getElementById("heymondoCtaLink");
+
+    if (heymondoStart && heymondoEnd) {
+      heymondoStart.value = formatDateInput(defaultStart);
+      heymondoEnd.value = formatDateInput(defaultEnd);
+      calculateTripDays(heymondoStart, heymondoEnd, heymondoDaysLabel);
+
+      heymondoStart.addEventListener("change", () => calculateTripDays(heymondoStart, heymondoEnd, heymondoDaysLabel));
+      heymondoEnd.addEventListener("change", () => calculateTripDays(heymondoStart, heymondoEnd, heymondoDaysLabel));
+    }
+
+    if (heymondoCtaLink) {
+      heymondoCtaLink.href = "https://heymondo.es/?utm_medium=Afiliado&utm_source=PUROTURISTEO&utm_campaign=PRINCIPAL&cod_descuento=PUROTURISTEO&ag_campaign=BLOGBALI&agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw";
     }
   </script>
 </body>
