@@ -23,8 +23,6 @@
       --peach-border: #e8c7b8;
       --holafly-pink: #ff4f5e;
       --holafly-pink-dark: #e63b4b;
-      --holafly-pink-soft: #fff1f3;
-      --holafly-pink-border: #ffc2c8;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -776,42 +774,29 @@
       display: block;
     }
 
-    /* Widget de Holafly en rosa corporativo y estilo similar al bloque de Heymondo */
+    /* Widget de Holafly con fondo blanco y contenido centrado */
     .holafly-widget-card {
       width: 100%;
       max-width: 500px;
-      background: var(--holafly-pink-soft);
-      border: 1px solid var(--holafly-pink-border);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 18px;
+      padding: 20px 18px;
       margin-top: 12px;
       margin-bottom: 12px;
+      text-align: center;
     }
 
-    .holafly-widget-top {
+    .holafly-logo-center {
       display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .holafly-logo-box {
-      width: 52px;
-      height: 52px;
-      flex: 0 0 52px;
-      border-radius: 12px;
-      background: var(--surface);
-      border: 1px solid var(--holafly-pink-border);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
       justify-content: center;
+      align-items: center;
+      margin: 0 auto 12px;
     }
 
-    .holafly-logo-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
+    .holafly-logo-center img {
+      max-width: 150px;
+      height: auto;
       display: block;
     }
 
@@ -819,20 +804,22 @@
       font-size: 1.04rem;
       font-weight: 800;
       color: var(--text);
-      line-height: 1.25;
+      line-height: 1.3;
     }
 
     .holafly-widget-sub {
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       color: var(--muted);
-      margin-top: 2px;
+      margin-top: 4px;
+      margin-bottom: 14px;
     }
 
     .holafly-controls {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
+      text-align: left;
     }
 
     .holafly-field label {
@@ -847,11 +834,16 @@
       width: 100%;
       padding: 8px 11px;
       border-radius: 9px;
-      border: 1px solid var(--holafly-pink-border);
-      background: var(--surface);
+      border: 1px solid var(--border);
+      background: var(--bg);
       color: var(--text);
       font-weight: 700;
       font-size: 0.9rem;
+    }
+
+    .holafly-cta-wrap {
+      display: flex;
+      justify-content: center;
     }
 
     .btn-holafly {
@@ -859,7 +851,7 @@
       background: var(--holafly-pink);
       color: #ffffff;
       text-decoration: none;
-      padding: 10px 16px;
+      padding: 10px 18px;
       border-radius: 10px;
       font-weight: 700;
       font-size: 0.92rem;
@@ -2119,7 +2111,7 @@
           <span class="yellow-tag">5% dto adicional</span>
         </div>
         <p>En destinos donde los traslados son largos, hay motos, barcos o excursiones y el <em>Bali Belly</em> puede aparecer en cualquier momento, llevar un buen seguro médico y de viaje da mucha tranquilidad. Además, por contratarlo desde aquí tienes un <strong>5 % de descuento adicional</strong>.</p>
-                <div class="widget-heymondo" style="width:100%; max-width:500px; height:558px; margin-top:12px; margin-bottom:12px;">
+        <div class="widget-heymondo" style="width:100%; max-width:500px; height:558px; margin-top:12px; margin-bottom:12px;">
           <iframe
             id="widget-heymondo"
             style="width:100%; height:100%; border:0;"
@@ -2137,15 +2129,12 @@
         <p>Tener datos al aterrizar en Denpasar te salva para pedir coche, revisar reservas o consultar mapas sin depender del wifi del aeropuerto.</p>
 
         <div class="holafly-widget-card" role="region" aria-label="Widget de eSIM Holafly">
-          <div class="holafly-widget-top">
-            <div class="holafly-logo-box">
-              <img src="img/bali/logo-holafly.jpeg" alt="Logo de Holafly" />
-            </div>
-            <div>
-              <div class="holafly-widget-heading">eSIM Holafly — Datos ilimitados</div>
-              <div class="holafly-widget-sub">5 % de descuento con el código <strong>PUROTURISTEO</strong></div>
-            </div>
+          <div class="holafly-logo-center">
+            <img src="img/bali/logo-holafly.png" alt="Logo de Holafly" />
           </div>
+
+          <div class="holafly-widget-heading">eSIM Holafly — Datos ilimitados</div>
+          <div class="holafly-widget-sub">5 % de descuento con el código <strong>PUROTURISTEO</strong></div>
 
           <div class="holafly-controls">
             <div class="holafly-field">
@@ -2169,9 +2158,11 @@
             </div>
           </div>
 
-          <a class="btn-holafly" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">
-            Consigue tu eSIM Holafly
-          </a>
+          <div class="holafly-cta-wrap">
+            <a class="btn-holafly" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">
+              Consigue tu eSIM Holafly
+            </a>
+          </div>
         </div>
       </article>
 
