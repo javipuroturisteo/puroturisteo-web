@@ -722,6 +722,148 @@
       display: block;
     }
 
+    /* Carrusel horizontal deslizable para posts de @puroturisteo */
+    .ig-carousel {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 4px 2px 14px;
+      margin-bottom: 18px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .ig-slide {
+      flex: 0 0 180px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .ig-slide:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .ig-slide-cover {
+      aspect-ratio: 4 / 5;
+      background: #ece8e0;
+      overflow: hidden;
+    }
+
+    .ig-slide-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ig-slide-caption {
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    /* Widget interactivo de apoyo para Holafly */
+    .holafly-widget {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+
+    .holafly-widget-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .holafly-widget-top label {
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .holafly-select {
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .holafly-summary {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    /* Lista compacta de apps */
+    .apps-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .app-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .app-icon-box {
+      width: 44px;
+      height: 44px;
+      flex: 0 0 44px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app-icon-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .app-icon-emoji {
+      font-size: 1.25rem;
+    }
+
+    .app-row-title {
+      font-weight: 800;
+      font-size: 0.96rem;
+      line-height: 1.25;
+    }
+
+    .app-row-desc {
+      font-size: 0.86rem;
+      color: var(--muted);
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
     footer {
       padding: 28px 0;
       color: var(--muted);
@@ -1855,7 +1997,141 @@
     <!-- 7. ENLACES Y RECURSOS ÚTILES -->
     <section id="recursos-bali" class="guide-section">
       <h2>7. Enlaces y recursos útiles</h2>
-      <p class="muted-p">Próximamente iremos completando esta sección con los enlaces a las publicaciones y rutas de <strong>@puroturisteo</strong> y recursos prácticos para planificar el viaje.</p>
+      <p class="muted-p">Todo lo que te ayuda a aterrizar este viaje con calma: el mapa para guardar, nuestros vídeos y posts de la ruta, lo que yo uso para viajar cubierto y conectado, y las apps que conviene llevar en el móvil.</p>
+
+      <h3 class="zone-heading">Mapa de Bali y Nusa Penida</h3>
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Mis sitios guardados en Google Maps</span>
+          <span class="yellow-tag">Listo para guardar</span>
+        </div>
+        <p>He reunido en un mapa los templos, playas, cascadas, miradores y puntos de interés de la guía para que puedas consultarlo sobre la marcha o guardarlo en tu cuenta y armar tu propio mapa del viaje.</p>
+        <!-- Sustituye el # por el enlace público de tu lista/mapa de Google Maps -->
+        <a class="inline-link" href="#" target="_blank" rel="noopener">Abrir el mapa de Bali en Google Maps →</a>
+        <div class="tip-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div>
+          <strong>Consejo:</strong> Ábrelo desde el móvil con tu sesión de Google iniciada y pulsa en <em>Seguir</em> o <em>Guardar</em> para tener los pines siempre a mano, incluso sin cobertura si descargas el mapa de la zona.
+        </div>
+      </article>
+
+      <h3 class="zone-heading">En @puroturisteo</h3>
+      <p class="muted-p">Desliza hacia los lados para ver los posts y Reels relacionados con Bali y Nusa Penida y abrirlos directamente en Instagram.</p>
+
+      <div class="ig-carousel" aria-label="Publicaciones de @puroturisteo sobre Bali">
+        <!-- Sustituye los # por la URL real de cada post/Reel y coloca las imágenes en img/bali/ -->
+        <a class="ig-slide" href="#" target="_blank" rel="noopener">
+          <div class="ig-slide-cover">
+            <img src="img/bali/ig-post-1.jpeg" alt="Portada de publicación de @puroturisteo sobre Bali" />
+          </div>
+          <div class="ig-slide-caption">Episodio de ruta por Bali</div>
+        </a>
+
+        <a class="ig-slide" href="#" target="_blank" rel="noopener">
+          <div class="ig-slide-cover">
+            <img src="img/bali/ig-post-2.jpeg" alt="Portada de publicación de @puroturisteo sobre Ubud" />
+          </div>
+          <div class="ig-slide-caption">Imprescindibles en Ubud</div>
+        </a>
+
+        <a class="ig-slide" href="#" target="_blank" rel="noopener">
+          <div class="ig-slide-cover">
+            <img src="img/bali/ig-post-3.jpeg" alt="Portada de publicación de @puroturisteo sobre Nusa Penida" />
+          </div>
+          <div class="ig-slide-caption">Escapada a Nusa Penida</div>
+        </a>
+
+        <a class="ig-slide" href="#" target="_blank" rel="noopener">
+          <div class="ig-slide-cover">
+            <img src="img/bali/ig-post-4.jpeg" alt="Portada de publicación de @puroturisteo sobre Uluwatu" />
+          </div>
+          <div class="ig-slide-caption">Atardeceres y calas en Uluwatu</div>
+        </a>
+      </div>
+
+      <h3 class="zone-heading">Seguro y conexión para el viaje</h3>
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Seguro de viaje con Heymondo</span>
+          <span class="yellow-tag">El que llevo yo</span>
+        </div>
+        <p>En destinos donde los traslados son largos, hay motos, barcos o excursiones y el <em>Bali Belly</em> puede aparecer en cualquier momento, llevar un buen seguro médico y de viaje da mucha tranquilidad.</p>
+        <!-- Pega aquí el widget oficial de Heymondo -->
+        <div id="heymondo-widget-bali"></div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Internet con eSIM de Holafly</span>
+          <span class="yellow-tag">5% dto: PUROTURISTEO</span>
+        </div>
+        <p>Tener datos al aterrizar en Denpasar te salva para pedir coche, revisar reservas o consultar mapas sin depender del wifi del aeropuerto.</p>
+
+        <div class="holafly-widget" role="region" aria-label="Calculadora orientativa de eSIM Holafly">
+          <div class="holafly-widget-top">
+            <label for="holaflyDays">¿Cuántos días dura tu viaje?</label>
+            <select id="holaflyDays" class="holafly-select">
+              <option value="5">5 días</option>
+              <option value="7">7 días</option>
+              <option value="10">10 días</option>
+              <option value="15" selected>15 días</option>
+              <option value="20">20 días</option>
+              <option value="30">30 días</option>
+            </select>
+          </div>
+          <p class="holafly-summary" id="holaflySummary">
+            Para <strong>15 días</strong> en Bali e Indonesia, activa la eSIM antes de volar y aplica el código <strong>PUROTURISTEO</strong> para obtener un <strong>5% de descuento</strong>.
+          </p>
+          <a class="btn" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">Ver planes de Holafly con 5% dto →</a>
+        </div>
+      </article>
+
+      <h3 class="zone-heading">Apps que conviene llevar en el móvil</h3>
+      <div class="apps-list">
+        <div class="app-row">
+          <div class="app-icon-box">
+            <img src="img/bali/logo-grab.jpeg" alt="Grab" />
+          </div>
+          <div class="app-row-body">
+            <div class="app-row-title">Grab</div>
+            <div class="app-row-desc">Taxi y comida a domicilio</div>
+          </div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-icon-box">
+            <img src="img/bali/logo-gojek.jpeg" alt="Gojek" />
+          </div>
+          <div class="app-row-body">
+            <div class="app-row-title">Gojek</div>
+            <div class="app-row-desc">Taxi, moto y comida a domicilio</div>
+          </div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-icon-box app-icon-emoji" aria-hidden="true">🗺️</div>
+          <div class="app-row-body">
+            <div class="app-row-title">Google Maps</div>
+            <div class="app-row-desc">Mapas y pines guardados (descárgalo offline)</div>
+          </div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-icon-box app-icon-emoji" aria-hidden="true">🌐</div>
+          <div class="app-row-body">
+            <div class="app-row-title">Google Translate</div>
+            <div class="app-row-desc">Traducción rápida en indonesio (descarga el idioma)</div>
+          </div>
+        </div>
+
+        <div class="app-row">
+          <div class="app-icon-box app-icon-emoji" aria-hidden="true">💬</div>
+          <div class="app-row-body">
+            <div class="app-row-title">WhatsApp</div>
+            <div class="app-row-desc">Contacto directo con conductores, hoteles y barcos</div>
+          </div>
+        </div>
+      </div>
+
       <a class="btn" href="index.html">← Volver a todos los destinos</a>
     </section>
   </main>
@@ -1889,6 +2165,17 @@
           menuDropdown.classList.remove("open");
           menuToggle.setAttribute("aria-expanded", "false");
         }
+      });
+    }
+
+    const holaflyDays = document.getElementById("holaflyDays");
+    const holaflySummary = document.getElementById("holaflySummary");
+
+    if (holaflyDays && holaflySummary) {
+      holaflyDays.addEventListener("change", () => {
+        const days = holaflyDays.value;
+        holaflySummary.innerHTML =
+          `Para <strong>${days} días</strong> en Bali e Indonesia, activa la eSIM antes de volar y aplica el código <strong>PUROTURISTEO</strong> para obtener un <strong>5% de descuento</strong>.`;
       });
     }
   </script>
