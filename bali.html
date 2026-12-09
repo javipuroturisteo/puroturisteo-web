@@ -741,6 +741,50 @@
       display: block;
     }
 
+    /* Estilos de ruta por etapas (Apartado 6) */
+    .route-day-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 14px;
+    }
+
+    .route-day-list li {
+      margin-bottom: 8px;
+    }
+
+    .route-day-badge {
+      display: inline-block;
+      font-weight: 800;
+      color: var(--accent);
+      margin-right: 4px;
+    }
+
+    .hotel-tag-row {
+      margin-top: 10px;
+    }
+
+    .hotel-tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #075985;
+      border: 1px solid #bae6fd;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      line-height: 1.4;
+    }
+
+    .hotel-tag a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(7, 89, 133, 0.35);
+    }
+
+    .hotel-tag a:hover {
+      border-bottom-color: currentColor;
+    }
+
     /* Carrusel horizontal deslizable para posts de @puroturisteo (solo imagen) */
     .ig-carousel {
       display: flex;
@@ -1067,7 +1111,8 @@
           <a href="#zonas">4. Qué ver y hacer por zonas</a>
           <a href="#que-probar">5. Qué tienes que probar</a>
           <a href="#rutas">6. Rutas recomendadas</a>
-          <a href="#recursos-bali">7. Enlaces y recursos útiles</a>
+          <a href="#antes-de-descubrir">7. Antes de descubrir Bali</a>
+          <a href="#recursos-bali">8. Enlaces y recursos útiles</a>
         </nav>
       </div>
     </div>
@@ -1126,7 +1171,15 @@
             <a href="#rutas">6. Rutas recomendadas</a>
           </li>
           <li>
-            <a href="#recursos-bali">7. Enlaces y recursos útiles</a>
+            <a href="#antes-de-descubrir">7. Antes de descubrir Bali</a>
+            <ul class="toc-sub">
+              <li><a href="#cultura-costumbres">Cultura y costumbres</a></li>
+              <li><a href="#seguridad">Seguridad</a></li>
+              <li><a href="#salud">Salud</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#recursos-bali">8. Enlaces y recursos útiles</a>
           </li>
         </ul>
       </nav>
@@ -2088,7 +2141,7 @@
       </article>
     </section>
 
-       <!-- 5. QUÉ TIENES QUE PROBAR -->
+    <!-- 5. QUÉ TIENES QUE PROBAR -->
     <section id="que-probar" class="guide-section">
       <h2>5. Qué tienes que probar</h2>
       <p>Para mí, una parte importante de viajar es conocer la cultura del país en el que estás y la gastronomía es la mejor manera que conozco para hacerlo.</p>
@@ -2194,53 +2247,8 @@
       </article>
     </section>
 
-       <!-- 6. RUTAS RECOMENDADAS -->
+    <!-- 6. RUTAS RECOMENDADAS -->
     <section id="rutas" class="guide-section">
-      <style>
-        .route-day-list {
-          list-style: none;
-          padding-left: 0;
-          margin-bottom: 14px;
-        }
-
-        .route-day-list li {
-          margin-bottom: 8px;
-        }
-
-        .route-day-badge {
-          display: inline-block;
-          font-weight: 800;
-          color: var(--accent);
-          margin-right: 4px;
-        }
-
-        .hotel-tag-row {
-          margin-top: 10px;
-        }
-
-        .hotel-tag {
-          display: inline-block;
-          background: #e0f2fe;
-          color: #075985;
-          border: 1px solid #bae6fd;
-          font-size: 0.85rem;
-          font-weight: 700;
-          padding: 4px 12px;
-          border-radius: 999px;
-          line-height: 1.4;
-        }
-
-        .hotel-tag a {
-          color: inherit;
-          text-decoration: none;
-          border-bottom: 1px solid rgba(7, 89, 133, 0.35);
-        }
-
-        .hotel-tag a:hover {
-          border-bottom-color: currentColor;
-        }
-      </style>
-
       <h2>6. Rutas recomendadas</h2>
       <p class="muted-p">Esta es la ruta base real que seguimos en nuestro viaje, ordenada por etapas y bases con el alojamiento de cada tramo. Puedes tomarla tal cual o usarla como referencia y sumar o restar días según el tiempo del que dispongas y el ritmo que busques.</p>
 
@@ -2299,9 +2307,62 @@
       </article>
     </section>
 
-    <!-- 7. ENLACES Y RECURSOS ÚTILES -->
+    <!-- 7. ANTES DE DESCUBRIR BALI -->
+    <section id="antes-de-descubrir" class="guide-section">
+      <h2>7. Antes de descubrir Bali</h2>
+      <p class="muted-p">Un repaso rápido a lo que conviene tener presente en el día a día de la isla para moverse con respeto, evitar sustos tontos y cuidarse durante el viaje.</p>
+
+      <h3 id="cultura-costumbres" class="zone-heading">Cultura y costumbres</h3>
+
+      <article class="info-card">
+        <div class="info-card-title">Templos, vestimenta y ofrendas</div>
+        <p>En Bali la religión hindú balinesa forma parte de cada esquina, no solo de los grandes templos. Al entrar en recintos sagrados es habitual que te pidan llevar sarong y fajín (en muchos templos te los facilitan o incluyen en la entrada) y mantener una actitud respetuosa, sin trepar a estructuras ni interrumpir ceremonias.</p>
+        <div class="curiosity-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div>
+          <span class="spot-block-label">Canang Sari:</span> Verás pequeñas cestas de hojas de palma con flores, incienso y algún detalle de comida en aceras, entradas de tiendas, motos o templos. Son ofrendas diarias de gratitud y equilibrio; fíjate bien dónde pisas para no pisarlas sin querer.
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Trato cercano y ritmo local</div>
+        <p>El trato con la gente local suele ser muy amable y paciente. Conviene mantener la calma y las formas incluso cuando haya malentendidos, retrasos o tráfico; enfadarse o alzar la voz rara vez ayuda y choca bastante con la cultura local.</p>
+        <div class="tip-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div>
+          <strong>Consejo:</strong> Usa la mano derecha (o ambas) para dar o recibir dinero, objetos o comida, y evita tocar la cabeza de las personas (incluso de niños), ya que se considera una zona sagrada.
+        </div>
+      </article>
+
+      <h3 id="seguridad" class="zone-heading">Seguridad</h3>
+
+      <article class="info-card">
+        <div class="info-card-title">Tráfico, motos y desplazamientos</div>
+        <p>En Bali se conduce por la izquierda, el tráfico es denso y los tiempos reales casi siempre superan lo que marca el mapa. Si vas a moverte en moto o en coche, hazlo con calma, evita conducir de noche por carreteras secundarias sin iluminación y prioriza conductor privado para jornadas largas o Grab/Gojek para trayectos puntuales.</p>
+        <div class="warn-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div>
+          <strong>Precaución:</strong> Si alquilas moto, asegúrate de contar con el permiso válido y de revisar que tu seguro de viaje cubra este tipo de conducción.
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Pertenencias, monos y mar</div>
+        <p>En zonas muy concurridas o al bajar a playas y miradores lleva la mochila bien cerrada y no dejes objetos de valor a la vista. En enclaves con monos (como Uluwatu o el Monkey Forest) guarda gafas, gorras, móviles y bolsas antes de acercarte, y en el mar respeta siempre las corrientes y el oleaje, especialmente en las playas del sur y Nusa Penida.</p>
+      </article>
+
+      <h3 id="salud" class="zone-heading">Salud</h3>
+
+      <article class="info-card">
+        <div class="info-card-title">Agua, comidas y calor tropical</div>
+        <p>El calor y la humedad hacen que la hidratación sea clave desde el primer día. Bebe siempre agua embotellada o filtrada, evita el agua del grifo incluso para lavarte los dientes si eres sensible, y ve midiendo el picante y las salsas en tus primeras comidas para que el estómago se adapte.</p>
+        <div class="tip-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div>
+          <strong>Consejo:</strong> Lleva a mano repelente de mosquitos, protector solar alto y tu botiquín básico, y ten a mano los datos de tu seguro médico de viaje por si necesitas consulta durante la ruta.
+        </div>
+      </article>
+    </section>
+
+    <!-- 8. ENLACES Y RECURSOS ÚTILES -->
     <section id="recursos-bali" class="guide-section">
-      <h2>7. Enlaces y recursos útiles</h2>
+      <h2>8. Enlaces y recursos útiles</h2>
       <p class="muted-p">Todo lo que te ayuda a aterrizar este viaje con calma: el mapa para guardar, nuestros vídeos y posts de la ruta, lo que yo uso para viajar cubierto y conectado, y las apps que conviene llevar en el móvil.</p>
 
       <h3 class="zone-heading">Mapa de Bali y Nusa Penida</h3>
