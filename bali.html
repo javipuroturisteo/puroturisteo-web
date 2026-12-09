@@ -795,6 +795,137 @@
       color: var(--accent);
     }
 
+    /* Tarjetas blancas de presupuesto (horizontal en web, vertical en móvil) */
+    .budget-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 18px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 760px) {
+      .budget-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .budget-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .budget-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .budget-card-title {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .budget-pill {
+      flex: 0 0 auto;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      line-height: 1.3;
+      white-space: nowrap;
+    }
+
+    .budget-pill--low {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(15, 118, 110, 0.25);
+    }
+
+    .budget-pill--mid {
+      background: #e0f2fe;
+      color: #075985;
+      border: 1px solid #bae6fd;
+    }
+
+    .budget-pill--high {
+      background: var(--yellow-bg);
+      color: var(--yellow-text);
+      border: 1px solid var(--yellow-border);
+    }
+
+    .budget-price {
+      font-size: 1.48rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 2px;
+    }
+
+    .budget-price--low {
+      color: var(--accent);
+    }
+
+    .budget-price--mid {
+      color: var(--text);
+    }
+
+    .budget-price--high {
+      color: var(--text);
+    }
+
+    .budget-per-day {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .budget-photo {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ece8e0;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    .budget-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .budget-summary {
+      font-size: 0.93rem;
+      color: var(--text);
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+
+    .budget-list {
+      padding-left: 18px;
+      margin-bottom: 0;
+      font-size: 0.9rem;
+    }
+
+    .budget-list li {
+      margin-bottom: 6px;
+    }
+
+    .budget-list li:last-child {
+      margin-bottom: 0;
+    }
+
     .my-route-block {
       margin-bottom: 14px;
     }
@@ -1400,6 +1531,7 @@
             <ul class="toc-sub">
               <li><a href="#rutas-zonas">Organiza tu viaje por zonas</a></li>
               <li><a href="#cuantos-dias">¿Cuántos días necesitas?</a></li>
+              <li><a href="#presupuesto-ruta">Presupuesto para tu ruta</a></li>
               <li><a href="#mi-ruta">Mi ruta por Bali</a></li>
             </ul>
           </li>
@@ -2633,6 +2765,68 @@
       <div class="tip-card">
         <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div>
         <strong>Consejo:</strong> No intentes verlo todo. Es preferible disfrutar de menos lugares que pasar buena parte del viaje en carretera.
+      </div>
+
+      <h3 id="presupuesto-ruta" class="zone-heading">Presupuesto para tu ruta</h3>
+      <p class="muted-p">Estimaciones orientativas sobre el terreno (sin contar vuelos internacionales, visados ni seguros) para hacerte una idea de lo que puede costar cada estilo de viaje.</p>
+
+      <div class="budget-grid">
+        <article class="budget-card">
+          <div class="budget-card-top">
+            <div class="budget-card-title">1. Viaje económico</div>
+            <span class="budget-pill budget-pill--low">Presupuesto ajustado</span>
+          </div>
+          <div class="budget-price budget-price--low">30–45 €</div>
+          <div class="budget-per-day">Por persona y día</div>
+          <div class="budget-photo">
+            <img src="img/bali/presupuesto-economico.jpeg" alt="Alojamiento sencillo para un viaje económico en Bali" />
+          </div>
+          <p class="budget-summary">Ideal si quieres conocer Bali sin gastar demasiado, priorizando experiencias locales y alojamientos sencillos.</p>
+          <ul class="budget-list">
+            <li><strong>Alojamiento:</strong> hostales, guesthouses y homestays.</li>
+            <li><strong>Comida:</strong> principalmente warungs y restaurantes económicos.</li>
+            <li><strong>Transporte:</strong> moto de alquiler, si tienes experiencia y documentación adecuada, o trayectos puntuales en Grab y Gojek.</li>
+            <li><strong>Actividades:</strong> templos, playas y visitas económicas, seleccionando las excursiones de pago.</li>
+          </ul>
+        </article>
+
+        <article class="budget-card">
+          <div class="budget-card-top">
+            <div class="budget-card-title">2. Viaje de presupuesto medio</div>
+            <span class="budget-pill budget-pill--mid">Equilibrado</span>
+          </div>
+          <div class="budget-price budget-price--mid">60–90 €</div>
+          <div class="budget-per-day">Por persona y día</div>
+          <div class="budget-photo">
+            <img src="img/bali/presupuesto-medio.jpeg" alt="Hotel con piscina y vistas en Bali para un presupuesto medio" />
+          </div>
+          <p class="budget-summary">Una opción muy equilibrada para disfrutar de Bali con comodidad, sin renunciar a experiencias especiales.</p>
+          <ul class="budget-list">
+            <li><strong>Alojamiento:</strong> hoteles con piscina, villas compartidas y alojamientos boutique.</li>
+            <li><strong>Comida:</strong> combinación de warungs, cafeterías y restaurantes.</li>
+            <li><strong>Transporte:</strong> aplicaciones de transporte y conductores privados para excursiones.</li>
+            <li><strong>Actividades:</strong> visitas a templos, cascadas, excursiones y alguna experiencia especial.</li>
+          </ul>
+        </article>
+
+        <article class="budget-card">
+          <div class="budget-card-top">
+            <div class="budget-card-title">3. Viaje cómodo o de lujo</div>
+            <span class="budget-pill budget-pill--high">Mayor presupuesto</span>
+          </div>
+          <div class="budget-price budget-price--high">130–180 € o más</div>
+          <div class="budget-per-day">Por persona y día</div>
+          <div class="budget-photo">
+            <img src="img/bali/presupuesto-lujo.jpeg" alt="Villa privada con piscina rodeada de naturaleza en Bali" />
+          </div>
+          <p class="budget-summary">Para quienes buscan disfrutar de la isla con todas las comodidades y darse algún capricho durante el viaje.</p>
+          <ul class="budget-list">
+            <li><strong>Alojamiento:</strong> villas privadas con piscina y resorts de categoría superior.</li>
+            <li><strong>Comida:</strong> restaurantes de mayor categoría, beach clubs y experiencias gastronómicas.</li>
+            <li><strong>Transporte:</strong> conductores privados y traslados organizados.</li>
+            <li><strong>Actividades:</strong> excursiones privadas, spas, experiencias exclusivas y actividades especiales.</li>
+          </ul>
+        </article>
       </div>
 
       <h3 id="mi-ruta" class="zone-heading">Mi ruta por Bali</h3>
