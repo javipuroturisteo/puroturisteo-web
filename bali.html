@@ -817,53 +817,34 @@
       padding: 18px;
       display: flex;
       flex-direction: column;
-    }
-
-    .budget-card-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 8px;
+      min-width: 0;
     }
 
     .budget-card-title {
-      font-size: 1.06rem;
+      font-size: 1.04rem;
       font-weight: 800;
       color: var(--text);
-      line-height: 1.3;
+      line-height: 1.25;
+      white-space: nowrap;
+      margin-bottom: 8px;
     }
 
     .budget-pill {
-      flex: 0 0 auto;
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 999px;
-      line-height: 1.3;
-      white-space: nowrap;
-    }
-
-    .budget-pill--low {
+      display: inline-block;
+      align-self: flex-start;
       background: var(--accent-soft);
       color: var(--accent);
       border: 1px solid rgba(15, 118, 110, 0.25);
-    }
-
-    .budget-pill--mid {
-      background: #e0f2fe;
-      color: #075985;
-      border: 1px solid #bae6fd;
-    }
-
-    .budget-pill--high {
-      background: var(--yellow-bg);
-      color: var(--yellow-text);
-      border: 1px solid var(--yellow-border);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      line-height: 1.3;
+      margin-bottom: 10px;
     }
 
     .budget-price {
-      font-size: 1.48rem;
+      font-size: 1.44rem;
       font-weight: 800;
       letter-spacing: -0.02em;
       line-height: 1.2;
@@ -875,11 +856,11 @@
     }
 
     .budget-price--mid {
-      color: var(--text);
+      color: #0284c7;
     }
 
     .budget-price--high {
-      color: var(--text);
+      color: #d96b6b;
     }
 
     .budget-per-day {
@@ -890,12 +871,18 @@
 
     .budget-photo {
       width: 100%;
-      aspect-ratio: 16 / 10;
+      height: 140px;
       border-radius: 10px;
       overflow: hidden;
       background: #ece8e0;
       border: 1px solid var(--border);
       margin-bottom: 12px;
+    }
+
+    @media (max-width: 760px) {
+      .budget-photo {
+        height: 170px;
+      }
     }
 
     .budget-photo img {
@@ -2772,10 +2759,8 @@
 
       <div class="budget-grid">
         <article class="budget-card">
-          <div class="budget-card-top">
-            <div class="budget-card-title">1. Viaje económico</div>
-            <span class="budget-pill budget-pill--low">Presupuesto ajustado</span>
-          </div>
+          <div class="budget-card-title">1. Viaje económico</div>
+          <span class="budget-pill">Presupuesto ajustado</span>
           <div class="budget-price budget-price--low">30–45 €</div>
           <div class="budget-per-day">Por persona y día</div>
           <div class="budget-photo">
@@ -2791,10 +2776,8 @@
         </article>
 
         <article class="budget-card">
-          <div class="budget-card-top">
-            <div class="budget-card-title">2. Viaje de presupuesto medio</div>
-            <span class="budget-pill budget-pill--mid">Equilibrado</span>
-          </div>
+          <div class="budget-card-title">2. Viaje medio</div>
+          <span class="budget-pill">Equilibrado</span>
           <div class="budget-price budget-price--mid">60–90 €</div>
           <div class="budget-per-day">Por persona y día</div>
           <div class="budget-photo">
@@ -2810,10 +2793,8 @@
         </article>
 
         <article class="budget-card">
-          <div class="budget-card-top">
-            <div class="budget-card-title">3. Viaje cómodo o de lujo</div>
-            <span class="budget-pill budget-pill--high">Mayor presupuesto</span>
-          </div>
+          <div class="budget-card-title">3. Viaje lujo</div>
+          <span class="budget-pill">Mayor presupuesto</span>
           <div class="budget-price budget-price--high">130–180 € o más</div>
           <div class="budget-per-day">Por persona y día</div>
           <div class="budget-photo">
