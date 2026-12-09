@@ -389,6 +389,7 @@
     .info-card .tip-card:last-child,
     .info-card .warn-card:last-child,
     .info-card .curiosity-card:last-child,
+    .info-card .highlights-card:last-child,
     .info-card .custom-widget-card:last-child {
       margin-bottom: 0;
     }
@@ -741,15 +742,82 @@
       display: block;
     }
 
-    /* Estilos de ruta por etapas (Apartado 6) */
-    .route-day-list {
+    /* Estilos de rutas recomendadas (Apartado 6) */
+    .route-time-tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #075985;
+      border: 1px solid #bae6fd;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 999px;
+      line-height: 1.4;
+      margin-bottom: 10px;
+    }
+
+    .highlights-card {
+      position: relative;
+      background: #f8f5ee;
+      border: 1px solid #e6decb;
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin: 12px 0;
+    }
+
+    .highlights-card-title {
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .highlights-card ul {
+      margin-bottom: 0;
+    }
+
+    .days-combo-list {
       list-style: none;
       padding-left: 0;
       margin-bottom: 14px;
     }
 
-    .route-day-list li {
-      margin-bottom: 8px;
+    .days-combo-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+    }
+
+    .days-combo-badge {
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .my-route-block {
+      margin-bottom: 14px;
+    }
+
+    .my-route-block-title {
+      font-weight: 800;
+      font-size: 1.04rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .my-route-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+    }
+
+    .my-route-list li {
+      margin-bottom: 6px;
+    }
+
+    .my-route-list li:last-child {
+      margin-bottom: 0;
     }
 
     .route-day-badge {
@@ -757,32 +825,6 @@
       font-weight: 800;
       color: var(--accent);
       margin-right: 4px;
-    }
-
-    .hotel-tag-row {
-      margin-top: 10px;
-    }
-
-    .hotel-tag {
-      display: inline-block;
-      background: #e0f2fe;
-      color: #075985;
-      border: 1px solid #bae6fd;
-      font-size: 0.85rem;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      line-height: 1.4;
-    }
-
-    .hotel-tag a {
-      color: inherit;
-      text-decoration: none;
-      border-bottom: 1px solid rgba(7, 89, 133, 0.35);
-    }
-
-    .hotel-tag a:hover {
-      border-bottom-color: currentColor;
     }
 
     /* Carrusel horizontal deslizable para posts de @puroturisteo (solo imagen) */
@@ -1078,6 +1120,18 @@
         <rect x="51.3" y="29" width="7.4" height="27.5" rx="3.7" fill="#382c21"/>
         <circle cx="55" cy="66.5" r="4.8" fill="#382c21"/>
       </g>
+
+      <!-- Sticker Mapa (Visitas destacadas) -->
+      <g id="sticker-map-svg">
+        <path d="M12 22 L40 13 L70 22 L98 13 L98 84 L70 93 L40 84 L12 93 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+        <polygon points="15,24 40,16 40,81 15,89" fill="#f7f2e7" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
+        <polygon points="40,16 70,25 70,90 40,81" fill="#fffaf0" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
+        <polygon points="70,25 95,17 95,82 70,90" fill="#efe8d8" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M21 56 Q31 50 40 53 T62 47 T88 54" fill="none" stroke="#8fd3c8" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M22 35 L36 42 L48 36 L64 64 L86 68" fill="none" stroke="#f2b866" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+        <path d="M77 27 C71.5 27 67 31.4 67 36.8 C67 44.2 77 54 77 54 C77 54 87 44.2 87 36.8 C87 31.4 82.5 27 77 27 Z" fill="#e86f64" stroke="#2c2620" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="77" cy="36.8" r="3.6" fill="#ffffff" stroke="#2c2620" stroke-width="2"/>
+      </g>
     </defs>
   </svg>
 
@@ -1169,6 +1223,11 @@
           </li>
           <li>
             <a href="#rutas">6. Rutas recomendadas</a>
+            <ul class="toc-sub">
+              <li><a href="#rutas-zonas">Organiza tu viaje por zonas</a></li>
+              <li><a href="#cuantos-dias">¿Cuántos días necesitas?</a></li>
+              <li><a href="#mi-ruta">Mi ruta por Bali</a></li>
+            </ul>
           </li>
           <li>
             <a href="#antes-de-descubrir">7. Antes de descubrir Bali</a>
@@ -2247,107 +2306,13 @@
       </article>
     </section>
 
-      <!-- 6. RUTAS RECOMENDADAS -->
+    <!-- 6. RUTAS RECOMENDADAS -->
     <section id="rutas" class="guide-section">
-      <style>
-        .route-time-tag {
-          display: inline-block;
-          background: #e0f2fe;
-          color: #075985;
-          border: 1px solid #bae6fd;
-          font-size: 0.84rem;
-          font-weight: 700;
-          padding: 3px 12px;
-          border-radius: 999px;
-          line-height: 1.4;
-          margin-bottom: 10px;
-        }
-
-        .highlights-card {
-          position: relative;
-          background: var(--surface);
-          border: 1px solid var(--border);
-          border-radius: 12px;
-          padding: 15px 18px;
-          margin: 12px 0;
-        }
-
-        .highlights-card-title {
-          font-weight: 800;
-          font-size: 0.98rem;
-          color: var(--text);
-          margin-bottom: 8px;
-        }
-
-        .highlights-card ul {
-          margin-bottom: 0;
-        }
-
-        .days-combo-list {
-          list-style: none;
-          padding-left: 0;
-          margin-bottom: 14px;
-        }
-
-        .days-combo-list li {
-          background: var(--surface);
-          border: 1px solid var(--border);
-          border-radius: 12px;
-          padding: 12px 16px;
-          margin-bottom: 10px;
-        }
-
-        .days-combo-badge {
-          font-weight: 800;
-          color: var(--accent);
-        }
-
-        .my-route-block {
-          margin-bottom: 14px;
-        }
-
-        .my-route-block-title {
-          font-weight: 800;
-          font-size: 1.04rem;
-          color: var(--accent);
-          margin-bottom: 6px;
-        }
-
-        .my-route-list {
-          list-style: none;
-          padding-left: 0;
-          margin-bottom: 0;
-        }
-
-        .my-route-list li {
-          margin-bottom: 6px;
-        }
-
-        .my-route-list li:last-child {
-          margin-bottom: 0;
-        }
-      </style>
-
-      <svg width="0" height="0" style="position:absolute;visibility:hidden" aria-hidden="true">
-        <defs>
-          <g id="sticker-map-svg">
-            <path d="M12 22 L40 13 L70 22 L98 13 L98 84 L70 93 L40 84 L12 93 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
-            <polygon points="15,24 40,16 40,81 15,89" fill="#f7f2e7" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
-            <polygon points="40,16 70,25 70,90 40,81" fill="#fffaf0" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
-            <polygon points="70,25 95,17 95,82 70,90" fill="#efe8d8" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
-            <path d="M21 56 Q31 50 40 53 T62 47 T88 54" fill="none" stroke="#8fd3c8" stroke-width="4.5" stroke-linecap="round"/>
-            <path d="M22 35 L36 42 L48 36 L64 64 L86 68" fill="none" stroke="#f2b866" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
-            <path d="M77 27 C71.5 27 67 31.4 67 36.8 C67 44.2 77 54 77 54 C77 54 87 44.2 87 36.8 C87 31.4 82.5 27 77 27 Z" fill="#e86f64" stroke="#2c2620" stroke-width="2.5" stroke-linejoin="round"/>
-            <circle cx="77" cy="36.8" r="3.6" fill="#ffffff" stroke="#2c2620" stroke-width="2"/>
-          </g>
-        </defs>
-      </svg>
-
       <h2>6. Rutas recomendadas</h2>
       <p>Bali tiene mucho que ofrecerte y organizar bien los desplazamientos es fundamental. Te propongo varias zonas y rutas que puedes combinar según los días de los que dispongas, tus preferencias y el ritmo que quieras llevar.</p>
       <p>No tienes que seguirlas al pie de la letra: elige tus visitas favoritas y crea tu propio recorrido.</p>
 
-      <h3 class="zone-heading">Organiza tu viaje por zonas</h3>
+      <h3 id="rutas-zonas" class="zone-heading">Organiza tu viaje por zonas</h3>
       <p>Mi recomendación es establecer varias bases para alojarte y explorar los lugares cercanos desde cada una. Así evitarás cambiar constantemente de hotel y pasar demasiadas horas en carretera. Ten en cuenta que el tráfico en Bali puede alargar bastante los desplazamientos.</p>
 
       <article class="info-card">
@@ -2445,7 +2410,7 @@
         </div>
       </article>
 
-      <h3 class="zone-heading">¿Cuántos días necesitas?</h3>
+      <h3 id="cuantos-dias" class="zone-heading">¿Cuántos días necesitas?</h3>
       <p>Estas son algunas combinaciones orientativas para organizarte según en los días que dispongas para tu viaje:</p>
       <ul class="days-combo-list">
         <li><span class="days-combo-badge">5-7 días:</span> céntrate en Ubud y elige una zona adicional, como Uluwatu o Nusa Penida.</li>
@@ -2458,7 +2423,7 @@
         <strong>Consejo:</strong> No intentes verlo todo. Es preferible disfrutar de menos lugares que pasar buena parte del viaje en carretera.
       </div>
 
-      <h3 class="zone-heading">Mi ruta por Bali</h3>
+      <h3 id="mi-ruta" class="zone-heading">Mi ruta por Bali</h3>
       <p>Esta fue la ruta que seguí durante mi viaje. Puedes utilizarla como referencia, adaptar las jornadas o combinarla con las propuestas anteriores.</p>
 
       <article class="info-card">
@@ -2538,7 +2503,7 @@
         <p>En zonas muy concurridas o al bajar a playas y miradores lleva la mochila bien cerrada y no dejes objetos de valor a la vista. En enclaves con monos (como Uluwatu o el Monkey Forest) guarda gafas, gorras, móviles y bolsas antes de acercarte, y en el mar respeta siempre las corrientes y el oleaje, especialmente en las playas del sur y Nusa Penida.</p>
       </article>
 
-         <h3 id="salud" class="zone-heading">Salud</h3>
+      <h3 id="salud" class="zone-heading">Salud</h3>
 
       <article class="info-card">
         <div class="info-card-title">Agua y alimentación</div>
