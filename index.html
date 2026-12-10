@@ -608,6 +608,155 @@
       display: block;
     }
 
+    /* Botón flotante y ventana de dudas por Instagram (igual que en bali.html) */
+    .ig-fab {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 35;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--accent);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 11px 16px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(15, 118, 110, 0.26);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .ig-fab:hover {
+      background: #0b5c56;
+      transform: translateY(-2px);
+    }
+
+    .ig-fab svg {
+      width: 19px;
+      height: 19px;
+      flex: 0 0 19px;
+      display: block;
+    }
+
+    .ig-modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(15, 23, 22, 0.48);
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+
+    .ig-modal-backdrop.open {
+      display: flex;
+    }
+
+    .ig-modal-card {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 18px 40px rgba(15, 23, 22, 0.2);
+      margin-bottom: 64px;
+    }
+
+    .ig-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1.1rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ig-modal-close:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .ig-modal-badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .ig-modal-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.25;
+      margin-bottom: 8px;
+      padding-right: 28px;
+    }
+
+    .ig-modal-text {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      line-height: 1.55;
+    }
+
+    .ig-modal-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .ig-modal-cta:hover {
+      background: #0b5c56;
+    }
+
+    @media (max-width: 520px) {
+      .ig-fab {
+        right: 14px;
+        bottom: 14px;
+        padding: 10px 14px;
+        font-size: 0.88rem;
+      }
+
+      .ig-modal-backdrop {
+        padding: 14px;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .ig-modal-card {
+        margin-bottom: 0;
+      }
+    }
+
     footer {
       margin-top: 40px;
       border-top: 1px solid var(--border);
@@ -827,6 +976,27 @@
     </div>
   </main>
 
+  <button class="ig-fab" id="igHelpToggle" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="igHelpModal">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+    </svg>
+    <span>¿Dudas?</span>
+  </button>
+
+  <div class="ig-modal-backdrop" id="igHelpModal" role="dialog" aria-modal="true" aria-labelledby="igHelpTitle">
+    <div class="ig-modal-card">
+      <button class="ig-modal-close" id="igHelpClose" type="button" aria-label="Cerrar ventana">&times;</button>
+      <div class="ig-modal-badge">@puroturisteo</div>
+      <div class="ig-modal-title" id="igHelpTitle">¿Te queda alguna duda sobre el viaje?</div>
+      <p class="ig-modal-text">Si algo de la ruta, los tiempos o los preparativos no te cuadra, escríbeme por mensaje directo en Instagram y te echo una mano cuando pueda.</p>
+      <a class="ig-modal-cta" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">
+        Escribir por Instagram →
+      </a>
+    </div>
+  </div>
+
   <footer>
     <div class="container">
       Puro Turisteo • Guías y rutas prácticas para viajar por libre.
@@ -838,6 +1008,9 @@
       const siteHeader = document.getElementById("siteHeader");
       const menuToggle = document.getElementById("menuToggle");
       const navDrawer = document.getElementById("navDrawer");
+      const igHelpToggle = document.getElementById("igHelpToggle");
+      const igHelpModal = document.getElementById("igHelpModal");
+      const igHelpClose = document.getElementById("igHelpClose");
 
       function updateHeaderOnScroll() {
         if (window.scrollY > 40) {
@@ -852,6 +1025,12 @@
         menuToggle.setAttribute("aria-expanded", String(open));
       }
 
+      function setIgModalOpen(open) {
+        if (!igHelpModal || !igHelpToggle) return;
+        igHelpModal.classList.toggle("open", open);
+        igHelpToggle.setAttribute("aria-expanded", String(open));
+      }
+
       menuToggle.addEventListener("click", function (event) {
         event.stopPropagation();
         const isOpen = navDrawer.classList.contains("is-open");
@@ -864,6 +1043,24 @@
         });
       });
 
+      if (igHelpToggle && igHelpModal && igHelpClose) {
+        igHelpToggle.addEventListener("click", function (event) {
+          event.stopPropagation();
+          const isOpen = !igHelpModal.classList.contains("open");
+          setIgModalOpen(isOpen);
+        });
+
+        igHelpClose.addEventListener("click", function () {
+          setIgModalOpen(false);
+        });
+
+        igHelpModal.addEventListener("click", function (event) {
+          if (event.target === igHelpModal) {
+            setIgModalOpen(false);
+          }
+        });
+      }
+
       document.addEventListener("click", function (event) {
         if (!siteHeader.contains(event.target)) {
           setMenuState(false);
@@ -873,6 +1070,9 @@
       document.addEventListener("keydown", function (event) {
         if (event.key === "Escape") {
           setMenuState(false);
+          if (igHelpModal && igHelpModal.classList.contains("open")) {
+            setIgModalOpen(false);
+          }
         }
       });
 
