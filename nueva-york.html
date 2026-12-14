@@ -1,0 +1,2999 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía de Nueva York — Puro Turisteo</title>
+  <meta name="description" content="Guía completa de Nueva York: qué ver por barrios, ruta de 6 días, metro, observatorios, dónde comer y presupuestos para viajar por libre." />
+  <link rel="canonical" href="https://puroturisteo.com/nueva-york" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Guía de Nueva York — Puro Turisteo" />
+  <meta property="og:description" content="Guía completa de Nueva York: qué ver por barrios, ruta de 6 días, metro, observatorios, dónde comer y presupuestos para viajar por libre." />
+  <meta property="og:url" content="https://puroturisteo.com/nueva-york" />
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --text: #1b1b1b;
+      --muted: #5c5c5c;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --border: #e6e2da;
+      --hero-image: url("img/nueva-york/hero-nueva-york.jpeg");
+      --yellow-bg: #fef9c3;
+      --yellow-text: #713f12;
+      --yellow-border: #fde047;
+      --vanilla-bg: #FFF3D9;
+      --vanilla-border: #e6cf9c;
+      --peach-bg: #F9EAE3;
+      --peach-border: #e8c7b8;
+      --holafly-pink: #ff4f5e;
+      --holafly-pink-dark: #e63b4b;
+      --heymondo-green: #00e65b;
+      --heymondo-green-dark: #00c44d;
+      --heymondo-ink: #0b2415;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Cabecera replicada de index con enlace a Inicio */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      position: relative;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-home-link {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 6px 8px;
+      border-radius: 8px;
+    }
+
+    .nav-home-link:hover {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .icon-btn svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+
+    /* Menú desplegable */
+    .menu-dropdown {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: calc(100% + 10px);
+      min-width: 240px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+      z-index: 40;
+    }
+
+    .menu-dropdown.open {
+      display: block;
+    }
+
+    .menu-dropdown a {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.93rem;
+    }
+
+    .menu-dropdown a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 9px 15px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    /* Portada con foto degradada hacia el fondo de la guía */
+    .guide-hero {
+      position: relative;
+      overflow: hidden;
+      background-color: #1b2826;
+      border-bottom: 1px solid var(--border);
+      padding: 44px 0 36px;
+    }
+
+    .guide-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--hero-image);
+      background-size: cover;
+      background-position: center;
+      z-index: 0;
+    }
+
+    .guide-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(12, 20, 18, 0.42) 0%,
+        rgba(12, 20, 18, 0.52) 48%,
+        rgba(250, 248, 245, 0.78) 84%,
+        var(--bg) 100%
+      );
+      z-index: 1;
+    }
+
+    .guide-hero-inner {
+      position: relative;
+      z-index: 2;
+    }
+
+    .guide-header {
+      padding: 6px 0 22px;
+    }
+
+    .breadcrumb {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.9);
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+      margin-bottom: 12px;
+    }
+
+    .breadcrumb a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+    }
+
+    .breadcrumb a:hover {
+      border-bottom-color: #ffffff;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      color: rgba(255, 255, 255, 0.94);
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5);
+      font-size: 1.05rem;
+      max-width: 720px;
+    }
+
+    /* Índice desglosado */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 14px 0 0;
+      box-shadow: 0 10px 26px rgba(15, 23, 22, 0.06);
+    }
+
+    .toc-title {
+      font-size: 1.32rem;
+      letter-spacing: -0.015em;
+      color: var(--accent);
+      font-weight: 800;
+      margin-bottom: 14px;
+      line-height: 1.25;
+    }
+
+    .toc-main {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px 20px;
+    }
+
+    .toc-main > li > a {
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.98rem;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    .toc-sub {
+      list-style: none;
+      padding-left: 12px;
+      border-left: 2px solid var(--accent-soft);
+    }
+
+    .toc-sub li {
+      margin-bottom: 4px;
+      font-size: 0.9rem;
+    }
+
+    .toc-sub a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .toc-sub a:hover,
+    .toc-main > li > a:hover {
+      color: var(--accent);
+    }
+
+    .guide-section {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Títulos principales de sección más grandes */
+    h2 {
+      font-size: clamp(1.65rem, 3.5vw, 2.05rem);
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    /* Títulos de subzona y apartados destacados con franja verde */
+    .zone-heading {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+      margin: 34px 0 18px;
+      letter-spacing: -0.015em;
+    }
+
+    .zone-heading-ig {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .zone-heading-ig svg {
+      width: 22px;
+      height: 22px;
+      flex: 0 0 22px;
+      display: block;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .muted-p {
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    /* Tarjetas blancas para apartados informativos */
+    .info-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    .info-card-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .info-card-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .info-card-header .info-card-title {
+      margin-bottom: 0;
+    }
+
+    .info-card p:last-child,
+    .info-card ul:last-child,
+    .info-card .tip-card:last-child,
+    .info-card .warn-card:last-child,
+    .info-card .curiosity-card:last-child,
+    .info-card .highlights-card:last-child,
+    .info-card .custom-widget-card:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Stickers SVG arriba a la derecha de la tarjeta */
+    .sticker-badge {
+      float: right;
+      width: 96px;
+      height: auto;
+      margin: -6px -4px 8px 16px;
+      filter: drop-shadow(0 4px 10px rgba(15, 23, 22, 0.08));
+    }
+
+    .sticker-badge-sm {
+      float: right;
+      width: 50px;
+      height: auto;
+      margin: -3px -2px 4px 10px;
+      filter: drop-shadow(0 3px 6px rgba(15, 23, 22, 0.08));
+    }
+
+    .sticker-badge svg,
+    .sticker-badge-sm svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @media (max-width: 520px) {
+      .sticker-badge {
+        width: 78px;
+        margin: -4px -2px 6px 12px;
+      }
+
+      .sticker-badge-sm {
+        width: 42px;
+        margin: -2px -2px 4px 8px;
+      }
+    }
+
+    /* Etiqueta amarilla */
+    .yellow-tag {
+      display: inline-block;
+      background: var(--yellow-bg);
+      color: var(--yellow-text);
+      border: 1px solid var(--yellow-border);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 999px;
+      line-height: 1.35;
+    }
+
+    /* Tarjeta amarillo vainilla (#FFF3D9) para curiosidades */
+    .curiosity-card {
+      position: relative;
+      background: var(--vanilla-bg);
+      border-left: 4px solid var(--vanilla-border);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .curiosity-card p:last-child,
+    .curiosity-card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Tarjeta verde para consejos y avisos */
+    .tip-card {
+      position: relative;
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .tip-card p:last-child,
+    .tip-card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Tarjeta color melocotón (#F9EAE3) para precauciones */
+    .warn-card {
+      position: relative;
+      background: var(--peach-bg);
+      border-left: 4px solid var(--peach-border);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .warn-card p:last-child,
+    .warn-card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .tip-card-title {
+      font-weight: 800;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .travel-times-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 18px;
+      padding-right: 28px;
+    }
+
+    .travel-times-list li {
+      margin-bottom: 0;
+      font-weight: 600;
+      font-size: 0.93rem;
+    }
+
+    @media (max-width: 560px) {
+      .travel-times-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .clock-corner {
+      position: absolute;
+      right: 12px;
+      bottom: 10px;
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    /* Espacios centrados para logos de Grab y Gojek */
+    .ride-apps-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      margin: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .ride-app-slot {
+      width: 64px;
+      height: 64px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ride-app-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .inline-link {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(15, 118, 110, 0.35);
+    }
+
+    .inline-link:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Imágenes de guía y mapas respetando proporción original */
+    .guide-media {
+      margin: 16px 0 22px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      max-width: 460px;
+    }
+
+    .guide-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Tarjetas blancas con imagen a la izquierda para las 4 zonas de Bali */
+    .macro-zone-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .macro-zone-thumb {
+      flex: 0 0 150px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ece8e0;
+      border: 1px solid var(--border);
+    }
+
+    .macro-zone-thumb img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .macro-zone-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .macro-zone-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .macro-zone-body p {
+      margin-bottom: 0;
+      font-size: 0.96rem;
+    }
+
+    @media (max-width: 600px) {
+      .macro-zone-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .macro-zone-thumb {
+        width: 100%;
+        max-width: 280px;
+        flex: none;
+      }
+    }
+
+    /* Lugar en formato fluido sin caja de tarjeta */
+    .spot-entry {
+      padding: 24px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .spot-entry:last-child {
+      border-bottom: none;
+    }
+
+    .spot-name {
+      font-size: 1.24rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .spot-summary {
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .spot-photo-slot {
+      width: 100%;
+      max-width: 520px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #ece8e0;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+
+    .spot-photo-slot img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .spot-block-label {
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .spot-action-link {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 4px;
+    }
+
+    .beach-card-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .beach-card-header h4 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 0;
+      color: var(--text);
+    }
+
+    .map-link {
+      display: inline-block;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      margin-top: 6px;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    .callout-photo {
+      width: 100%;
+      max-width: 280px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ece8e0;
+      border: 1px solid rgba(15, 118, 110, 0.2);
+      margin-top: 12px;
+    }
+
+    .callout-photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Estilos de rutas recomendadas (Apartado 6) */
+    .route-time-tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #075985;
+      border: 1px solid #bae6fd;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 999px;
+      line-height: 1.4;
+      margin-bottom: 10px;
+    }
+
+    .highlights-card {
+      position: relative;
+      background: #f8f5ee;
+      border: 1px solid #e6decb;
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin: 12px 0;
+    }
+
+    .highlights-card-title {
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .highlights-card ul {
+      margin-bottom: 0;
+    }
+
+    .days-combo-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 14px;
+    }
+
+    .days-combo-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+    }
+
+    .days-combo-badge {
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    /* Tarjetas blancas de presupuesto (horizontal en web, vertical en móvil) */
+    .budget-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 18px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 760px) {
+      .budget-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .budget-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .budget-card-title {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.25;
+      white-space: nowrap;
+      margin-bottom: 8px;
+    }
+
+    .budget-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .budget-pill--low {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(15, 118, 110, 0.25);
+    }
+
+    .budget-pill--mid {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+    }
+
+    .budget-pill--high {
+      background: #fdecec;
+      color: #b84a4a;
+      border: 1px solid #f5c6c6;
+    }
+
+    .budget-price {
+      font-size: 1.44rem;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 2px;
+    }
+
+    .budget-per-day {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .budget-photo {
+      width: 100%;
+      height: 140px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ece8e0;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 760px) {
+      .budget-photo {
+        height: 170px;
+      }
+    }
+
+    .budget-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .budget-summary {
+      font-size: 0.93rem;
+      color: var(--text);
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+
+    .budget-list {
+      padding-left: 18px;
+      margin-bottom: 0;
+      font-size: 0.9rem;
+    }
+
+    .budget-list li {
+      margin-bottom: 6px;
+    }
+
+    .budget-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .my-route-block {
+      margin-bottom: 14px;
+    }
+
+    .my-route-block-title {
+      font-weight: 800;
+      font-size: 1.04rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .my-route-list {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+    }
+
+    .my-route-list li {
+      margin-bottom: 6px;
+    }
+
+    .my-route-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .route-day-badge {
+      display: inline-block;
+      font-weight: 800;
+      color: var(--accent);
+      margin-right: 4px;
+    }
+
+    /* Carrusel horizontal deslizable para posts de @puroturisteo (solo imagen) */
+    .ig-carousel {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 4px 2px 14px;
+      margin-bottom: 18px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .ig-slide {
+      flex: 0 0 180px;
+      aspect-ratio: 4 / 5;
+      scroll-snap-align: start;
+      background: #ece8e0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: block;
+      text-decoration: none;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .ig-slide:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .ig-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Tarjeta común estilo widget (fondo blanco y contenido centrado) */
+    .custom-widget-card {
+      width: 100%;
+      max-width: 500px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-top: 12px;
+      margin-bottom: 12px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .widget-logo-center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 12px;
+    }
+
+    .widget-logo-center img {
+      max-width: 165px;
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .custom-widget-heading {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .custom-widget-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 4px;
+      margin-bottom: 14px;
+    }
+
+    .widget-days-pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .widget-controls {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+      text-align: left;
+      width: 100%;
+    }
+
+    .widget-field {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .widget-controls-full {
+      grid-column: 1 / -1;
+    }
+
+    @media (max-width: 520px) {
+      .custom-widget-card {
+        padding: 16px 14px;
+      }
+
+      .widget-controls {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .widget-field label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .widget-input {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      padding: 8px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.88rem;
+      font-family: inherit;
+      line-height: 1.35;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .widget-cta-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 4px;
+    }
+
+    .btn-holafly {
+      display: inline-block;
+      background: var(--holafly-pink);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: background 0.15s ease;
+    }
+
+    .btn-holafly:hover {
+      background: var(--holafly-pink-dark);
+    }
+
+    .btn-heymondo {
+      display: inline-block;
+      background: var(--heymondo-green);
+      color: var(--heymondo-ink);
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      transition: background 0.15s ease;
+    }
+
+    .btn-heymondo:hover {
+      background: var(--heymondo-green-dark);
+    }
+
+    /* Lista compacta de apps */
+    .apps-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .app-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .app-icon-box {
+      width: 44px;
+      height: 44px;
+      flex: 0 0 44px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app-icon-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .app-row-title {
+      font-weight: 800;
+      font-size: 0.96rem;
+      line-height: 1.25;
+    }
+
+    .app-row-desc {
+      font-size: 0.86rem;
+      color: var(--muted);
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    /* Botón flotante y ventana de dudas por Instagram */
+    .ig-fab {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 35;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--accent);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 11px 16px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(15, 118, 110, 0.26);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .ig-fab:hover {
+      background: #0b5c56;
+      transform: translateY(-2px);
+    }
+
+    .ig-fab svg {
+      width: 19px;
+      height: 19px;
+      flex: 0 0 19px;
+      display: block;
+    }
+
+    .ig-modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(15, 23, 22, 0.48);
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+
+    .ig-modal-backdrop.open {
+      display: flex;
+    }
+
+    .ig-modal-card {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 18px 40px rgba(15, 23, 22, 0.2);
+      margin-bottom: 64px;
+    }
+
+    .ig-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 1.1rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ig-modal-close:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .ig-modal-badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .ig-modal-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.25;
+      margin-bottom: 8px;
+      padding-right: 28px;
+    }
+
+    .ig-modal-text {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      line-height: 1.55;
+    }
+
+    .ig-modal-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .ig-modal-cta:hover {
+      background: #0b5c56;
+    }
+
+    @media (max-width: 520px) {
+      .ig-fab {
+        right: 14px;
+        bottom: 14px;
+        padding: 10px 14px;
+        font-size: 0.88rem;
+      }
+
+      .ig-modal-backdrop {
+        padding: 14px;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .ig-modal-card {
+        margin-bottom: 0;
+      }
+    }
+
+    footer {
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute;visibility:hidden" aria-hidden="true">
+    <defs>
+      <!-- Sticker Bombilla (Curiosidades) -->
+      <g id="sticker-bulb-svg">
+        <path d="M22 33 L11 29 C8.5 28.2 9.5 24 12 24.7 L23.5 28.2 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M28 21 L20 12 C18.2 10 21.3 7.3 23.1 9.4 L31.2 18.5 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M44 17 L44 5.5 C44 2.8 48.2 2.8 48.2 5.5 L48.2 17 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M61 18.5 L69.1 9.4 C70.9 7.3 74 10 72.2 12 L64.2 21 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M46 21 C31 21 22 31.5 22 44.5 C22 52.8 26.8 58.6 31.2 63.5 C34.2 66.9 35.8 70.2 36.2 74 L56 74 C56.4 70.2 58 66.9 61 63.5 C65.4 58.6 70.2 52.8 70.2 44.5 C70.2 31.5 61.2 21 46 21 Z" fill="#ffffff" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+        <rect x="33" y="72" width="26" height="23" rx="7" fill="#ffffff" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>
+
+        <line x1="22.5" y1="30.5" x2="11.5" y2="26.8" stroke="#f9be58" stroke-width="4.4" stroke-linecap="round"/>
+        <line x1="29.5" y1="19.8" x2="21.6" y2="10.8" stroke="#f9be58" stroke-width="4.4" stroke-linecap="round"/>
+        <line x1="46.1" y1="17" x2="46.1" y2="5.5" stroke="#f9be58" stroke-width="4.4" stroke-linecap="round"/>
+        <line x1="62.7" y1="19.8" x2="70.6" y2="10.8" stroke="#f9be58" stroke-width="4.4" stroke-linecap="round"/>
+
+        <path d="M46.1 22.2 C31.8 22.2 23.2 32.1 23.2 44.5 C23.2 52.3 27.8 57.9 32.1 62.7 C35.1 66.1 36.7 69.4 37.1 73.2 L55.1 73.2 C55.5 69.4 57.1 66.1 60.1 62.7 C64.4 57.9 69 52.3 69 44.5 C69 32.1 60.4 22.2 46.1 22.2 Z" fill="#fce09b" stroke="#382c21" stroke-width="3.6" stroke-linejoin="round"/>
+        <path d="M31.5 31.5 C28.2 35.2 26.8 39.8 26.8 44.5" fill="none" stroke="#fff9eb" stroke-width="3.2" stroke-linecap="round" opacity="0.85"/>
+
+        <path d="M41.2 73.2 L41.2 53.5 C41.2 47.5 34.5 47.5 34.5 52.8 C34.5 57.2 42.5 57.2 46.1 51.8 C49.7 57.2 57.7 57.2 57.7 52.8 C57.7 47.5 51 47.5 51 53.5 L51 73.2" fill="none" stroke="#382c21" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <rect x="35.5" y="72.8" width="21.2" height="7.5" rx="3.7" fill="#c7ccd1" stroke="#382c21" stroke-width="3.2"/>
+        <rect x="35.5" y="79.5" width="21.2" height="7.5" rx="3.7" fill="#c7ccd1" stroke="#382c21" stroke-width="3.2"/>
+        <path d="M39.5 87 L52.7 87 L50.8 92.5 C50.2 94.1 48.7 95 47 95 L45.2 95 C43.5 95 42 94.1 41.4 92.5 Z" fill="#b4bac0" stroke="#382c21" stroke-width="3.2" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Sticker Bocadillo (Consejos) -->
+      <g id="sticker-bubble-svg">
+        <path d="M50 14 C23.5 14 8 27.8 8 45.5 C8 55.2 13.7 63.7 23.2 69.2 L16.2 84.5 C15.2 86.7 17.5 89 19.8 87.8 L36.8 78.6 C41 79.5 45.4 80 50 80 C76.5 80 92 66.2 92 47 C92 27.8 76.5 14 50 14 Z" fill="#ffffff" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M50 15.5 C24.5 15.5 9.5 28.8 9.5 45.5 C9.5 54.8 15 62.9 24.3 68.3 L17.6 83.2 C16.8 85 18.7 86.9 20.6 85.9 L37.3 76.9 C41.3 77.8 45.6 78.3 50 78.3 C75.5 78.3 90.5 65.2 90.5 47 C90.5 28.8 75.5 15.5 50 15.5 Z" fill="#fffaf0" stroke="#382c21" stroke-width="3.8" stroke-linejoin="round"/>
+        <path d="M77 25.5 C83.5 31 86.8 38.5 86.8 47 C86.8 61.5 74.5 72.8 53 74.2" fill="none" stroke="#f0e3ce" stroke-width="3.6" stroke-linecap="round"/>
+        <circle cx="32" cy="47.5" r="5.3" fill="#7c90ad"/>
+        <circle cx="50" cy="47.5" r="5.3" fill="#7c90ad"/>
+        <circle cx="68" cy="47.5" r="5.3" fill="#7c90ad"/>
+      </g>
+
+      <!-- Sticker Triángulo de Precaución -->
+      <g id="sticker-warn-svg">
+        <path d="M76 22 L92 12 C94.3 10.6 97 13.8 94.8 15.6 L79 27 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M84 37 L102 32 C104.8 31.3 105.7 35.3 103 36.1 L85.5 41.5 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M86 52 L105 53.5 C107.8 53.7 107.5 57.8 104.7 57.5 L85.8 56.2 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M46.5 12.5 C50.5 6 59.5 6 63.5 12.5 L94.5 67.5 C98.5 74 93.8 82.5 86.2 82.5 L23.8 82.5 C16.2 82.5 11.5 74 15.5 67.5 Z" fill="#ffffff" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round"/>
+
+        <line x1="77.2" y1="24.2" x2="93.2" y2="14" stroke="#fbc658" stroke-width="4.6" stroke-linecap="round"/>
+        <line x1="84.5" y1="39.2" x2="102.5" y2="34.1" stroke="#fbc658" stroke-width="4.6" stroke-linecap="round"/>
+        <line x1="85.8" y1="54.2" x2="104.8" y2="55.5" stroke="#fbc658" stroke-width="4.6" stroke-linecap="round"/>
+
+        <path d="M47.8 14.2 C51.2 8.5 58.8 8.5 62.2 14.2 L92.6 67.8 C96 73.5 91.8 80.8 85.2 80.8 L24.8 80.8 C18.2 80.8 14 73.5 17.4 67.8 Z" fill="#fce09b" stroke="#382c21" stroke-width="4.2" stroke-linejoin="round"/>
+        <path d="M45.5 22.5 L26.5 56" fill="none" stroke="#fff9eb" stroke-width="3.2" stroke-linecap="round" opacity="0.85"/>
+
+        <rect x="51.3" y="29" width="7.4" height="27.5" rx="3.7" fill="#382c21"/>
+        <circle cx="55" cy="66.5" r="4.8" fill="#382c21"/>
+      </g>
+
+      <!-- Sticker Mapa (Visitas destacadas) -->
+      <g id="sticker-map-svg">
+        <path d="M12 22 L40 13 L70 22 L98 13 L98 84 L70 93 L40 84 L12 93 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+        <polygon points="15,24 40,16 40,81 15,89" fill="#f7f2e7" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
+        <polygon points="40,16 70,25 70,90 40,81" fill="#fffaf0" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
+        <polygon points="70,25 95,17 95,82 70,90" fill="#efe8d8" stroke="#2c2620" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M21 56 Q31 50 40 53 T62 47 T88 54" fill="none" stroke="#8fd3c8" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M22 35 L36 42 L48 36 L64 64 L86 68" fill="none" stroke="#f2b866" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+        <path d="M77 27 C71.5 27 67 31.4 67 36.8 C67 44.2 77 54 77 54 C77 54 87 44.2 87 36.8 C87 31.4 82.5 27 77 27 Z" fill="#e86f64" stroke="#2c2620" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="77" cy="36.8" r="3.6" fill="#ffffff" stroke="#2c2620" stroke-width="2"/>
+      </g>
+
+      <!-- Sticker Seguro de Viaje (Escudo con cruz médica) -->
+      <g id="sticker-shield-svg">
+        <path d="M55 9 L93 22 C96 23 98 26 98 29.5 L98 56 C98 81 78 97 55 106 C32 97 12 81 12 56 L12 29.5 C12 26 14 23 17 22 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+        <g transform="rotate(-4 55 58)">
+          <path d="M55 13 L89 24.5 C91.5 25.3 93 27.6 93 30.2 L93 55.5 C93 77.5 75.2 92.2 55 100.5 C34.8 92.2 17 77.5 17 55.5 L17 30.2 C17 27.6 18.5 25.3 21 24.5 Z" fill="#63b3a6" stroke="#2c2620" stroke-width="3.2" stroke-linejoin="round"/>
+          <path d="M55 20 L82 29.2 L82 54.5 C82 72.2 68.2 84.5 55 91.8 C41.8 84.5 28 72.2 28 54.5 L28 29.2 Z" fill="#fffaf0" stroke="#2c2620" stroke-width="2.4" stroke-linejoin="round"/>
+          <rect x="49.5" y="38" width="11" height="32" rx="3" fill="#e86f64" stroke="#2c2620" stroke-width="2.4"/>
+          <rect x="39" y="48.5" width="32" height="11" rx="3" fill="#e86f64" stroke="#2c2620" stroke-width="2.4"/>
+        </g>
+      </g>
+
+      <!-- Sticker Maleta de Viaje -->
+      <g id="sticker-suitcase-svg">
+        <path d="M40 12 L72 12 C76.5 12 80 15.5 80 20 L80 27 L96 27 C102 27 107 32 107 38 L107 88 C107 94 102 99 96 99 L16 99 C10 99 5 94 5 88 L5 38 C5 32 10 27 16 27 L32 27 L32 20 C32 15.5 35.5 12 40 12 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+        <g transform="rotate(5 56 56)">
+          <path d="M39 29 L39 19 C39 16 41.2 14 44 14 L68 14 C70.8 14 73 16 73 19 L73 29" fill="none" stroke="#7c5c43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M39 29 L39 19 C39 16 41.2 14 44 14 L68 14 C70.8 14 73 16 73 19 L73 29" fill="none" stroke="#2c2620" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="10" y="29" width="92" height="66" rx="12" fill="#e59a52" stroke="#2c2620" stroke-width="3"/>
+          <rect x="25" y="29" width="11" height="66" fill="#f7e6c4" stroke="#2c2620" stroke-width="2.4"/>
+          <rect x="76" y="29" width="11" height="66" fill="#f7e6c4" stroke="#2c2620" stroke-width="2.4"/>
+          <rect x="46" y="53" width="20" height="16" rx="4" fill="#fce09b" stroke="#2c2620" stroke-width="2.5"/>
+          <circle cx="56" cy="61" r="2.6" fill="#2c2620"/>
+        </g>
+      </g>
+    </defs>
+  </svg>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">@puroturisteo</a>
+
+      <div class="nav-actions">
+        <a class="nav-home-link" href="index.html">Inicio</a>
+
+        <a class="icon-btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener" aria-label="Instagram de Puro Turisteo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+
+        <button class="icon-btn" id="menuToggle" type="button" aria-label="Abrir menú de la guía" aria-expanded="false" aria-controls="menuDropdown">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <nav class="menu-dropdown" id="menuDropdown" aria-label="Secciones de la guía">
+          <a href="#bienvenidos">1. Bienvenidos a Nueva York</a>
+          <a href="#prepara-viaje">2. Prepara tu viaje</a>
+          <a href="#llegar-moverse">3. Cómo llegar y moverse</a>
+          <a href="#zonas">4. Qué ver y hacer por zonas</a>
+          <a href="#que-probar">5. Qué tienes que probar</a>
+          <a href="#rutas">6. Rutas recomendadas</a>
+          <a href="#antes-de-descubrir">7. Antes de descubrir Nueva York</a>
+          <a href="#recursos-nueva-york">8. Enlaces y recursos útiles</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="guide-hero">
+    <div class="container guide-hero-inner">
+      <section class="guide-header">
+        <div class="breadcrumb">
+          <a href="index.html">Inicio</a> / <a href="index.html#america">América</a> / Nueva York
+        </div>
+        <h1>Guía práctica de Nueva York</h1>
+        <p class="lead">Una guía para organizar tu viaje por libre: qué ver por zonas, cómo moverte, dónde dormir, qué probar y cómo repartir los días sin ir a las carreras.</p>
+      </section>
+
+      <!-- ÍNDICE DESGLOSADO -->
+      <nav class="toc" aria-label="Contenido de la guía">
+        <div class="toc-title">En esta guía</div>
+        <ul class="toc-main">
+          <li>
+            <a href="#bienvenidos">1. Bienvenidos a Nueva York</a>
+            <ul class="toc-sub">
+              <li><a href="#nueva-york-mapa">Nueva York en el mapa</a></li>
+              <li><a href="#nueva-york-zonas-resumen">Las grandes zonas de la guía</a></li>
+              <li><a href="#nueva-york-epocas">Épocas para planear tu viaje</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#prepara-viaje">2. Prepara tu viaje</a>
+            <ul class="toc-sub">
+              <li><a href="#esta-pasaporte">ESTA y pasaporte</a></li>
+              <li><a href="#info-adicional">Información adicional</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#llegar-moverse">3. Cómo llegar y moverse</a>
+            <ul class="toc-sub">
+              <li><a href="#volar-nueva-york">Volar a Nueva York</a></li>
+              <li><a href="#aeropuerto-manhattan">Del aeropuerto a Manhattan</a></li>
+              <li><a href="#muevete-ciudad">Muévete por la ciudad: metro y a pie</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#zonas">4. Qué ver y hacer por zonas</a>
+            <ul class="toc-sub">
+              <li><a href="#zona-midtown">Midtown</a></li>
+              <li><a href="#zona-uptown">Uptown y Central Park</a></li>
+              <li><a href="#zona-harlem">Harlem</a></li>
+              <li><a href="#zona-downtown">Downtown</a></li>
+              <li><a href="#zona-brooklyn">Brooklyn</a></li>
+              <li><a href="#zona-queens">Queens y Roosevelt Island</a></li>
+              <li><a href="#zona-bronx">El Bronx</a></li>
+              <li><a href="#zona-staten-island">Staten Island</a></li>
+              <li><a href="#ruta-contrastes">Ruta de contrastes y planes para repetir</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#que-probar">5. Qué tienes que probar</a>
+            <ul class="toc-sub">
+              <li><a href="#sitios-comida">Sitios para probar</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#rutas">6. Rutas recomendadas</a>
+            <ul class="toc-sub">
+              <li><a href="#rutas-zonas">Organiza tu viaje por zonas</a></li>
+              <li><a href="#cuantos-dias">¿Cuántos días necesitas?</a></li>
+              <li><a href="#donde-dormir">Dónde dormir: zonas y precios por noche</a></li>
+              <li><a href="#presupuesto-ruta">Presupuesto para tu ruta</a></li>
+              <li><a href="#mi-ruta">Mi ruta por Nueva York</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#antes-de-descubrir">7. Antes de descubrir Nueva York</a>
+            <ul class="toc-sub">
+              <li><a href="#cultura-costumbres">Cultura y costumbres</a></li>
+              <li><a href="#seguridad">Seguridad</a></li>
+              <li><a href="#salud">Salud</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#recursos-nueva-york">8. Enlaces y recursos útiles</a>
+            <ul class="toc-sub">
+              <li><a href="#recurso-mapa">Mapa de Nueva York</a></li>
+              <li><a href="#recurso-instagram">En @puroturisteo</a></li>
+              <li><a href="#recurso-seguro-conexion">Seguro y conexión para el viaje</a></li>
+              <li><a href="#recurso-enlaces-oficiales">Enlaces oficiales</a></li>
+              <li><a href="#recurso-apps">Apps que conviene llevar en el móvil</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- 1. BIENVENIDOS A NUEVA YORK -->
+    <section id="bienvenidos" class="guide-section">
+      <h2>1. Bienvenidos a Nueva York</h2>
+      <p>Nueva York es de esas ciudades que crees conocer de tanto verla en películas y series, hasta que llegas y te das cuenta de que todo es más grande, más rápido y más ruidoso de lo que imaginabas. Rascacielos, pantallas, parques enormes y barrios que parecen ciudades distintas: tiene una energía que no se parece a ningún otro sitio.</p>
+      <p>Nueva York se disfruta a pie y en metro, con un plan claro pero dejando huecos para improvisar. La clave es organizar cada jornada por zonas para no perder tiempo cruzando la ciudad de un lado a otro, y aun así prepárate para caminar muchísimo cada día.</p>
+      <p>Esta es una guía genérica, pensada para que montes tu viaje a tu manera, con mi punto de vista en las tarjetas de consejos, precauciones y curiosidades, según mi experiencia. Cuando un barrio o un plan no lo he visitado, te lo dejo como información de guía, sin venderte que estuve. Coge lo que te encaje, cambia lo que no y hazla tuya.</p>
+
+      <h3 id="nueva-york-mapa" class="zone-heading">Nueva York en el mapa</h3>
+      <div class="guide-media">
+        <img src="img/nueva-york/nueva-york-mapa.jpeg" alt="Mapa de Nueva York con Manhattan, Brooklyn y las zonas de la guía" />
+      </div>
+      <p>No te agobies con los cinco distritos: Manhattan, Brooklyn, Queens, el Bronx y Staten Island. En un primer viaje, lo normal es que te centres en Manhattan y dediques al menos una jornada a Brooklyn, pero la guía toca también el resto para que elijas con toda la información. Dentro de Manhattan, piensa por zonas: Midtown, Uptown y Central Park, Harlem y Downtown funcionan casi como ciudades diferentes. Si agrupas las visitas por cercanía, te ahorrarás mucho tiempo y, sobre todo, muchos pasos.</p>
+
+      <div id="nueva-york-zonas-resumen">
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb"><img src="img/nueva-york/zona-midtown.jpeg" alt="Midtown de Manhattan con Times Square y rascacielos" /></div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Midtown</div>
+            <p>Es la Nueva York que todos tenemos en la cabeza: Times Square, Bryant Park, el Rockefeller Center, la Quinta Avenida, el MoMA y miradores como el Top of the Rock, el SUMMIT One Vanderbilt o el Empire State Building. Es la base más práctica para una primera visita.</p>
+          </div>
+        </article>
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb"><img src="img/nueva-york/zona-uptown-central-park.jpeg" alt="Central Park y el Uptown de Manhattan" /></div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Uptown y Central Park</div>
+            <p>Aquí bajas el ritmo: Central Park para pasear entre árboles y dos museos enormes, el MET y el de Historia Natural, para perderte una tarde entera sin mirar el reloj. Te va a venir bien entre tanto rascacielos.</p>
+          </div>
+        </article>
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb"><img src="img/nueva-york/zona-harlem.jpeg" alt="Calle de Harlem en Nueva York" /></div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Harlem</div>
+            <p>Está al norte de Central Park y tiene una identidad cultural enorme. Si tu viaje pilla un domingo, reserva la mañana para una misa gospel y enlázalo después con Brooklyn en metro.</p>
+          </div>
+        </article>
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb"><img src="img/nueva-york/zona-downtown.jpeg" alt="Downtown de Manhattan con el World Trade Center" /></div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Downtown</div>
+            <p>Prepárate, porque aquí hay de todo: Tribeca, Chinatown, Little Italy, SoHo, Chelsea y la High Line, además de Liberty Island, Ellis Island, Wall Street y el World Trade Center. No intentes meterlo en un solo día si quieres verlo con calma: da para dos jornadas.</p>
+          </div>
+        </article>
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb"><img src="img/nueva-york/zona-brooklyn.jpeg" alt="Puente de Brooklyn y DUMBO" /></div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Brooklyn</div>
+            <p>Cruza el Puente de Brooklyn andando, pasea por DUMBO y su flea market, come pizza en Grimaldi's y termina en Brooklyn Heights y Brooklyn Bridge Park mirando Manhattan desde el otro lado. Es una jornada mucho más tranquila que el centro.</p>
+          </div>
+        </article>
+        <article class="macro-zone-card">
+          <div class="macro-zone-thumb"><img src="img/nueva-york/zona-otros-distritos.jpeg" alt="Queens, el Bronx y Staten Island, los otros distritos de Nueva York" /></div>
+          <div class="macro-zone-body">
+            <div class="macro-zone-title">Queens, el Bronx y Staten Island</div>
+            <p>Son los distritos que más se dejan fuera en un primer viaje, y tienen planes de sobra si te quedan días: Roosevelt Island, Williamsburg, la ruta de contrastes y mucho más. Te los dejo explicados como información de guía para que elijas con toda la información.</p>
+          </div>
+        </article>
+      </div>
+
+      <h3 id="nueva-york-epocas" class="zone-heading">Épocas para planear tu viaje</h3>
+      <div class="guide-media">
+        <img src="img/nueva-york/nueva-york-temporadas.jpeg" alt="Temporadas y clima por meses en Nueva York" />
+      </div>
+      <p>Puedes ir todo el año, pero ojo, porque la experiencia cambia mucho según la época. En primavera y otoño caminarás mucho más a gusto, y caminar es como de verdad se conoce esta ciudad. En verano puede hacer un calor húmedo importante y en invierno un frío serio, aunque el ambiente navideño tiene su tirón.</p>
+      <p>Vayas cuando vayas, lleva calzado cómodo y ya usado. Vas a caminar más de lo que imaginas, te lo aviso desde ya.</p>
+      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> A mí finales de mayo y principios de junio me pareció una época buenísima: todo el día en la calle, cenas en un parque y miradores al atardecer o de noche sin pasar frío.</div>
+      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> No metas todas las visitas de pago en los mismos días. Alterna museos y miradores con barrios, parques y paseos, o acabarás el viaje como si hubieras corrido una maratón.</div>
+    </section>
+
+    <!-- 2. PREPARA TU VIAJE -->
+    <section id="prepara-viaje" class="guide-section">
+      <h2>2. Prepara tu viaje</h2>
+      <p>Antes de subir al avión hay unas cuantas cosas que te conviene dejar cerradas. Hazlas con tiempo y te quitas sorpresas tontas al llegar.</p>
+
+      <h3 id="esta-pasaporte" class="zone-heading">ESTA y pasaporte</h3>
+
+            <article class="info-card">
+        <div class="info-card-title">Pasaporte</div>
+        <p>Para viajar a Estados Unidos necesitas pasaporte en vigor. Si viajas con pasaporte español y cumples los requisitos del Programa de Exención de Visado, no necesitas visado para una estancia turística corta, pero sí una autorización ESTA aprobada antes de volar.</p>
+        <ul>
+          <li><strong>Pasaporte:</strong> debe ser electrónico y estar en vigor durante la estancia.</li>
+          <li><strong>Comprueba los datos:</strong> el nombre y el número de pasaporte deben coincidir exactamente con los de la ESTA y el billete de avión.</li>
+        </ul>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Autorización ESTA</div>
+        <p>La ESTA es la autorización electrónica de viaje que necesitan los ciudadanos de países del Programa de Exención de Visado, como España, para entrar en Estados Unidos por turismo o negocios en estancias de hasta 90 días.</p>
+        <ul>
+          <li><strong>Precio:</strong> 40,62 USD por persona en la web oficial (orientación comprobada en diciembre de 2026). Si una página te cobra bastante más, sospecha: probablemente no es la oficial.</li>
+          <li><strong>Cuándo hacerlo:</strong> con antelación, y como mínimo 72 horas antes de la salida. No lo dejes para el último día.</li>
+          <li><strong>Validez:</strong> en general, 2 años o hasta que caduque el pasaporte, con múltiples entradas.</li>
+          <li><strong>Web oficial:</strong> <a class="inline-link" href="https://esta.cbp.dhs.gov" target="_blank" rel="noopener">esta.cbp.dhs.gov</a></li>
+        </ul>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Hazla solo en la web oficial, que hay mucho intermediario cobrando de más por el mismo trámite. Y ten claro que una ESTA aprobada no te garantiza la entrada: la decisión final la toma el agente de inmigración cuando llegues.</div>
+      </article>
+
+
+      <h3 id="info-adicional" class="zone-heading">Información adicional</h3>
+
+            <article class="info-card">
+        <div class="info-card-title">Moneda y tarjetas</div>
+        <ul>
+          <li><strong>Moneda:</strong> dólar estadounidense (USD). Comprueba aquí <a class="inline-link" href="https://www.xe.com/currencyconverter/convert/?Amount=1&amp;From=USD&amp;To=EUR" target="_blank" rel="noopener">el cambio a euros</a>.</li>
+          <li><strong>Tarjeta:</strong> en Nueva York se paga prácticamente todo con tarjeta o móvil, incluido el metro con pago sin contacto.</li>
+          <li><strong>Efectivo:</strong> lleva algo de efectivo en billetes pequeños para propinas, puestos callejeros o imprevistos.</li>
+          <li><strong>Consejo:</strong> usa una tarjeta sin comisiones por cambio de divisa y elige siempre pagar en dólares si el datáfono te da a elegir.</li>
+        </ul>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Enchufes y voltaje</div>
+        <p>En Estados Unidos los enchufes son de tipo A y B y el voltaje es de 120 V, distinto al europeo. Necesitarás un adaptador de enchufe para cargar el móvil, la cámara o el portátil.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Lleva un adaptador con varias salidas USB: en el hotel siempre hay más cosas que cargar de las que parece.</div>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Internet y datos en el móvil</div>
+        <p>Tener datos al aterrizar te salva para consultar mapas, horarios del metro, reservas y mensajes sin depender del wifi del aeropuerto o del hotel.</p>
+        <p>Compara antes de salir una eSIM de viaje, una SIM local o la itinerancia de tu operador. Más abajo, en enlaces y recursos, te dejo la opción que suelo utilizar yo.</p>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Seguro de viaje</div>
+        <p>Aquí no te la juegues: la asistencia sanitaria en Estados Unidos es muy cara y viajar con un buen seguro médico no es un extra, es imprescindible. Mira que la cobertura médica sea alta y que incluya repatriación y asistencia en viaje.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> No viajes a Nueva York sin seguro médico, de verdad. Una urgencia sencilla te puede salir por una cantidad que te arruine el viaje y el bolsillo.</div>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Reservas que conviene llevar hechas</div>
+        <p>Nueva York es una ciudad de colas y de &laquo;entradas agotadas&raquo;. Si tienes claro qué quieres ver, reserva con antelación, sobre todo los miradores al atardecer y las visitas con ferry o franja horaria. Luego no digas que no te avisé.</p>
+        <ul>
+          <li>Miradores: Top of the Rock, SUMMIT One Vanderbilt, The Edge y Empire State Building.</li>
+          <li>Visitas con horario: Liberty Island y Ellis Island, y el museo del 11-S.</li>
+          <li>Museos grandes: MoMA, The Met y Museo de Historia Natural.</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">CityPASS: el pase que utilizamos para la mayoría de entradas</div>
+        <p>Si tu lista de visitas incluye varios observatorios y museos, mira el <strong>New York CityPASS</strong> antes de comprar entradas sueltas. No compensa siempre, porque depende de lo que quieras ver, pero con cuatro o cinco atracciones de su lista suele salir a cuenta.</p>
+        <p>Con el formato actual eliges <strong>5 atracciones de una lista de 10</strong> y tienes <strong>9 días consecutivos</strong> para usarlas desde la primera visita o reserva. En diciembre de 2026 costaba <strong>149 USD por adulto y 129 USD por niño de 6 a 17 años</strong>, más 2 USD de gastos de gestión por pase. Comprueba siempre el precio final antes de pagar, que estas cosas cambian.</p>
+        <ul>
+          <li><strong>Observatorios:</strong> Empire State Building, Top of the Rock y The Edge.</li>
+          <li><strong>Museos:</strong> Museo de Historia Natural, Guggenheim y Whitney Museum of American Art.</li>
+          <li><strong>Clásicos:</strong> museo del 11-S, ferry oficial a Liberty Island y Ellis Island, crucero Circle Line e Intrepid Museum.</li>
+        </ul>
+        <p>¿Para quién compensa? Para ti si vas a entrar en cuatro o cinco de esas atracciones, sobre todo si metes observatorios y visitas caras. Si solo quieres dos o tres, o tu viaje va más de barrios, parques y paseos, probablemente no te salga a cuenta. Haz la cuenta con tu lista real, no con la de nadie.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> A nosotros nos vino de lujo: lo utilizamos para la mayoría de las entradas del viaje. Si tu lista se parece a la de esta guía, míralo antes de pagar entradas sueltas.</div>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Aunque lleves el pase, reserva las franjas horarias que lo pidan. El CityPASS te ahorra dinero, pero no te libra de organizarte. Y ojo: el SUMMIT One Vanderbilt y el MoMA no están en la lista actual de 5 atracciones, así que esos irían aparte.</div>
+      </article>
+
+    </section>
+
+    <!-- 3. CÓMO LLEGAR Y MOVERSE -->
+    <section id="llegar-moverse" class="guide-section">
+      <h2>3. Cómo llegar y moverse</h2>
+      <p>Aquí no hay misterio: metro y piernas. Organiza cada jornada por zonas y no perderás tiempo cruzando la ciudad de un lado a otro.</p>
+
+      <h3 id="volar-nueva-york" class="zone-heading">Volar a Nueva York</h3>
+      <p>Nueva York tiene tres aeropuertos que te pueden tocar según el vuelo que compres: <strong>JFK</strong> y <strong>LaGuardia (LGA)</strong>, en Queens, y <strong>Newark (EWR)</strong>, en Nueva Jersey. No elijas solo por el precio del billete: mira también cómo llegarás a Manhattan, porque entre uno y otro cambia bastante el tiempo, el coste y la comodidad del traslado. Los precios de este apartado son orientativos, consultados en diciembre de 2026.</p>
+      <article class="info-card">
+        <div class="info-card-title">JFK (John F. Kennedy), en Queens</div>
+        <p>Es el aeropuerto internacional principal y al que llegan la mayoría de vuelos desde España. Hay directos todo el año desde Madrid y Barcelona, con compañías como Iberia, Air Europa, American Airlines, Delta y LEVEL, según la ruta y la temporada. El vuelo directo dura unas 8-9 horas. Está a unos 25 km de Midtown Manhattan.</p>
+        <p><strong>Pros:</strong> es donde más opciones directas desde España vas a encontrar y tiene conexión ferroviaria con Manhattan. <strong>Contras:</strong> es enorme, la inmigración puede llevar su tiempo y el traslado al centro no es corto.</p>
+      </article>
+      <article class="info-card">
+        <div class="info-card-title">Newark (EWR), en Nueva Jersey</div>
+        <p>Aunque está en otro estado, para muchos hoteles de Manhattan queda incluso mejor que el JFK. Hay vuelos directos desde España, sobre todo con United desde Madrid y Barcelona, y en verano también desde otras ciudades españolas según la temporada. Está a unos 26 km de Midtown.</p>
+        <p><strong>Pros:</strong> el tren te deja en Penn Station, en pleno Midtown, en unos 30 minutos desde la estación del aeropuerto. <strong>Contras:</strong> si tu hotel está en Brooklyn, Queens o el Upper East Side, el traslado puede salirte peor que desde el JFK; y en taxi pagas peajes de túnel.</p>
+      </article>
+      <article class="info-card">
+        <div class="info-card-title">LaGuardia (LGA), en Queens</div>
+        <p>Es el aeropuerto más cercano a Manhattan, a unos 14 km de Midtown, pero ojo: <strong>no tiene vuelos directos desde Europa</strong>. Solo opera vuelos domésticos y algunos a Canadá y el Caribe, así que desde España solo llegarás a LaGuardia si haces escala en otra ciudad de Estados Unidos.</p>
+        <p><strong>Pros:</strong> si tu vuelo hace escala en Estados Unidos, es el traslado más corto y barato a Manhattan. <strong>Contras:</strong> no tiene tren ni metro directo; dependes del autobús o del coche, y el tráfico manda.</p>
+      </article>
+      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Compara el viaje completo, no solo el billete. Un vuelo algo más barato a un aeropuerto que te obligue a un traslado largo o caro puede salirte peor que otro directo al aeropuerto que mejor te encaje con tu hotel. En mi caso llegué al JFK y cogí un traslado privado, pero tienes todas las opciones justo debajo para elegir según tu presupuesto, tu equipaje y lo cansado que llegues.</div>
+
+      <h3 id="aeropuerto-manhattan" class="zone-heading">Del aeropuerto a Manhattan</h3>
+      <p>Sea cual sea tu aeropuerto, tienes opciones para todos los bolsillos. Te las dejo por aeropuerto, con precios orientativos por persona salvo que indique por vehículo.</p>
+      <article class="info-card">
+        <div class="info-card-title">Desde el JFK</div>
+        <ul>
+          <li><strong>AirTrain + metro:</strong> la opción económica clásica. AirTrain hasta Jamaica y metro E, J o Z, o AirTrain hasta Howard Beach y metro A. En diciembre de 2026 salía por <strong>11,75 USD por persona</strong> (8,75 USD de AirTrain + 3 USD de metro) y tardas unos <strong>60-90 minutos</strong> hasta Midtown. Con maletas se hace pesado, pero ahorras mucho.</li>
+          <li><strong>AirTrain + tren LIRR:</strong> AirTrain hasta Jamaica y tren Long Island Rail Road hasta Penn Station o Grand Central. En diciembre de 2026, <strong>14 USD por persona fuera de hora punta y 16 USD en hora punta</strong>, AirTrain incluido, en unos <strong>45-65 minutos</strong>. Si tu hotel está cerca de una de esas estaciones, es el equilibrio perfecto entre precio y comodidad.</li>
+          <li><strong>Taxi amarillo oficial:</strong> entre el JFK y Manhattan hay una tarifa plana oficial de <strong>70 USD por vehículo</strong>. Ojo, que no es el total: se suman recargos, posibles peajes y la propina, así que cuenta con pagar bastante más, en torno a 90-110 USD. Tardas unos <strong>45-90 minutos</strong> según el tráfico. Usa solo la parada oficial y comprueba que en pantalla pone «Rate #2 – JFK Airport».</li>
+          <li><strong>Traslado privado o coche por app:</strong> puerta a puerta y sin pensar en nada más después del vuelo. El traslado reservado tiene precio cerrado; el coche por app varía según demanda y tráfico, así que compara antes de confirmar. Es lo más cómodo si llegas de noche, con mucho equipaje o sois varios y podéis repartir el coste.</li>
+          <li><strong>Autobús + metro:</strong> hay combinaciones de autobús local y metro por el precio de un billete sencillo, pero son lentas, con transbordos y nada prácticas con equipaje. Solo si vas muy justo de presupuesto y con todo el tiempo del mundo.</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <div class="info-card-title">Desde Newark (EWR)</div>
+        <ul>
+          <li><strong>AirTrain + tren NJ Transit:</strong> la opción que más sorprende. AirTrain desde tu terminal hasta la estación del aeropuerto y tren NJ Transit hasta New York Penn Station, en pleno Midtown. En diciembre de 2026 el billete costaba <strong>17,25 USD por persona con el AirTrain incluido</strong> y el tren tarda unos <strong>30 minutos</strong> desde la estación; cuenta unos 45-60 minutos en total según la terminal. Compra el billete a «New York Penn Station», no a «Newark Penn Station», que es otra parada.</li>
+          <li><strong>AirTrain + Amtrak:</strong> los trenes de Amtrak paran en la misma estación y también llegan a Penn Station, pero suelen salir bastante más caros que NJ Transit para el mismo trayecto. Solo compensa si el horario te encaja mucho mejor.</li>
+          <li><strong>Autobús exprés:</strong> el Newark Airport Express de CoachUSA para en las terminales y llega a Manhattan (Port Authority, Bryant Park y Grand Central) en unos <strong>50 minutos</strong> según el tráfico. En diciembre de 2026 costaba <strong>23,50 USD la ida y 39,50 USD ida y vuelta</strong>.</li>
+          <li><strong>Taxi o coche por app:</strong> el taxi desde Newark cobra por zonas de Manhattan, en torno a <strong>60-80 USD por vehículo más peajes del túnel, recargos y propina</strong>, así que el total se te puede ir a 100 USD o más. Tardas unos <strong>40-75 minutos</strong> según el tráfico. El coche por app tiene precio variable: compara antes de aceptar.</li>
+          <li><strong>Traslado privado:</strong> puerta a puerta con precio cerrado al reservar. Buena opción si llegas cargado, de noche o tu hotel no está cerca de Penn Station.</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <div class="info-card-title">Desde LaGuardia (LGA)</div>
+        <ul>
+          <li><strong>Autobús Q70 LaGuardia Link + metro:</strong> la opción barata y muy bien pensada. El Q70 es <strong>gratuito</strong> y te lleva en unos 15 minutos a Jackson Heights-Roosevelt Avenue o Woodside, donde cambias al metro (E, F, M, R o 7) por <strong>3 USD</strong>. En total, unos <strong>40-60 minutos</strong> hasta Midtown según el tráfico y el transbordo. Para en las terminales B y C; desde la A tienes lanzadera gratuita del aeropuerto.</li>
+          <li><strong>Autobús M60-SBS:</strong> para en todas las terminales y va hacia Astoria y la calle 125 en Harlem, donde enlazas con varias líneas de metro. Cuesta <strong>3 USD</strong> y te viene bien si duermes por el norte de Manhattan.</li>
+          <li><strong>Taxi amarillo:</strong> desde LaGuardia no hay tarifa plana; se paga por taxímetro. Hasta Times Square cuenta unos <strong>30-52 USD por vehículo más peajes y propina</strong>, y unos <strong>25-45 minutos</strong> según el tráfico. Es el traslado en coche más corto de los tres aeropuertos.</li>
+          <li><strong>Traslado privado o coche por app:</strong> puerta a puerta, con precio cerrado si lo reservas o variable si es por app. Al ser el aeropuerto más cercano, suele ser la opción en coche más económica.</li>
+        </ul>
+      </article>
+      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> No te pongas heroico el día de llegada. Entre el vuelo, inmigración, el traslado y el cambio de hora, lo mejor que puedes hacer es cenar algo sencillo cerca del hotel y dormir. Al día siguiente ya empiezas fuerte. Y para la vuelta, deja el traslado cerrado o muy claro desde el principio: es lo último que quieres improvisar con las maletas hechas.</div>
+      <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> Ignora a quien te ofrezca transporte dentro del aeropuerto fuera de los canales oficiales. Dirígete a la parada oficial de taxis, a tu traslado reservado o a las señales del AirTrain y los autobuses.</div>
+
+      <h3 id="muevete-ciudad" class="zone-heading">Muévete por la ciudad: metro y a pie</h3>
+            <article class="info-card">
+        <div class="info-card-title">El metro, tu mejor aliado</div>
+        <p>Vas a usar el metro sí o sí: funciona las 24 horas, te ahorra el tráfico y te conecta Manhattan con Brooklyn, Queens y el Bronx. Al principio el plano impresiona, pero en cuanto pillas la lógica, se lee solo.</p>
+        <p><strong>Cómo pagar.</strong> Olvídate de la MetroCard de las guías antiguas: ya no se vende ni se recarga. Ahora pagas acercando tu tarjeta bancaria sin contacto, el móvil o el reloj a los lectores OMNY del torno. En diciembre de 2026 cada viaje en metro o autobús local costaba <strong>3 USD</strong>, y si usas siempre la misma tarjeta o el mismo dispositivo, no pagas más de <strong>35 USD en 7 días</strong>: a partir de ahí, los viajes de ese periodo salen gratis. Sin registrarte ni comprar ningún pase. Si prefieres no usar tu tarjeta bancaria, puedes comprar una tarjeta OMNY física en las máquinas de las estaciones.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Usa siempre la misma tarjeta o el mismo móvil para pagar. Si un día pagas con la tarjeta y otro con el teléfono, el sistema los cuenta por separado y pierdes el tope semanal. Y en el metro solo pagas al entrar: al salir no tienes que acercar nada.</div>
+        <p><strong>Las líneas importantes, por colores.</strong> El truco está en que el color te dice por qué avenida de Manhattan va cada grupo de líneas. Quédate con estas y tendrás media ciudad controlada:</p>
+        <ul>
+          <li><strong>Roja (1, 2 y 3):</strong> recorre el oeste de Manhattan por la Séptima Avenida. Te conecta Times Square, Penn Station, el Upper West Side, Harlem y el Bronx; el 2 y el 3 siguen hasta Brooklyn.</li>
+          <li><strong>Verde (4, 5 y 6):</strong> va por Lexington Avenue, en el lado este. Es tu línea para Grand Central, el Upper East Side, Harlem y el Bronx, y el 4 y el 5 bajan hasta Brooklyn.</li>
+          <li><strong>Azul (A, C y E):</strong> recorre la Octava Avenida. Muy útil para Penn Station, Port Authority, Chelsea, el World Trade Center y Harlem; el A y el C llegan a Brooklyn y el E se va a Queens, con conexión al AirTrain del JFK en Jamaica.</li>
+          <li><strong>Naranja (B, D, F y M):</strong> va por la Sexta Avenida, en pleno centro. Te sirve para Rockefeller Center, Bryant Park, SoHo y para saltar a Brooklyn y Queens.</li>
+          <li><strong>Amarilla (N, Q, R y W):</strong> sigue Broadway. Perfecta para Times Square, Union Square, el sur de Manhattan, Astoria en Queens y Coney Island en Brooklyn.</li>
+          <li><strong>Morada (7):</strong> cruza de Hudson Yards y Times Square hacia Queens: Long Island City, Jackson Heights y Flushing. Si duermes en Queens, esta línea vale oro.</li>
+          <li><strong>Gris (L):</strong> cruza Manhattan por la calle 14 y sigue a Williamsburg y Bushwick, en Brooklyn. Es LA línea si tu plan es Williamsburg.</li>
+        </ul>
+        <p>Y dos que te pueden venir bien: la <strong>G</strong> (verde claro) une Brooklyn y Queens sin pasar por Manhattan, y la <strong>J/Z</strong> (marrón) cruza el Puente de Williamsburg hacia el sur de Manhattan.</p>
+        <p><strong>Express o local, la clave.</strong> Dentro de un mismo color hay trenes que paran en todas las estaciones (<em>local</em>) y otros que se saltan muchas (<em>express</em>). Por ejemplo, en la roja el 1 es local y el 2 y el 3 son express en Manhattan. Antes de subir, comprueba que tu estación es parada de ese tren, o verás cómo pasa de largo la tuya. Que te pase solo una vez.</p>
+        <p><strong>Uptown y downtown.</strong> Fíjate siempre en la dirección: <em>uptown</em> es hacia el norte de Manhattan (y de ahí, según la línea, al Bronx o Queens) y <em>downtown</em> hacia el sur (y a Brooklyn). Es el error más típico al principio, y se arregla bajándote en la siguiente estación y cruzando de andén.</p>
+        <p><strong>Transbordos.</strong> En las estaciones grandes puedes cambiar de línea sin salir a la calle ni volver a pagar, siguiendo los carteles de colores. Times Square, Grand Central, Union Square, Fulton Street y Atlantic Avenue en Brooklyn son nudos enormes que te resuelven media ruta. Eso sí: algunos transbordos son pasillos larguísimos, así que deja margen si vas con hora.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> El metro funciona 24 horas, pero de noche y en fin de semana hay obras y cambios de servicio: líneas desviadas, estaciones cerradas o trenes express que pasan a ser locales. Revisa los avisos en la estación o en una app de transporte antes de salir, sobre todo si tienes una reserva con hora.</div>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">A pie, la mejor forma de conocerla</div>
+        <p>Caminando es como mejor se conoce la ciudad: Midtown, el sur de Manhattan, Central Park, la High Line o el Puente de Brooklyn se disfrutan paso a paso. Además, la cuadrícula de Manhattan ayuda mucho a orientarte, con calles numeradas de sur a norte y avenidas de este a oeste.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> Lleva calzado cómodo y ya usado. En Nueva York se camina muchísimo más de lo que parece sobre el mapa, y unos pies destrozados pueden arruinarte los últimos días.</div>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Taxi y coche con conductor</div>
+        <p>El taxi amarillo es un icono y te puede venir bien para un trayecto concreto, de noche o con equipaje. Pero ojo con el tráfico de Manhattan: un trayecto corto se te puede eternizar. Para moverte entre zonas, el metro suele ganar por goleada.</p>
+      </article>
+
+    </section>
+
+    <!-- 4. QUÉ VER Y HACER POR ZONAS -->
+    <section id="zonas" class="guide-section">
+      <h2>4. Qué ver y hacer por zonas</h2>
+      <p>Te ordeno las visitas por zonas para que montes tus jornadas sin ir de un extremo a otro de la ciudad como un pollo sin cabeza. Aquí van todos los barrios y planes importantes; mi punto de vista lo tienes en las tarjetas de consejos, precauciones y curiosidades, y lo que no he visitado te lo marco como información de guía.</p>
+
+      <h3 id="zona-midtown" class="zone-heading">Midtown</h3>
+      <article class="spot-entry">
+        <div class="spot-name">Times Square</div>
+        <p class="spot-summary">Seguramente es la primera imagen que te viene a la cabeza cuando piensas en Nueva York. De noche, con todas las pantallas encendidas, impresiona todavía más.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/times-square.jpeg" alt="Times Square de noche con sus pantallas luminosas" /></div>
+        <p>Es una zona para ver, pasear y orientarte, con tiendas enormes como la de M&amp;M's y sitios para desayunar como el Krispy Kreme, pero ve mentalizado: gente va a haber siempre, y mucha.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Si te alojas cerca, acércate a primera o última hora. Cambia mucho según el momento del día y lo verás bastante más tranquilo que en plena tarde.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Times+Square+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Bryant Park</div>
+        <p class="spot-summary">Un respiro verde entre rascacielos, perfecto para sentarse, comer algo y bajar el ritmo sin salir de Midtown.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/bryant-park.jpeg" alt="Bryant Park con mesas, césped y rascacielos alrededor" /></div>
+        <p>Es de esos sitios a los que vuelves una y otra vez durante el viaje: para desayunar unos bagels, cenar tranquilo o sentarte con comida para llevar a ver pasar la ciudad.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Es mi parque favorito de Nueva York. Si me preguntas por un sitio al que volví una y otra vez, es este. Por algo será.</div>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Úsalo como pausa entre visita y visita. Te pilla de camino entre la Biblioteca Pública, Grand Central y el Rockefeller Center, así que no tienes ni que desviarte.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bryant+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">MoMA</div>
+        <p class="spot-summary">El Museo de Arte Moderno, en pleno Midtown, es una de las grandes visitas culturales de la ciudad.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/moma.jpeg" alt="Interior o fachada del MoMA en Nueva York" /></div>
+        <p>Se combina muy bien, todo a pie, con St. Patrick's Cathedral, Grand Central y la Biblioteca Pública. Si te gusta el arte moderno, resérvale su propio bloque y no lo metas como una visita rápida entre dos recados, que te vas a quedar a medias.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Mira antes horarios y entradas en la web oficial. En Nueva York, las visitas principales mejor llevarlas organizadas desde casa.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=MoMA+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">St. Patrick's Cathedral</div>
+        <p class="spot-summary">Una catedral neogótica en plena Quinta Avenida que contrasta muchísimo con los rascacielos y las tiendas que la rodean.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/st-patricks-cathedral.jpeg" alt="Catedral de St. Patrick entre los edificios de la Quinta Avenida" /></div>
+        <p>Es una parada breve dentro de una jornada por Midtown, junto al MoMA, Grand Central y la biblioteca, y te deja una imagen muy clara de esa mezcla tan neoyorquina entre edificios históricos y torres modernas.</p>
+        <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><span class="spot-block-label">Curiosidad:</span> La tienes frente al Rockefeller Center, así que la enlazas sin desviarte ni un metro.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=St.+Patrick%27s+Cathedral+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Grand Central Terminal</div>
+        <p class="spot-summary">Mucho más que una estación: su vestíbulo principal es uno de los interiores más reconocibles de Nueva York.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/grand-central.jpeg" alt="Vestíbulo principal de Grand Central Terminal" /></div>
+        <p>Aunque no vayas a coger ningún tren, entra, mira hacia arriba y quédate unos minutos viendo el ambiente. Solo por eso ya merece la parada, y te encaja en la misma jornada que el MoMA, St. Patrick's y la Biblioteca Pública.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Puedes verla en poco tiempo, pero no la reduzcas a una foto rápida. El edificio gana mucho cuando lo recorres con calma.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Central+Terminal+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Biblioteca Pública de Nueva York</div>
+        <p class="spot-summary">La sede principal de la NYPL, junto a Bryant Park, es una de las paradas clásicas de Midtown.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/biblioteca-publica-nypl.jpeg" alt="Fachada de la Biblioteca Pública de Nueva York en Bryant Park" /></div>
+        <p>Te encaja de maravilla con Bryant Park: ves la biblioteca, sales al parque, haces una pausa y sigues hacia el Rockefeller Center o Times Square.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Biblioteca+P%C3%BAblica+de+Nueva+York+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Rockefeller Center y sus tiendas</div>
+        <p class="spot-summary">Además del mirador, el Rockefeller Center tiene una zona comercial con tiendas como las de Nintendo, FAO Schwarz y LEGO.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/rockefeller-center.jpeg" alt="Rockefeller Center y sus edificios en Midtown" /></div>
+        <p>Te encaja en una jornada por Midtown, después de Bryant Park y antes de subir al Top of the Rock al atardecer. Si viajas con niños o te gustan este tipo de tiendas, reserva tiempo: es muy fácil entretenerse más de lo previsto.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Junta las tiendas con el Top of the Rock y así no tienes que volver otro día a la misma zona.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rockefeller+Center+y+sus+tiendas+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Top of the Rock</div>
+        <p class="spot-summary">Uno de los miradores clásicos de Midtown, perfecto para ver cómo cambia la luz sobre Manhattan al atardecer.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/top-of-the-rock.jpeg" alt="Vistas de Manhattan desde el Top of the Rock al atardecer" /></div>
+        <p>Después de recorrer Midtown a pie, ver la ciudad desde arriba te ayuda a ubicar todo lo que has ido visitando. Al atardecer, con la luz cambiando sobre Manhattan, es cuando mejor se disfruta.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> El atardecer es la hora que quiere todo el mundo, así que reserva con antelación y llega con margen para los controles de acceso. No apures, que las colas aquí no perdonan.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Top+of+the+Rock+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">SUMMIT One Vanderbilt</div>
+        <p class="spot-summary">Un mirador muy visual junto a Grand Central, perfecto para enlazar con la Quinta Avenida y Central Park.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/summit-one-vanderbilt.jpeg" alt="Vistas e interior del SUMMIT One Vanderbilt" /></div>
+        <p>No es el típico mirador de terraza al aire libre: gran parte de la experiencia es interior y muy visual, con salas de espejos y vistas directas al Empire State Building y a la Quinta Avenida.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Te doy mi veredicto sin rodeos: si solo pudiera subir a un observatorio, sería seguramente el SUMMIT, y al atardecer. Al final, cuando pensamos en Nueva York se nos viene a la cabeza el Empire State, y la mejor vista del Empire State, para mí, es desde el SUMMIT. Subí a cuatro observatorios y, sinceramente, no hace falta subir a tantos: elige uno o dos con cabeza.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=SUMMIT+One+Vanderbilt+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Quinta Avenida y Apple Store</div>
+        <p class="spot-summary">La Quinta Avenida enlaza Midtown con la Apple Store y la entrada sureste de Central Park.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/apple-store-quinta-avenida.jpeg" alt="Apple Store de la Quinta Avenida junto a Central Park" /></div>
+        <p>Es un tramo muy agradable para enlazar Midtown con el parque, entre escaparates y edificios emblemáticos. Y la Apple Store de la Quinta Avenida es de esas tiendas que reconoces al instante, aunque no entres a comprar nada.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Quinta+Avenida+y+Apple+Store+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Madison Square Garden, Madison Square Park y la experiencia de Friends</div>
+        <p class="spot-summary">El Madison Square Garden por fuera, Madison Square Park y, cerca, la experiencia de la serie Friends.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/madison-square-park.jpeg" alt="Madison Square Park con el Flatiron Building al fondo" /></div><div class="spot-photo-slot"><img src="img/nueva-york/experiencia-friends.jpeg" alt="Experiencia de la serie Friends en Nueva York" /></div>
+        <p>Es una zona que se presta a una visita tranquila, para enlazar con Chelsea, la High Line o una tarde de compras sin prisas. Si eres fan de Friends, la experiencia de la serie te queda a un paso del parque.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Madison+Square+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Empire State Building de noche</div>
+        <p class="spot-summary">El icono de Nueva York, y de noche, con la ciudad iluminada a tus pies, tiene un punto especial.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/empire-state-noche.jpeg" alt="Empire State Building iluminado de noche" /></div>
+        <p>Subir al Empire State tiene su punto, claro: es el edificio que todos llevamos en la cabeza cuando pensamos en Nueva York, y ver la ciudad iluminada desde arriba es un planazo nocturno.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Déjalo para la noche y verás la ciudad iluminada. Eso sí, si me obligas a quedarme con un solo observatorio, elijo el SUMMIT al atardecer: desde allí tienes el propio Empire State en la foto, que es justo la imagen que todos llevamos en la cabeza.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Empire+State+Building+de+noche+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+
+      <article class="spot-entry">
+        <div class="spot-name">Broadway y Radio City Music Hall</div>
+        <p class="spot-summary">Información de guía: los teatros de Broadway y el Radio City Music Hall, dos clásicos de Midtown.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/broadway-radio-city.jpeg" alt="Teatros de Broadway y Radio City Music Hall en Midtown" /></div>
+        <p>Si te gusta el teatro, una noche en Broadway es de los planes clásicos de Midtown, y el Radio City Music Hall es otro icono de la zona, famoso por sus espectáculos y su marquesina. Compra las entradas solo en canales oficiales y con antelación si buscas un musical concreto; para la foto y el ambiente, pasear por la zona de teatros al caer la tarde ya merece la pena.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Broadway+Radio+City+Music+Hall+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Chrysler Building, Naciones Unidas y el Intrepid</div>
+        <p class="spot-summary">Tres clásicos de Midtown para valorar según tus gustos y los días que tengas.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/midtown-clasicos.jpeg" alt="Edificios clásicos de Midtown, del Chrysler Building al Intrepid Museum" /></div>
+        <p>El Chrysler Building es de esos rascacielos que reconoces al instante y se disfruta desde la calle, cerca de Grand Central. Hacia el East River tienes la sede de Naciones Unidas, y hacia el Hudson, el Intrepid Museum, un portaaviones convertido en museo que además entra en la lista del CityPASS. No hace falta meterlo todo: elige según tus gustos y los días que tengas.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Chrysler+Building+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="zona-uptown" class="zone-heading">Uptown y Central Park</h3>
+      <article class="spot-entry">
+        <div class="spot-name">Central Park</div>
+        <p class="spot-summary">El gran pulmón verde de Manhattan: lo más icónico en una jornada, y paseos tranquilos para bajar el ritmo.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/central-park.jpeg" alt="Central Park con sus senderos, árboles y rascacielos al fondo" /></div><div class="spot-photo-slot"><img src="img/nueva-york/central-park-imagine.jpeg" alt="Mosaico Imagine en Strawberry Fields, Central Park" /></div><div class="spot-photo-slot"><img src="img/nueva-york/central-park-alicia-belvedere.jpeg" alt="Estatua de Alicia en el País de las Maravillas o Belvedere Castle en Central Park" /></div>
+        <p>Entra desde la Quinta Avenida, recorre la zona más icónica y sal por la puerta más cercana al homenaje a John Lennon, el mosaico Imagine de Strawberry Fields. En otra visita puedes ver la estatua de Alicia en el País de las Maravillas y Belvedere Castle, y enlazar con el MET o el Museo de Historia Natural.</p><p>Central Park es enorme, así que entra con una idea clara de qué quieres ver y por dónde vas a salir. Si intentas abarcarlo entero en una mañana, acabarás caminando muchísimo y viéndolo todo a la carrera.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Divide el parque por zonas y enlázalo con lo que tengas cerca ese día: el MET, el Museo de Historia Natural o una comida por los alrededores. No intentes cruzarlo entero porque sí.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Central+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">The Met</div>
+        <p class="spot-summary">El gran museo de arte de Nueva York, junto a Central Park: reserva una tarde entera.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/met-museo.jpeg" alt="Fachada del Museo Metropolitano de Arte, The Met" /></div>
+        <p>Es de esos museos en los que puedes estar horas y aun así no verlo todo. Mi consejo: entra con una selección previa de salas o épocas que te interesen y asume desde el principio que no lo vas a abarcar entero. Si no, saldrás frustrado.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> No intentes verlo todo en una tarde. Elige, descansa cuando lo necesites y deja margen para salir sin prisas.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=The+Met+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Museo de Historia Natural</div>
+        <p class="spot-summary">El Museo de Historia Natural, junto a Central Park, es una visita muy completa y visual.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/museo-historia-natural.jpeg" alt="Interior del Museo Americano de Historia Natural" /></div>
+        <p>Encaja muy bien por la mañana y, después, bajar el ritmo paseando por Central Park.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Si lo dejas para el último día, controla bien los tiempos: entre el museo, el paseo y el traslado al aeropuerto, la jornada se te pasa volando.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Museo+de+Historia+Natural+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+
+      <article class="spot-entry">
+        <div class="spot-name">Upper East Side y la Milla de los Museos</div>
+        <p class="spot-summary">Información de guía: el Upper East Side y la Milla de los Museos, junto a Central Park.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/upper-east-side.jpeg" alt="Upper East Side y museos junto a Central Park en Nueva York" /></div>
+        <p>Al este de Central Park tienes uno de los barrios más elegantes de Manhattan y la llamada Milla de los Museos, con el Guggenheim y el Whitney entre otros, además del propio MET. Si te gustan los museos, reserva media jornada o una entera y enlázalo con un paseo por Central Park. El Guggenheim y el Whitney, además, están en la lista actual del CityPASS.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Upper+East+Side+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Upper West Side y Lincoln Center</div>
+        <p class="spot-summary">Información de guía: el Upper West Side, la cara residencial y tranquila de Central Park.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/upper-west-side.jpeg" alt="Upper West Side y Lincoln Center en Nueva York" /></div>
+        <p>Es la cara más residencial y tranquila de Central Park: calles arboladas, cafés de barrio y el Lincoln Center si te apetece un plan cultural. Te encaja muy bien el mismo día que el Museo de Historia Natural o Strawberry Fields, sin cruzar media ciudad.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Upper+West+Side+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="zona-harlem" class="zone-heading">Harlem</h3>
+      <article class="spot-entry">
+        <div class="spot-name">Harlem y la misa gospel</div>
+        <p class="spot-summary">Harlem un domingo por la mañana, con una misa gospel, es uno de los planes con más identidad de la ciudad.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/harlem-misa-gospel.jpeg" alt="Calle de Harlem o interior de una iglesia durante una misa gospel" /></div>
+        <p>Si vas un domingo, te encaja de maravilla: Harlem y la misa gospel por la mañana, metro hacia el sur de Manhattan y el resto del día en DUMBO y Brooklyn Heights, cruzando el Puente de Brooklyn.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> Una misa gospel es un acto religioso, no un espectáculo para turistas. Entra con respeto, sigue las indicaciones de la iglesia, no hagas fotos ni vídeos si no está permitido y quédate hasta el final si te han recibido como visitante.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Harlem+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+
+      <article class="spot-entry">
+        <div class="spot-name">Apollo Theater y el Harlem cultural</div>
+        <p class="spot-summary">El Apollo Theater y el Harlem cultural, para recorrer el barrio con calma más allá de la misa del domingo.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/apollo-harlem.jpeg" alt="Apollo Theater en Harlem, Nueva York" /></div>
+        <p>El Apollo Theater es el gran símbolo cultural de Harlem y un buen punto de partida para pasear el barrio más allá de la misa del domingo: avenidas anchas, brownstones y mucha historia musical. Ve con tiempo y con respeto, que es un barrio de verdad, no un decorado.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Apollo+Theater+Harlem+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="zona-downtown" class="zone-heading">Downtown</h3>
+      <article class="spot-entry">
+        <div class="spot-name">Tribeca y la estación de bomberos de Cazafantasmas</div>
+        <p class="spot-summary">Tribeca y su estación de bomberos más famosa, la Hook &amp; Ladder 8 de Cazafantasmas.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/tribeca-cazafantasmas.jpeg" alt="Estación de bomberos Hook and Ladder 8 en Tribeca" /></div><div class="spot-photo-slot"><img src="img/nueva-york/tribeca.jpeg" alt="Calle de Tribeca con edificios de ladrillo" /></div>
+        <p>Si has visto Cazafantasmas, la reconoces al instante. Te encaja muy bien al inicio de una ruta por el sur de Manhattan, antes de seguir hacia Chinatown y Little Italy.</p>
+        <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><span class="spot-block-label">Curiosidad:</span> Sigue siendo un parque de bomberos en activo, así que la visita es desde fuera y sin molestar a quien está trabajando.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hook+and+Ladder+8+Tribeca+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Chinatown y Little Italy</div>
+        <p class="spot-summary">Dos barrios pegados y muy diferentes entre sí, para callejear en la misma mañana.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/chinatown.jpeg" alt="Calle de Chinatown en Nueva York con carteles y tiendas" /></div><div class="spot-photo-slot"><img src="img/nueva-york/little-italy.jpeg" alt="Calle de Little Italy en Nueva York" /></div>
+        <p>Después de Tribeca, Chinatown y Little Italy te quedan de camino hacia NoHo y SoHo. Es una zona para callejear sin un plan demasiado cerrado, mirando tiendas, carteles y restaurantes.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Te soy sincero: si volviera con menos días, Chinatown es de lo que quizá me saltaría para darle más tiempo a SoHo, NoHo y Little Italy, que me apeteció disfrutar más.</div>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Chinatown+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">NoHo y SoHo</div>
+        <p class="spot-summary">NoHo y SoHo, entre calles con mucho ambiente y edificios muy característicos.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/soho.jpeg" alt="Calle de SoHo con edificios de hierro fundido" /></div>
+        <p>Camina sin prisa, entra en alguna tienda y para a tomar algo, por ejemplo el croissant roll de Lafayette, antes de seguir hacia Washington Square Park.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=NoHo+y+SoHo+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Washington Square Park</div>
+        <p class="spot-summary">Una pausa muy agradable en plena ruta por el sur de Manhattan, con su arco como imagen más reconocible.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/washington-square-park.jpeg" alt="Arco de Washington Square Park" /></div>
+        <p>Te encaja después de NoHo y SoHo, de camino al edificio de Friends en Bedford Street y la casa de Carrie. Siéntate unos minutos y mira el ambiente del barrio, que también es parte del viaje.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Washington+Square+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">El edificio de Friends y la casa de Carrie</div>
+        <p class="spot-summary">Dos paradas muy de serie en el West Village: el edificio de Friends en Bedford Street y la casa de Carrie, de Sexo en Nueva York.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/edificio-friends.jpeg" alt="Edificio de Friends en Bedford Street" /></div><div class="spot-photo-slot"><img src="img/nueva-york/casa-carrie.jpeg" alt="Casa de Carrie Bradshaw en el West Village" /></div>
+        <p>Son visitas rápidas y desde fuera, para enlazar con Washington Square Park y Chelsea Market, pero si has visto las series, tienen su gracia.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> Son edificios y calles donde vive gente. Haz tu foto desde la acera, no bloquees portales ni escaleras y respeta a los vecinos.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Edificio+de+Friends+Bedford+Street+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Chelsea Market</div>
+        <p class="spot-summary">Parada para comer en el oeste de Manhattan: lobster roll, tacos en Tacos No. 1 y mucho más.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/chelsea-market.jpeg" alt="Interior de Chelsea Market con puestos de comida" /></div>
+        <p>Chelsea Market te encaja muy bien en una ruta por el oeste de Manhattan, porque desde allí sigues hacia Little Island y la High Line. Y es práctico: cada uno elige lo que le apetece entre un montón de puestos.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Ve con hambre y date primero una vuelta completa antes de decidir. Hay mucho donde elegir y es muy fácil llenarte en el primer puesto que veas. Y si vas justo de días, es de los sitios que yo quizá me saltaría en una segunda visita para repartir mejor el tiempo.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Chelsea+Market+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Little Island</div>
+        <p class="spot-summary">Little Island, un parque sobre el Hudson con formas muy particulares, junto a Chelsea Market.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/little-island.jpeg" alt="Little Island sobre el río Hudson" /></div>
+        <p>Es una parada breve que te encaja entre Chelsea Market y la High Line hacia Hudson Yards. Si el tiempo te acompaña, acércate y pasea un rato.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Little+Island+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">High Line, Hudson Yards, The Vessel y The Edge</div>
+        <p class="spot-summary">La High Line hasta Hudson Yards, con The Vessel y el observatorio The Edge al final del paseo.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/high-line.jpeg" alt="Paseo elevado de la High Line entre edificios" /></div><div class="spot-photo-slot"><img src="img/nueva-york/hudson-yards-vessel.jpeg" alt="The Vessel en Hudson Yards" /></div><div class="spot-photo-slot"><img src="img/nueva-york/the-edge.jpeg" alt="Vistas desde el observatorio The Edge" /></div>
+        <p>La High Line es una forma diferente de moverte por la ciudad: caminas por un antiguo trazado elevado, entre edificios. Al llegar a Hudson Yards el contraste es total, con los rascacielos y The Vessel, y allí tienes también The Edge.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Haz la High Line en un solo sentido y enlázala con Chelsea Market o Hudson Yards. Así no desandas el camino.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=High+Line+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Liberty Island y Ellis Island</div>
+        <p class="spot-summary">Liberty Island y Ellis Island, una de las excursiones clásicas de Nueva York.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/liberty-island.jpeg" alt="Estatua de la Libertad en Liberty Island" /></div><div class="spot-photo-slot"><img src="img/nueva-york/ellis-island.jpeg" alt="Edificio principal de Ellis Island" /></div>
+        <p>Organízala con tiempo, porque entre el ferry, los controles y el recorrido por las dos islas se te va buena parte de la mañana. Después puedes seguir por Battery Park hacia el World Trade Center.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Yo ya no volvería porque ya lo hice, pero me gustó muchísimo ver la estatua de cerca y es algo que recomiendo a todo el mundo que haga si va a Nueva York. Tú sí, hazlo.</div>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> Compra los billetes solo en los canales oficiales y desconfía de quien te los ofrezca por la calle cerca de Battery Park. Ahí sí que hay que ir con ojo.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Liberty+Island+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Battery Park y Century 21</div>
+        <p class="spot-summary">Battery Park y compras en Century 21, a un paso del ferry de Liberty Island.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/battery-park.jpeg" alt="Battery Park con vistas al puerto de Nueva York" /></div><div class="spot-photo-slot"><img src="img/nueva-york/century-21.jpeg" alt="Tienda Century 21 en Nueva York" /></div>
+        <p>Es una combinación muy práctica: puerto, paseo por el parque y un rato de compras antes de seguir hacia el World Trade Center, el Oculus y el museo del 11-S. Todo te queda a mano.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Battery+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">World Trade Center, Oculus y museo del 11-S</div>
+        <p class="spot-summary">Una de las visitas más emotivas del viaje: el World Trade Center, el Oculus y el museo del 11-S.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/oculus-world-trade-center.jpeg" alt="Oculus y World Trade Center en el sur de Manhattan" /></div><div class="spot-photo-slot"><img src="img/nueva-york/museo-11s.jpeg" alt="Memorial y museo del 11-S en Nueva York" /></div>
+        <p>Te encaja en la misma jornada que Liberty Island, Ellis Island, Battery Park y Century 21. El museo te va a pedir tiempo y también un cierto ánimo: es una visita dura.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> Reserva el museo con antelación y no lo metas con prisas entre dos planes. Merece que lo veas con calma y respeto.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Museo+del+11-S+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Wall Street</div>
+        <p class="spot-summary">Wall Street, para completar la jornada por el sur de Manhattan antes de volver en metro a Midtown.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/wall-street.jpeg" alt="Wall Street en el distrito financiero de Nueva York" /></div>
+        <p>Es una visita rápida dentro de la jornada por el sur de Manhattan, pero te completa la imagen de la zona financiera. Desde allí, el metro te devuelve a Midtown en poco tiempo.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Wall+Street+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+
+      <article class="spot-entry">
+        <div class="spot-name">Lower East Side y East Village</div>
+        <p class="spot-summary">Información de guía: Lower East Side y East Village, sobre todo si repites visita.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/lower-east-side.jpeg" alt="Lower East Side y East Village en Nueva York" /></div>
+        <p>Es la Nueva York de bares pequeños, tiendas independientes y ambiente joven, muy distinta al Midtown de las postales. Te encaja para una tarde-noche sin plan cerrado, callejeando y cenando por la zona. Si es tu primer viaje y vas justo de días, puede esperar; si repites, apúntalo.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lower+East+Side+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Greenwich Village</div>
+        <p class="spot-summary">Greenwich Village, para disfrutar con calma más allá de Washington Square Park y las casas de las series.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/greenwich-village.jpeg" alt="Calles de Greenwich Village en Nueva York" /></div>
+        <p>Calles que rompen la cuadrícula, casas bajas, cafés y ambiente universitario alrededor de Washington Square Park. Es de esos barrios para perderte sin prisa,</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Greenwich+Village+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Governors Island</div>
+        <p class="spot-summary">Información de guía: Governors Island, un plan si te sobra una mañana y hace buen tiempo.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/governors-island.jpeg" alt="Governors Island frente a Manhattan" /></div>
+        <p>Una isla-parque frente al sur de Manhattan a la que se llega en ferry en pocos minutos. La idea es sencilla: césped, vistas al skyline y a la Estatua de la Libertad, y cero coches. Revisa temporada y horarios del ferry antes de ir, porque no funciona igual todo el año.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Governors+Island+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="zona-brooklyn" class="zone-heading">Brooklyn</h3>
+      <article class="spot-entry">
+        <div class="spot-name">Puente de Brooklyn</div>
+        <p class="spot-summary">Cruzar el Puente de Brooklyn andando, en dirección a Brooklyn, es uno de los imprescindibles de la ciudad.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/puente-brooklyn.jpeg" alt="Puente de Brooklyn con Manhattan al fondo" /></div>
+        <p>Cruzarlo andando es de esas cosas que tienes que hacer en Nueva York, con Manhattan y el East River siempre a la vista. Te sirve de enlace perfecto entre una mañana en Harlem y la tarde en DUMBO.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Cruza en dirección a Brooklyn si después vas a DUMBO: llegas directamente a la zona y puedes comer por allí, por ejemplo en Grimaldi's.</div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Puente+de+Brooklyn+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">DUMBO y su flea market</div>
+        <p class="spot-summary">DUMBO y su flea market, justo al cruzar el puente, con pizza en Grimaldi's para comer.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/dumbo.jpeg" alt="Calle de DUMBO con el Puente de Manhattan al fondo" /></div><div class="spot-photo-slot"><img src="img/nueva-york/dumbo-flea-market.jpeg" alt="Flea market de DUMBO en Brooklyn" /></div>
+        <p>DUMBO tiene calles empedradas, antiguos almacenes y vistas a los puentes por todas partes. Si te gustan los mercadillos, el flea market le da un punto extra a la visita.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=DUMBO+Brooklyn+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Brooklyn Heights y Brooklyn Bridge Park</div>
+        <p class="spot-summary">Brooklyn Heights y Brooklyn Bridge Park, para pasear con Manhattan enfrente y bajar el ritmo.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/brooklyn-heights.jpeg" alt="Paseo de Brooklyn Heights con vistas a Manhattan" /></div><div class="spot-photo-slot"><img src="img/nueva-york/brooklyn-bridge-park.jpeg" alt="Brooklyn Bridge Park con el skyline de Manhattan" /></div>
+        <p>Es una zona mucho más tranquila que Manhattan, perfecta para bajar el ritmo después del puente y DUMBO. Desde la orilla de Brooklyn tienes Manhattan justo enfrente.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Brooklyn+Bridge+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+
+      <article class="spot-entry">
+        <div class="spot-name">Williamsburg</div>
+        <p class="spot-summary">Información de guía: Williamsburg, el Brooklyn de las tiendas independientes y los cafés.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/williamsburg.jpeg" alt="Williamsburg en Brooklyn, Nueva York" /></div>
+        <p>Es el Brooklyn de las tiendas independientes, los cafés, el arte callejero y las vistas a Manhattan desde la orilla del East River. Se llega en un momento con la línea L desde la calle 14. Si te gusta callejear sin un plan cerrado y comer bien, resérvale media jornada larga.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Williamsburg+Brooklyn+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Prospect Park y Park Slope</div>
+        <p class="spot-summary">Información de guía: Prospect Park y Park Slope, el plan tranquilo de Brooklyn si tienes días de sobra.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/prospect-park.jpeg" alt="Prospect Park en Brooklyn, Nueva York" /></div>
+        <p>El gran parque de Brooklyn, con el barrio residencial de Park Slope al lado. Es el plan de domingo sin prisas: paseo, césped y vida de barrio de verdad, lejos del circuito más turístico de DUMBO.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Prospect+Park+Brooklyn+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Coney Island</div>
+        <p class="spot-summary">Información de guía: Coney Island, una excursión sobre todo si viajas en verano.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/coney-island.jpeg" alt="Coney Island en Brooklyn, Nueva York" /></div>
+        <p>Playa, paseo marítimo y parque de atracciones clásico al final de varias líneas de metro. Es un plan muy de verano y muy distinto al resto de la guía: si vas en otra época, valora si te compensa el desplazamiento.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Coney+Island+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="zona-queens" class="zone-heading">Queens y Roosevelt Island</h3>
+      <p>Esta parte es información de guía. Y ojo, que Queens es de los distritos con más vida real de la ciudad, y también de los más interesantes para dormir más barato.</p>
+
+      <article class="spot-entry">
+        <div class="spot-name">Long Island City y Astoria</div>
+        <p class="spot-summary">Información de guía: Long Island City y Astoria, también muy interesantes para dormir.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/long-island-city.jpeg" alt="Long Island City en Queens con vistas a Manhattan" /></div>
+        <p>Long Island City está a una parada de metro de Midtown con la línea 7 y tiene hoteles más baratos con vistas al skyline; Astoria, al lado, es famosa por su comida griega y latina. Como base para dormir puede ser una jugada buenísima si el precio de Manhattan se te va de las manos.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Long+Island+City+Queens+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Jackson Heights y Flushing</div>
+        <p class="spot-summary">Información de guía: Jackson Heights y Flushing, la Queens más multicultural, para ir a comer y a callejear.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/queens-jackson-heights-flushing.jpeg" alt="Jackson Heights y Flushing en Queens, Nueva York" /></div>
+        <p>Jackson Heights y Flushing son de los sitios donde mejor se come en Nueva York si te gusta probar cocinas del mundo sin postureo: comida latina, asiática y de medio planeta en pocas calles. Se llega con la línea 7. Ve con hambre y sin prisa.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jackson+Heights+Queens+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Roosevelt Island y su tranvía aéreo</div>
+        <p class="spot-summary">Información de guía: Roosevelt Island y su tranvía aéreo sobre el East River.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/roosevelt-island.jpeg" alt="Roosevelt Island y su tranvía aéreo en Nueva York" /></div>
+        <p>Una isla estrecha en el East River entre Manhattan y Queens, a la que puedes llegar en el tranvía aéreo desde la calle 59 o en metro con la línea F. El plan es pasear la isla con vistas a los dos lados del río, sin el bullicio de Manhattan.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Roosevelt+Island+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="zona-bronx" class="zone-heading">El Bronx</h3>
+      <p>Esto es información de guía. El Bronx es el distrito que más se suele dejar fuera en un primer viaje, y tiene planes de sobra si te quedan días.</p>
+
+      <article class="spot-entry">
+        <div class="spot-name">Yankee Stadium, zoo y jardín botánico</div>
+        <p class="spot-summary">Información de guía: las tres grandes opciones del Bronx.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/bronx.jpeg" alt="El Bronx en Nueva York, del Yankee Stadium a su jardín botánico" /></div>
+        <p>Si te gusta el béisbol, un partido en el Yankee Stadium es un planazo; si vas en familia, el zoo del Bronx es de los grandes de Estados Unidos; y el jardín botánico es el plan tranquilo. No intentes meterlo todo el mismo día: elige uno y combínalo con comer en Arthur Avenue, la zona italiana del Bronx.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Yankee+Stadium+Bronx+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="zona-staten-island" class="zone-heading">Staten Island</h3>
+      <p>Su gran plan para el visitante es, curiosamente, el trayecto para llegar.</p>
+
+      <article class="spot-entry">
+        <div class="spot-name">El ferry a Staten Island</div>
+        <p class="spot-summary">Información de guía: el ferry a Staten Island, el paseo en barco gratuito más famoso de la ciudad.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/staten-island-ferry.jpeg" alt="Ferry de Staten Island frente a Manhattan" /></div>
+        <p>El ferry que une el sur de Manhattan con Staten Island es gratuito y pasa frente a la Estatua de la Libertad, así que mucha gente lo usa como mini crucero sin pagar crucero. Si ya vas a Liberty Island, no lo necesitas; si no, es una forma estupenda de ver la estatua desde el agua. Al llegar, puedes dar una vuelta corta y volver en el siguiente ferry.</p>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Staten+Island+Ferry+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <h3 id="ruta-contrastes" class="zone-heading">Ruta de contrastes y planes para repetir</h3>
+      <article class="info-card">
+        <div class="info-card-title">La ruta de contrastes y planes para una segunda visita</div>
+        <p>La famosa ruta de contrastes recorre barrios de varios distritos para ver la Nueva York que no sale en las postales. Es un plan muy de segunda visita, junto con Williamsburg, Roosevelt Island, el Upper East Side y disfrutar más de SoHo, NoHo y Little Italy.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Mi ruta fue muy completa por Manhattan, pero me faltó muchísimo por ver: la ruta de contrastes, Williamsburg, Roosevelt Island y el Upper East Side están en mi lista para volver.</div>
+        <p>Si te planteas una ruta de contrastes, hazla con cabeza: elige bien la empresa o el recorrido, y recuerda que son barrios donde vive gente, no un parque temático. La gracia está en entender la ciudad, no en coleccionar fotos de la pobreza o la diversidad ajena.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> No intentes ver los cinco distritos en un primer viaje corto. Mejor Manhattan y Brooklyn bien hechos, y dejar Queens, el Bronx y Staten Island como excusa perfecta para volver.</div>
+      </article>
+
+    </section>
+
+    <!-- 5. QUÉ TIENES QUE PROBAR -->
+    <section id="que-probar" class="guide-section">
+      <h2>5. Qué tienes que probar</h2>
+      <p>Para mí, una parte importante de viajar es conocer la cultura del sitio en el que estás, y la gastronomía es la mejor manera que conozco para hacerlo. En Nueva York eso significa pizza por porciones, bagels, perritos, dulces de los que se habla en todas partes y comida callejera para llevar a un parque.</p>
+
+      <div class="spot-photo-slot">
+        <img src="img/nueva-york/comida-nueva-york.jpeg" alt="Comida típica de Nueva York para probar durante el viaje" />
+      </div>
+
+      <p>Te dejo sitios para probar encajados en tus jornadas por zonas, con mi punto de vista en las tarjetas de consejos. No es una lista sacada de internet de &laquo;los mejores de la ciudad&raquo;: son clásicos que funcionan y que conviene conocer.</p>
+
+      <h3 id="sitios-comida" class="zone-heading">Sitios para probar</h3>
+      <article class="spot-entry">
+        <div class="spot-name">Burger Joint</div>
+        <p class="spot-summary">Un plan sencillo y con ambiente para la primera noche, cerca de Times Square.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/burger-joint.jpeg" alt="Burger Joint en Nueva York" /></div>
+        <p>Para la primera noche, con el cansancio del vuelo y el cambio de hora, es justo lo que necesitas: un plan sencillo cerca del hotel, con un ambiente guay.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Te lo digo claro: no será la mejor hamburguesa de tu vida. Ve por el plan y el ambiente, no esperando la hamburguesa definitiva.</div>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Burger+Joint+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Krispy Kreme de Times Square</div>
+        <p class="spot-summary">Un desayuno muy de turista feliz en Times Square, antes de empezar la ruta por Midtown.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/krispy-kreme.jpeg" alt="Krispy Kreme de Times Square" /></div>
+        <p>Un comienzo muy neoyorquino y muy de turista feliz, para qué te voy a engañar. Si te alojas cerca de Times Square, es una forma fácil de arrancar el día.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Krispy+Kreme+de+Times+Square+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Bagels en Bryant Park</div>
+        <p class="spot-summary">Bagels en Bryant Park, en plena ruta por Midtown: comida sencilla en un sitio perfecto.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/bagels-bryant-park.jpeg" alt="Bagels para comer en Bryant Park" /></div>
+        <p>Comer algo sencillo en el parque, entre la biblioteca y el Rockefeller Center, es una pausa de las buenas.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Bryant Park acabó siendo mi parque favorito de la ciudad. Cualquier excusa para sentarte allí un rato es buena.</div>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bagels+en+Bryant+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Banana pudding de Magnolia Bakery</div>
+        <p class="spot-summary">El banana pudding de Magnolia Bakery, uno de esos dulces que todo el mundo recomienda en Nueva York.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/magnolia-banana-pudding.jpeg" alt="Banana pudding de Magnolia Bakery" /></div>
+        <p>Te encaja como capricho dulce en una jornada por Midtown, antes de cenar pizza por porciones.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Banana+pudding+de+Magnolia+Bakery+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Joe's Pizza</div>
+        <p class="spot-summary">Pizza por porciones en Joe's Pizza, un clásico para cerrar una jornada por Midtown.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/joes-pizza.jpeg" alt="Pizza de Joe's Pizza en Nueva York" /></div>
+        <p>La pizza por porciones es de esos clásicos que tienes que probar en Nueva York: rápida, sencilla y justo lo que apetece después de un día entero pateando la ciudad.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Joe's, para pasar y cogerte unas slices, me parece increíble. Es su momento: de pasada, sin sentarte ni complicarte.</div>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Joe%27s+Pizza+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Croissant roll de Lafayette</div>
+        <p class="spot-summary">El croissant roll de Lafayette, parada golosa en la ruta por NoHo y SoHo.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/lafayette-croissant-roll.jpeg" alt="Croissant roll de Lafayette Bakery" /></div>
+        <p>Es de esos dulces que se han hecho muy populares. Si callejeas por la zona, te encaja como parada golosa.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Croissant+roll+de+Lafayette+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Chelsea Market: lobster roll y Tacos No. 1</div>
+        <p class="spot-summary">En Chelsea Market puedes probar un lobster roll y tacos en Tacos No. 1 en la misma parada.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/chelsea-market-lobster-roll.jpeg" alt="Lobster roll en Chelsea Market" /></div><div class="spot-photo-slot"><img src="img/nueva-york/tacos-no1-chelsea-market.jpeg" alt="Tacos de Tacos No. 1 en Chelsea Market" /></div>
+        <p>La gracia de un mercado así es que puedes probar cosas distintas en la misma parada, sin tener que ponerte de acuerdo en un único restaurante.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Chelsea+Market%3A+lobster+roll+y+Tacos+No.+1+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Gray's Papaya</div>
+        <p class="spot-summary">Los perritos de Gray's Papaya, parada rápida al salir de Central Park por Strawberry Fields.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/grays-papaya.jpeg" alt="Perritos calientes de Gray's Papaya" /></div>
+        <p>Un clásico sencillo y muy neoyorquino, perfecto como parada rápida en una jornada por Central Park.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gray%27s+Papaya+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Ellen's Stardust Diner</div>
+        <p class="spot-summary">Ellen's Stardust Diner: cena con camareros que cantan, en pleno Midtown.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/ellens-stardust-diner.jpeg" alt="Interior de Ellen's Stardust Diner" /></div>
+        <p>Los camareros cantan mientras te atienden y la cena se convierte en espectáculo, a un paso de Times Square.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Como experiencia es un sobresaliente. Y la comida la recuerdo muy buena, la verdad, que en un sitio así no siempre pasa.</div>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ellen%27s+Stardust+Diner+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Grimaldi's</div>
+        <p class="spot-summary">Pizza en Grimaldi's, en DUMBO, para comer después de cruzar el Puente de Brooklyn.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/grimaldis-pizza.jpeg" alt="Pizza de Grimaldi's en Brooklyn" /></div>
+        <p>Te encaja para comer antes de pasear por Brooklyn Heights y Brooklyn Bridge Park.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> ¿Joe's o Grimaldi's? No compiten: Joe's es para pasar y cogerte unas slices, y Grimaldi's es más para sentarte con calma a comerte una buena pizza pepperoni. Cada una tiene su momento.</div>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Grimaldi%27s+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Halal Guys para llevar a Bryant Park</div>
+        <p class="spot-summary">Comida de Halal Guys para llevar a Bryant Park: plan sencillo y muy neoyorquino.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/halal-guys.jpeg" alt="Comida de Halal Guys para llevar" /></div>
+        <p>Comida para llevar, sentarte en Bryant Park y ver pasar la ciudad: a veces el mejor plan es el más simple.</p>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Halal+Guys+para+llevar+a+Bryant+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+      <article class="spot-entry">
+        <div class="spot-name">Cenar en Bryant Park</div>
+        <p class="spot-summary">Cenar tranquilamente en Bryant Park, sin meter otro mirador ni otra visita.</p>
+        <div class="spot-photo-slot"><img src="img/nueva-york/cenar-bryant-park.jpeg" alt="Bryant Park al atardecer, ideal para cenar algo al aire libre" /></div>
+        <p>Una noche sin miradores ni visitas, cenando en el parque y disfrutando de la ciudad sin prisas, también forma parte del viaje.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Mi última noche la cerré así, en Bryant Park, mi parque favorito. No todo tienen que ser visitas: deja una noche para no hacer nada.</div>
+        
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cenar+en+Bryant+Park+Nueva+York" target="_blank" rel="noopener">Ver en Google Maps →</a>
+      </article>
+
+    </section>
+
+    <!-- 6. RUTAS RECOMENDADAS -->
+    <section id="rutas" class="guide-section">
+      <h2>6. Rutas recomendadas</h2>
+      <p>Mi consejo es claro: organiza Nueva York por zonas. Así no cruzas la ciudad tres veces al día y aprovechas mucho mejor cada jornada.</p>
+
+      <h3 id="rutas-zonas" class="zone-heading">Organiza tu viaje por zonas</h3>
+      <article class="info-card">
+        <div class="info-card-title">Midtown</div>
+        <div class="route-time-tag">Tiempo recomendado: 1-2 días</div>
+        <p>Si es tu primer viaje, es una base muy práctica: Times Square, Bryant Park, MoMA, St. Patrick's, Grand Central, la Biblioteca Pública, el Rockefeller Center y varios miradores. Durmiendo cerca tendrás mucho a mano.</p>
+        <div class="highlights-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>
+          <div class="highlights-card-title">Visitas destacadas:</div>
+          <ul>
+            <li>Times Square y Bryant Park.</li>
+            <li>MoMA, St. Patrick's Cathedral, Grand Central y la Biblioteca Pública.</li>
+            <li>Rockefeller Center, Top of the Rock y SUMMIT One Vanderbilt.</li>
+            <li>Empire State Building de noche.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Uptown y Central Park</div>
+        <div class="route-time-tag">Tiempo recomendado: 1 día</div>
+        <p>Dedica una jornada a Central Park y a uno de los grandes museos; si tienes días, reparte el parque en dos visitas: una con el MET y otra con el Museo de Historia Natural.</p>
+        <div class="highlights-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>
+          <div class="highlights-card-title">Visitas destacadas:</div>
+          <ul>
+            <li>Central Park: Imagine, Alicia en el País de las Maravillas y Belvedere Castle.</li>
+            <li>The Met.</li>
+            <li>Museo de Historia Natural.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Harlem</div>
+        <div class="route-time-tag">Tiempo recomendado: Media jornada</div>
+        <p>Reserva el domingo por la mañana para Harlem y una misa gospel, y enlázalo después con Brooklyn en metro.</p>
+        <div class="highlights-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>
+          <div class="highlights-card-title">Visitas destacadas:</div>
+          <ul>
+            <li>Harlem.</li>
+            <li>Misa gospel un domingo, con respeto.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Downtown</div>
+        <div class="route-time-tag">Tiempo recomendado: 2 días</div>
+        <p>El sur de Manhattan da para dos jornadas: una para Tribeca, Chinatown, Little Italy, SoHo, Chelsea Market, la High Line y The Edge; y otra para Liberty Island, Ellis Island, el World Trade Center y Wall Street.</p>
+        <div class="highlights-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>
+          <div class="highlights-card-title">Visitas destacadas:</div>
+          <ul>
+            <li>Tribeca, Chinatown, Little Italy, NoHo y SoHo.</li>
+            <li>Washington Square Park, edificio de Friends y casa de Carrie.</li>
+            <li>Chelsea Market, Little Island, High Line, Hudson Yards y The Edge.</li>
+            <li>Liberty Island, Ellis Island, Battery Park, World Trade Center y Wall Street.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Brooklyn</div>
+        <div class="route-time-tag">Tiempo recomendado: 1 día</div>
+        <p>Cruza el Puente de Brooklyn andando, visita DUMBO y su flea market, come pizza en Grimaldi's y termina paseando por Brooklyn Heights y Brooklyn Bridge Park.</p>
+        <div class="highlights-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>
+          <div class="highlights-card-title">Visitas destacadas:</div>
+          <ul>
+            <li>Puente de Brooklyn.</li>
+            <li>DUMBO y su flea market.</li>
+            <li>Brooklyn Heights y Brooklyn Bridge Park.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-title">Queens, el Bronx y Staten Island</div>
+        <div class="route-time-tag">Tiempo recomendado: 1 día extra o para repetir viaje</div>
+        <p>Como información de guía: Queens para comer de maravilla y dormir más barato, el Bronx para el Yankee Stadium, el zoo o el jardín botánico, y el ferry gratuito a Staten Island para ver la Estatua de la Libertad desde el agua. Si tu viaje es corto, no fuerces: déjalos como excusa para volver.</p>
+        <div class="highlights-card">
+          <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>
+          <div class="highlights-card-title">Visitas destacadas:</div>
+          <ul>
+            <li>Long Island City, Astoria, Jackson Heights y Flushing.</li>
+            <li>Roosevelt Island y su tranvía aéreo.</li>
+            <li>Yankee Stadium, zoo y jardín botánico del Bronx.</li>
+            <li>Ferry gratuito a Staten Island.</li>
+          </ul>
+        </div>
+      </article>
+
+      <h3 id="cuantos-dias" class="zone-heading">¿Cuántos días necesitas?</h3>
+      <p>Según los días que tengas, yo lo repartiría más o menos así:</p>
+      <ul class="days-combo-list">
+        <li><span class="days-combo-badge">3-4 días:</span> céntrate en Midtown, Central Park y una jornada entre Downtown y Brooklyn, seleccionando solo lo imprescindible.</li>
+        <li><span class="days-combo-badge">5-6 días:</span> podrás hacer una ruta muy completa, con Midtown, Downtown en dos jornadas, Central Park y museos, Harlem un domingo y Brooklyn.</li>
+        <li><span class="days-combo-badge">7 días o más:</span> tendrás margen para repetir tus zonas favoritas, entrar en más museos, bajar el ritmo y meter Williamsburg, Roosevelt Island, el Upper East Side o una ruta de contrastes sin sentir que te dejas la ciudad a medias.</li>
+      </ul>
+      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> No intentes verlo todo, que es el error más típico. Es mejor disfrutar de menos sitios que pasarte el viaje corriendo. Nueva York siempre te deja motivos para volver.</div>
+      <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><span class="spot-block-label">Mi veredicto:</span> Mi ruta fue muy completa por Manhattan, pero me faltó muchísimo por ver. Si volviera con menos días, quizá me saltaría Chinatown y Chelsea Market, no subiría a tantos observatorios y a Liberty Island no volvería yo, porque ya lo hice, aunque te recomiendo a ti que lo hagas sí o sí. Para el próximo viaje tengo apuntados la ruta de contrastes, Williamsburg, disfrutar más de SoHo, NoHo y Little Italy, Roosevelt Island y el Upper East Side.</div>
+
+      <h3 id="donde-dormir" class="zone-heading">Dónde dormir: zonas y precios por noche</h3>
+      <p>En Nueva York, dónde duermes te marca el viaje y el presupuesto. Para una primera visita, dormir en pleno centro, cerca de Times Square, te lo pone todo muy fácil: tienes tanto para ver sin subir al metro que es un acierto. Para visitas posteriores puedes valorar algo un poco más alejado y tranquilo.</p>
+      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Mi criterio, y te lo recomiendo:</strong> cuando me alojo en ciudades grandes, siempre busco hoteles cerca de paradas de metro, y si esas paradas son de líneas importantes para minimizar transbordos, mejor que mejor. En Nueva York eso significa dormir cerca de nudos como Times Square, Grand Central, Penn Station, Union Square o Fulton Street, o al menos junto a una línea que te deje en el centro sin cambiar. Un hotel un poco más barato pero con dos transbordos cada día te sale caro en tiempo y en paciencia.</div>
+      <p>Te dejo una orientación de precio por noche y zona para que veas qué encaja con tu idea y tu presupuesto. Son rangos orientativos para una habitación doble estándar, elaborados en <strong>diciembre de 2026</strong> a partir de guías de alojamiento de la ciudad: cambian muchísimo según temporada, eventos y antelación, y a la tarifa hay que sumarle impuestos y posibles cargos del hotel. Úsalos para comparar zonas, no como precio cerrado.</p>
+      <ul>
+        <li><strong>Times Square y Midtown (220–380 USD/noche):</strong> lo más cómodo para una primera visita y lo más caro y ruidoso. Todo a pie y con las líneas roja, azul, naranja, amarilla y la 7 a mano.</li>
+        <li><strong>Downtown y Financial District (170–280 USD/noche):</strong> buena relación calidad-precio, sobre todo en fin de semana, cuando se vacían las oficinas. Cerca del Puente de Brooklyn, el World Trade Center y el ferry a Staten Island, con Fulton Street como gran nudo de metro.</li>
+        <li><strong>Upper West Side y Upper East Side (200–400 USD/noche):</strong> ambiente de barrio junto a Central Park y los museos. Más tranquilo que Midtown, con la roja y la azul al oeste y la verde al este.</li>
+        <li><strong>Brooklyn: Williamsburg y Downtown Brooklyn (150–300 USD/noche):</strong> más ambiente local y habitaciones algo más grandes. Williamsburg se conecta con la L y Downtown Brooklyn es un nudo enorme de líneas hacia Manhattan.</li>
+        <li><strong>Long Island City, en Queens (130–230 USD/noche):</strong> la jugada económica: a una parada de Midtown con la línea 7 y con hoteles nuevos. Menos vida de barrio, pero el ahorro en varias noches se nota mucho.</li>
+        <li><strong>Harlem (120–220 USD/noche):</strong> de los precios más bajos de Manhattan, con las líneas roja y verde directas al centro. Valora bien la calle concreta y la distancia a la parada, como en cualquier zona.</li>
+      </ul>
+      <p>Mi resumen, de tú a tú: primera visita y presupuesto que lo permita, Midtown cerca de una gran parada. Si el precio se dispara, Long Island City o Downtown Brooklyn junto al metro te dan casi la misma ciudad por bastante menos.</p>
+
+      <h3 id="presupuesto-ruta" class="zone-heading">Presupuesto para tu ruta</h3>
+      <p class="muted-p">Te doy primero mi cifra real, sin humo: nuestro viaje completo fueron <strong>2.500–3.000 € entre los dos</strong> en vuelos, hotel, traslado y seguro, para 6 noches. Ojo: en esa cifra no van la comida ni las entradas, que fueron aparte. Para la mayoría de las entradas utilizamos el CityPASS, como te cuento en «Prepara tu viaje».</p>
+      <p class="muted-p">Con esa referencia, te dejo tres estilos de viaje para dos personas y 6 noches, contando solo vuelos, hotel, traslado y seguro. El viaje medio es mi cifra real; el económico y el de lujo son rangos orientativos para que te hagas una idea, no precios cerrados. Súmale después comida, entradas, metro y caprichos, que en Nueva York no son ninguna tontería.</p>
+
+      <div class="budget-grid">
+        <article class="budget-card">
+          <div class="budget-card-title">1. Viaje económico</div>
+          <span class="budget-pill budget-pill--low">Presupuesto ajustado</span>
+          <div class="budget-price">1.900–2.500 €</div>
+          <div class="budget-per-day">Orientativo, para dos y 6 noches</div>
+          <div class="budget-photo">
+            <img src="img/nueva-york/presupuesto-economico-nueva-york.jpeg" alt="Alojamiento sencillo o zona bien comunicada para un viaje económico a Nueva York" />
+          </div>
+          <p class="budget-summary">Para ti si quieres conocer Nueva York cuidando el bolsillo: vuelos buscados con tiempo, hotel bien comunicado fuera de la zona más cara y mucho metro.</p>
+          <ul class="budget-list">
+            <li><strong>Vuelos:</strong> fechas flexibles y reserva con antelación.</li>
+            <li><strong>Alojamiento:</strong> Long Island City, Brooklyn o Harlem, siempre cerca de una parada de líneas importantes.</li>
+            <li><strong>Traslado:</strong> AirTrain y metro o tren, en vez de traslado privado.</li>
+            <li><strong>Seguro:</strong> imprescindible también en el viaje económico, no lo recortes.</li>
+          </ul>
+        </article>
+
+        <article class="budget-card">
+          <div class="budget-card-title">2. Viaje medio, como el mío</div>
+          <span class="budget-pill budget-pill--mid">Equilibrado</span>
+          <div class="budget-price">2.500–3.000 €</div>
+          <div class="budget-per-day">Mi viaje real, para dos y 6 noches</div>
+          <div class="budget-photo">
+            <img src="img/nueva-york/presupuesto-medio-nueva-york.jpeg" alt="Hotel céntrico en Manhattan para un presupuesto medio en Nueva York" />
+          </div>
+          <p class="budget-summary">La opción equilibrada y la que hicimos nosotros: hotel céntrico cerca de Times Square y traslado privado, sin ir a lo loco con el gasto.</p>
+          <ul class="budget-list">
+            <li><strong>Vuelos:</strong> Madrid–JFK ida y vuelta, dentro de la cifra total.</li>
+            <li><strong>Alojamiento:</strong> hotel céntrico cerca de Times Square, 6 noches.</li>
+            <li><strong>Traslado:</strong> traslado privado desde el aeropuerto.</li>
+            <li><strong>Seguro:</strong> incluido en la cifra. Comida y entradas, aparte.</li>
+          </ul>
+        </article>
+
+        <article class="budget-card">
+          <div class="budget-card-title">3. Viaje lujo</div>
+          <span class="budget-pill budget-pill--high">Mayor presupuesto</span>
+          <div class="budget-price">Desde 4.500 €</div>
+          <div class="budget-per-day">Orientativo, para dos y 6 noches</div>
+          <div class="budget-photo">
+            <img src="img/nueva-york/presupuesto-lujo-nueva-york.jpeg" alt="Hotel de categoría superior en Nueva York para un viaje de lujo" />
+          </div>
+          <p class="budget-summary">Para ti si quieres Nueva York con todas las comodidades: hotel de categoría superior en Manhattan y traslados privados sin mirar tanto la cuenta.</p>
+          <ul class="budget-list">
+            <li><strong>Vuelos:</strong> mejores horarios o cabina superior, según lo que busques.</li>
+            <li><strong>Alojamiento:</strong> hotel de categoría superior en Midtown o junto a Central Park.</li>
+            <li><strong>Traslado:</strong> traslado privado y taxi cuando apetezca.</li>
+            <li><strong>Seguro:</strong> cobertura amplia, como en cualquier viaje a Estados Unidos.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <h3 id="mi-ruta" class="zone-heading">Mi ruta por Nueva York</h3>
+      <p>Esta fue mi ruta, tal cual la hice: 6 noches, del 31 de mayo al 6 de junio de 2023, con base en un hotel cerca de Times Square. Úsala como referencia, adáptala a tus días o mézclala con las propuestas anteriores.</p>
+
+      <article class="info-card">
+        <div class="my-route-block">
+          <div class="my-route-block-title">Llegada — miércoles 31 de mayo</div>
+          <ul class="my-route-list">
+            <li>Llegada al JFK sobre las 17:00 y al hotel cerca de Times Square en torno a las 19:00. Check-in, cena en Burger Joint y vuelta al hotel medianamente temprano para descansar.</li>
+          </ul>
+        </div>
+        <div class="my-route-block">
+          <div class="my-route-block-title">Día 1 — jueves 1 de junio: Midtown</div>
+          <ul class="my-route-list">
+            <li>Desayuno en Krispy Kreme de Times Square. MoMA, St. Patrick's Cathedral, Grand Central y la Biblioteca Pública. Bagels en Bryant Park. Tiendas del Rockefeller Center (Nintendo, FAO Schwarz y LEGO) y tienda de M&amp;M's en Times Square. Atardecer en el Top of the Rock, banana pudding de Magnolia Bakery y cena de pizza en Joe's Pizza.</li>
+          </ul>
+        </div>
+        <div class="my-route-block">
+          <div class="my-route-block-title">Día 2 — viernes 2 de junio: Downtown oeste y Empire State de noche</div>
+          <ul class="my-route-list">
+            <li>Tribeca, estación de bomberos de Cazafantasmas, Chinatown, Little Italy, NoHo y SoHo. Croissant roll en Lafayette. Washington Square Park, edificio de Friends en Bedford Street y casa de Carrie. Chelsea Market (lobster roll y Tacos No. 1), Little Island, High Line hasta Hudson Yards, The Vessel y observatorio The Edge. Madison Square Garden por fuera, Madison Square Park y la experiencia de Friends. Por la noche, Empire State Building para ver la ciudad iluminada.</li>
+          </ul>
+        </div>
+        <div class="my-route-block">
+          <div class="my-route-block-title">Día 3 — sábado 3 de junio: SUMMIT, Central Park y The Met</div>
+          <ul class="my-route-list">
+            <li>SUMMIT One Vanderbilt y Quinta Avenida hasta la Apple Store. Central Park y salida hacia el homenaje a John Lennon (Imagine). Perritos en Gray's Papaya. Vuelta a Central Park para ver Alicia en el País de las Maravillas y Belvedere Castle. Tarde en el MET y cena en Ellen's Stardust Diner.</li>
+          </ul>
+        </div>
+        <div class="my-route-block">
+          <div class="my-route-block-title">Día 4 — domingo 4 de junio: Harlem y Brooklyn</div>
+          <ul class="my-route-list">
+            <li>Harlem y misa gospel. Metro al sur de Manhattan y cruce del Puente de Brooklyn. DUMBO y su flea market. Pizza en Grimaldi's. Paseo por Brooklyn Heights y Brooklyn Bridge Park. Metro y al hotel a descansar.</li>
+          </ul>
+        </div>
+        <div class="my-route-block">
+          <div class="my-route-block-title">Día 5 — lunes 5 de junio: Liberty Island y sur de Manhattan</div>
+          <ul class="my-route-list">
+            <li>Visita a Liberty Island y Ellis Island. Battery Park y compras en Century 21. World Trade Center, Oculus y museo del 11-S. Wall Street y metro de vuelta al Rockefeller Center. Última noche cenando tranquilamente en Bryant Park.</li>
+          </ul>
+        </div>
+        <div class="my-route-block">
+          <div class="my-route-block-title">Día 6 — martes 6 de junio: Museo de Historia Natural y vuelta</div>
+          <ul class="my-route-list">
+            <li>Museo de Historia Natural y paseo por Central Park. Comida de Halal Guys para llevar a Bryant Park, mi parque favorito. Vuelta al hotel, check-out y espera del traslado al aeropuerto. Vuelo desde el JFK y aterrizaje en Madrid el 7 de junio.</li>
+          </ul>
+        </div>
+      </article>
+
+      <p>Esta fue mi experiencia, pero cada viaje es diferente. Adapta la ruta a tus gustos, deja huecos para improvisar y disfruta de Nueva York a tu manera.</p>
+    </section>
+
+    <!-- 7. ANTES DE DESCUBRIR NUEVA YORK -->
+    <section id="antes-de-descubrir" class="guide-section">
+      <h2>7. Antes de descubrir Nueva York</h2>
+      <p class="muted-p">Cuatro cosas que te conviene tener presentes en el día a día para moverte con respeto, evitar sustos tontos y no acabar el viaje reventado.</p>
+
+      <h3 id="cultura-costumbres" class="zone-heading">Cultura y costumbres</h3>
+
+            <article class="info-card">
+        <div class="info-card-title">Propinas</div>
+        <p>Tenlo claro desde el primer día: en Estados Unidos la propina forma parte del precio real. En restaurantes con servicio de mesa lo habitual es dejar entre un 18 % y un 22 % sobre la cuenta antes de impuestos, según cómo te hayan atendido. En bares y cafeterías también es costumbre dejarla.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Y mete esto en tu presupuesto: el precio que ves en la carta no es el que vas a pagar. A la cuenta se le suman los impuestos y la propina.</div>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Ritmo de la ciudad y colas</div>
+        <p>Nueva York va rápido: en el metro, en las aceras y hasta pidiendo un café. Camina por tu derecha, no te pares de golpe en mitad de la acera a mirar el móvil y lleva la tarjeta lista al llegar al torno. Son tonterías, pero allí se notan.</p>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Visitas con respeto</div>
+        <p>Hay sitios en los que toca bajar el tono: una misa gospel en Harlem es un acto religioso, el museo del 11-S es un memorial y el edificio de Friends o la casa de Carrie están en calles residenciales. Disfruta de la visita, claro, pero recuerda que para mucha gente esos sitios son su iglesia, su memoria o su casa.</p>
+      </article>
+
+
+      <h3 id="seguridad" class="zone-heading">Seguridad</h3>
+
+            <article class="info-card">
+        <div class="info-card-title">Metro y desplazamientos</div>
+        <p>Vas a usar el metro a todas horas, así que muévete con cabeza: pertenencias controladas, ojo a los avisos de la estación y, si un vagón o un andén te da mala sensación, te cambias de sitio y listo.</p>
+        <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> No te acerques al borde del andén y espera a que el tren se detenga por completo. Parece obvio, pero con el cansancio y las distracciones es fácil despistarse.</div>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Pertenencias y timos típicos</div>
+        <p>En sitios como Times Square lleva la mochila bien cerrada y no dejes nada de valor a la vista. Y desconfía de quien te ofrezca entradas, billetes de ferry o transporte fuera de los canales oficiales, y de los personajes disfrazados que te piden dinero por la foto sin avisar antes.</p>
+      </article>
+
+
+      <h3 id="salud" class="zone-heading">Salud</h3>
+
+            <article class="info-card">
+        <div class="info-card-title">Seguro médico</div>
+        <p>Te lo repito porque es importante: la asistencia sanitaria en Estados Unidos es muy cara. Viaja con un seguro médico con cobertura alta y guarda a mano el teléfono de asistencia de tu aseguradora.</p>
+      </article>
+
+            <article class="info-card">
+        <div class="info-card-title">Pies, calor y frío</div>
+        <p>En Nueva York se camina muchísimo, así que cuida los pies: calzado cómodo, agua si hace calor y capas si hace frío, porque entre la calle, el metro y los museos la temperatura cambia cada dos por tres.</p>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Deja huecos para descansar en un parque como Bryant Park. Un parque, un café o una hora en el hotel te pueden salvar el día siguiente.</div>
+      </article>
+
+    </section>
+
+    <!-- 8. ENLACES Y RECURSOS ÚTILES -->
+    <section id="recursos-nueva-york" class="guide-section">
+      <h2>8. Enlaces y recursos útiles</h2>
+      <p class="muted-p">Te dejo todo junto para que lo tengas a mano: el mapa para guardar, mi Instagram, lo que yo uso para viajar cubierto y conectado, y las apps que te conviene llevar en el móvil.</p>
+
+      <h3 id="recurso-mapa" class="zone-heading">Mapa de Nueva York</h3>
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Mis sitios guardados en Google Maps</span>
+          <span class="yellow-tag">Listo para guardar</span>
+        </div>
+        <p>Te he reunido en un mapa los lugares, miradores, museos y sitios de comida de la guía para que lo consultes sobre la marcha o lo guardes en tu cuenta y armes tu propio mapa del viaje.</p>
+        <!-- Sustituye el # por el enlace público de tu lista/mapa de Google Maps de Nueva York -->
+        <a class="inline-link" href="#" target="_blank" rel="noopener">Abrir el mapa de Nueva York en Google Maps →</a>
+        <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> Ábrelo desde el móvil con tu sesión de Google iniciada y pulsa en <em>Seguir</em> o <em>Guardar</em>. Así tendrás los pines siempre a mano, incluso sin cobertura si te descargas el mapa de la zona.</div>
+      </article>
+
+      <h3 id="recurso-instagram" class="zone-heading zone-heading-ig">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span>En @puroturisteo</span>
+      </h3>
+      <p class="muted-p">En mi Instagram tienes los destacados del viaje a Nueva York y el resto de guías y rutas. Y si te queda alguna duda con la ruta, los tiempos o los preparativos, escríbeme por mensaje directo y te echo una mano cuando pueda.</p>
+      <a class="btn" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">Ver @puroturisteo en Instagram →</a>
+
+      <h3 id="recurso-seguro-conexion" class="zone-heading">Seguro y conexión para el viaje</h3>
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Seguro de viaje con Heymondo</span>
+          <span class="yellow-tag">5 % dto. adicional</span>
+        </div>
+        <p>En Estados Unidos, con lo cara que es la asistencia sanitaria, llevar un buen seguro médico te da una tranquilidad que no tiene precio. Además, si lo contratas desde aquí tienes un <strong>5 % de descuento adicional</strong>.</p>
+
+        <div class="custom-widget-card" role="region" aria-label="Calculadora de seguro Heymondo">
+          <div class="widget-logo-center">
+            <img src="img/nueva-york/logo-heymondo.jpeg" alt="Logo de Heymondo" />
+          </div>
+          <div class="custom-widget-heading">Calcula tu seguro de viaje con 5 % dto.</div>
+          <div class="custom-widget-sub">Elige tus fechas y viajeros y te llevamos directo a Heymondo</div>
+          <div class="widget-days-pill" id="heymondoDaysLabel">7 días de viaje</div>
+
+          <div class="widget-controls">
+            <div class="widget-field">
+              <label for="heymondoStart">Fecha de inicio</label>
+              <input type="date" id="heymondoStart" class="widget-input" />
+            </div>
+
+            <div class="widget-field">
+              <label for="heymondoEnd">Fecha de fin</label>
+              <input type="date" id="heymondoEnd" class="widget-input" />
+            </div>
+
+            <div class="widget-field">
+              <label for="heymondoTravelers">Viajeros</label>
+              <select id="heymondoTravelers" class="widget-input">
+                <option value="1">1 viajero</option>
+                <option value="2" selected>2 viajeros</option>
+                <option value="3">3 viajeros</option>
+                <option value="4">4 viajeros</option>
+                <option value="5+">5 o más viajeros</option>
+              </select>
+            </div>
+
+            <div class="widget-field">
+              <label for="heymondoType">Modalidad</label>
+              <select id="heymondoType" class="widget-input">
+                <option value="viaje" selected>Viaje / Tranquilidad</option>
+                <option value="top">Viaje Top</option>
+                <option value="premium">Viaje Premium</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="widget-cta-wrap">
+            <!-- Revisa la campaña del enlace de afiliado para la guía de Nueva York -->
+            <a id="heymondoCtaLink" class="btn-heymondo" href="https://heymondo.es/?utm_medium=Afiliado&amp;utm_source=PUROTURISTEO&amp;utm_campaign=PRINCIPAL&amp;cod_descuento=PUROTURISTEO&amp;ag_campaign=BLOGNUEVAYORK&amp;agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw" target="_blank" rel="noopener">
+              Calcular precio en Heymondo →
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="info-card">
+        <div class="info-card-header">
+          <span class="info-card-title">Internet con eSIM de Holafly</span>
+          <span class="yellow-tag">5 % dto.: PUROTURISTEO</span>
+        </div>
+        <p>Tener datos nada más aterrizar en el JFK te salva la vida: consultas el traslado, revisas tus reservas y miras el metro sin depender del wifi del aeropuerto.</p>
+
+        <div class="custom-widget-card" role="region" aria-label="Widget de eSIM Holafly">
+          <div class="widget-logo-center">
+            <img src="img/nueva-york/logo-holafly.jpeg" alt="Logo de Holafly" />
+          </div>
+
+          <div class="custom-widget-heading">eSIM Holafly — Datos ilimitados</div>
+          <div class="custom-widget-sub">5 % de descuento con el código <strong>PUROTURISTEO</strong></div>
+          <div class="widget-days-pill" id="holaflyDaysLabel">7 días de viaje</div>
+
+          <div class="widget-controls">
+            <div class="widget-field">
+              <label for="holaflyStart">Fecha de inicio</label>
+              <input type="date" id="holaflyStart" class="widget-input" />
+            </div>
+
+            <div class="widget-field">
+              <label for="holaflyEnd">Fecha de fin</label>
+              <input type="date" id="holaflyEnd" class="widget-input" />
+            </div>
+
+            <div class="widget-field widget-controls-full">
+              <label for="holaflyZone">Destino</label>
+              <select id="holaflyZone" class="widget-input">
+                <option value="estados-unidos" selected>Estados Unidos</option>
+                <option value="norteamerica">Norteamérica multipaís</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="widget-cta-wrap">
+            <!-- Revisa que el enlace de afiliado lleve a la eSIM de Estados Unidos -->
+            <a class="btn-holafly" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">
+              Consigue tu eSIM Holafly
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <h3 id="recurso-enlaces-oficiales" class="zone-heading">Enlaces oficiales</h3>
+      <article class="info-card">
+        <ul>
+          <li><strong>ESTA oficial:</strong> <a class="inline-link" href="https://esta.cbp.dhs.gov" target="_blank" rel="noopener">esta.cbp.dhs.gov</a></li>
+          <li><strong>Metro y transporte (MTA):</strong> <a class="inline-link" href="https://www.mta.info" target="_blank" rel="noopener">mta.info</a></li>
+          <li><strong>Aeropuerto JFK:</strong> <a class="inline-link" href="https://www.jfkairport.com" target="_blank" rel="noopener">jfkairport.com</a></li>
+        </ul>
+      </article>
+
+      <h3 id="recurso-apps" class="zone-heading">Apps que conviene llevar en el móvil</h3>
+      <div class="apps-list">
+        <div class="app-row">
+          <div class="app-icon-box">
+            <img src="img/nueva-york/logo-google-maps.jpeg" alt="Logo de Google Maps" />
+          </div>
+          <div class="app-row-body">
+            <div class="app-row-title">Google Maps</div>
+            <div class="app-row-desc">Mapas y pines guardados (descarga la zona sin conexión)</div>
+          </div>
+        </div>
+        <div class="app-row">
+          <div class="app-icon-box">
+            <img src="img/nueva-york/logo-citymapper.jpeg" alt="Logo de Citymapper" />
+          </div>
+          <div class="app-row-body">
+            <div class="app-row-title">Citymapper</div>
+            <div class="app-row-desc">Rutas en metro y transporte público paso a paso</div>
+          </div>
+        </div>
+        <div class="app-row">
+          <div class="app-icon-box">
+            <img src="img/nueva-york/logo-google-translate.jpeg" alt="Logo de Google Translate" />
+          </div>
+          <div class="app-row-body">
+            <div class="app-row-title">Google Translate</div>
+            <div class="app-row-desc">Traduce carteles y cartas al instante con la cámara</div>
+          </div>
+        </div>
+        <div class="app-row">
+          <div class="app-icon-box">
+            <img src="img/nueva-york/logo-whatsapp.jpeg" alt="Logo de WhatsApp" />
+          </div>
+          <div class="app-row-body">
+            <div class="app-row-title">WhatsApp</div>
+            <div class="app-row-desc">Contacto directo con hotel, traslados y reservas</div>
+          </div>
+        </div>
+      </div>
+
+      <a class="btn" href="index.html">← Volver a todos los destinos</a>
+    </section>
+
+  </main>
+
+  <button class="ig-fab" id="igHelpToggle" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="igHelpModal">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+    </svg>
+    <span>¿Dudas?</span>
+  </button>
+
+  <div class="ig-modal-backdrop" id="igHelpModal" role="dialog" aria-modal="true" aria-labelledby="igHelpTitle">
+    <div class="ig-modal-card">
+      <button class="ig-modal-close" id="igHelpClose" type="button" aria-label="Cerrar ventana">&times;</button>
+      <div class="ig-modal-badge">@puroturisteo</div>
+      <div class="ig-modal-title" id="igHelpTitle">¿Te queda alguna duda sobre el viaje?</div>
+      <p class="ig-modal-text">Si algo de la ruta, los tiempos o los preparativos no te cuadra, escríbeme por mensaje directo en Instagram y te echo una mano cuando pueda.</p>
+      <a class="ig-modal-cta" href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">
+        Escribir por Instagram →
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      Puro Turisteo • Guía de Nueva York.
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const menuDropdown = document.getElementById("menuDropdown");
+
+    if (menuToggle && menuDropdown) {
+      menuToggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = menuDropdown.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      menuDropdown.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuDropdown.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!menuDropdown.contains(e.target) && e.target !== menuToggle) {
+          menuDropdown.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+
+    function formatDateInput(dateObj) {
+      const year = dateObj.getFullYear();
+      const month = String(dateObj.getMonth() + 1).padStart(2, "0");
+      const day = String(dateObj.getDate()).padStart(2, "0");
+      return `${year}-${month}-${day}`;
+    }
+
+    function calculateTripDays(startInput, endInput, labelEl) {
+      if (!startInput || !endInput || !labelEl) return;
+      if (!startInput.value || !endInput.value) return;
+
+      const startDate = new Date(`${startInput.value}T00:00:00`);
+      let endDate = new Date(`${endInput.value}T00:00:00`);
+
+      if (endDate < startDate) {
+        endDate = new Date(startDate.getTime());
+        endInput.value = formatDateInput(endDate);
+      }
+
+      const diffMs = endDate.getTime() - startDate.getTime();
+      const days = Math.max(1, Math.round(diffMs / (1000 * 60 * 60 * 24)) + 1);
+      labelEl.textContent = days === 1 ? "1 día de viaje" : `${days} días de viaje`;
+    }
+
+    const defaultStart = new Date();
+    defaultStart.setDate(defaultStart.getDate() + 14);
+    const defaultEnd = new Date(defaultStart.getTime());
+    defaultEnd.setDate(defaultEnd.getDate() + 6);
+
+    const holaflyStart = document.getElementById("holaflyStart");
+    const holaflyEnd = document.getElementById("holaflyEnd");
+    const holaflyDaysLabel = document.getElementById("holaflyDaysLabel");
+
+    if (holaflyStart && holaflyEnd) {
+      holaflyStart.value = formatDateInput(defaultStart);
+      holaflyEnd.value = formatDateInput(defaultEnd);
+      calculateTripDays(holaflyStart, holaflyEnd, holaflyDaysLabel);
+
+      holaflyStart.addEventListener("change", () => calculateTripDays(holaflyStart, holaflyEnd, holaflyDaysLabel));
+      holaflyEnd.addEventListener("change", () => calculateTripDays(holaflyStart, holaflyEnd, holaflyDaysLabel));
+    }
+
+    const heymondoStart = document.getElementById("heymondoStart");
+    const heymondoEnd = document.getElementById("heymondoEnd");
+    const heymondoDaysLabel = document.getElementById("heymondoDaysLabel");
+    const heymondoCtaLink = document.getElementById("heymondoCtaLink");
+
+    if (heymondoStart && heymondoEnd) {
+      heymondoStart.value = formatDateInput(defaultStart);
+      heymondoEnd.value = formatDateInput(defaultEnd);
+      calculateTripDays(heymondoStart, heymondoEnd, heymondoDaysLabel);
+
+      heymondoStart.addEventListener("change", () => calculateTripDays(heymondoStart, heymondoEnd, heymondoDaysLabel));
+      heymondoEnd.addEventListener("change", () => calculateTripDays(heymondoStart, heymondoEnd, heymondoDaysLabel));
+    }
+
+    const igHelpToggle = document.getElementById("igHelpToggle");
+    const igHelpModal = document.getElementById("igHelpModal");
+    const igHelpClose = document.getElementById("igHelpClose");
+
+    if (igHelpToggle && igHelpModal && igHelpClose) {
+      function setIgModalOpen(open) {
+        igHelpModal.classList.toggle("open", open);
+        igHelpToggle.setAttribute("aria-expanded", String(open));
+      }
+
+      igHelpToggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = !igHelpModal.classList.contains("open");
+        setIgModalOpen(isOpen);
+      });
+
+      igHelpClose.addEventListener("click", () => {
+        setIgModalOpen(false);
+      });
+
+      igHelpModal.addEventListener("click", (e) => {
+        if (e.target === igHelpModal) {
+          setIgModalOpen(false);
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && igHelpModal.classList.contains("open")) {
+          setIgModalOpen(false);
+        }
+      });
+    }
+    </script>
+</body>
+</html>
