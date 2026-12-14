@@ -1,0 +1,12 @@
+{
+  // Configuración de Cloudflare Workers para puroturisteo.com
+  // El bloque "previews" permite previsualizar ramas (guia-nueva-york, etc.)
+  // sin tocar la web pública.
+  "name": "puroturisteo-web",
+  "compatibility_date": "2026-12-14",
+  "preview_urls": true,
+  "previews": {},
+  "assets": {
+    "directory": "./"
+  }
+}
