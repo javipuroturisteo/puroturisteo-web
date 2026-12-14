@@ -191,6 +191,7 @@
 
     /* Portada en móvil: encuadrar hacia los edificios, no el cielo */
     @media (max-width: 640px) {
+      .guide-hero { background-color: var(--bg); }
       .guide-hero::before { inset: 0 0 auto 0; height: 640px; background-position: center 38%; -webkit-mask-image: linear-gradient(to bottom, black 62%, transparent 100%); mask-image: linear-gradient(to bottom, black 62%, transparent 100%); }
       .guide-hero::after { inset: 0 0 auto 0; height: 640px; background: linear-gradient(to bottom, rgba(12,20,18,0.42) 0%, rgba(12,20,18,0.40) 48%, rgba(250,248,245,0.35) 78%, var(--bg) 100%); }
     }
