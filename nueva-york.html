@@ -185,8 +185,13 @@
       inset: 0;
       background-image: var(--hero-image);
       background-size: cover;
-      background-position: center 35%;
+      background-position: center 30%;
       z-index: 0;
+    }
+
+    /* Portada en móvil: encuadrar hacia los edificios, no el cielo */
+    @media (max-width: 640px) {
+      .guide-hero::before { background-position: center 72%; }
     }
 
     .guide-hero::after {
