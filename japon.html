@@ -1347,7 +1347,52 @@
 .city-card-title{font-size:1.35rem;font-weight:800;margin-bottom:6px}
 .city-card-link{color:var(--accent);font-weight:700}
 .route-day{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:12px 0}
-</style>
+
+    /* --- Bloques de la guía de Japón (contenido aprobado 16 dic, paleta Bali) --- */
+    :root{--pink-bg:#fde7ef;--pink-border:#f2a9c4;--pink-text:#8a2a4d;--terra:#b5502a}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+    .landscape-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+    .grid .info-card,.grid2 .info-card,.landscape-grid .info-card{margin-bottom:0;overflow:hidden}
+    .grid .sticker-badge,.grid2 .sticker-badge,.landscape-grid .sticker-badge{width:62px;margin:-2px -2px 6px 10px}
+    .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.05em;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+    .photo-card{display:flex;gap:16px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px;margin:14px 0}
+    .photo-card>div:last-child{flex:1;min-width:0}
+    .photo-slot{flex:0 0 170px;min-height:140px;background:var(--pink-bg);border:1.5px dashed var(--pink-border);color:var(--pink-text);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:.88rem;font-weight:700}
+    .photo-slot small,.map-slot small,.logo-slot small,.card-photo small{font-weight:600;font-size:.78rem;word-break:break-all}
+    .map-slot{position:relative;background:var(--pink-bg);border:1.5px dashed var(--pink-border);color:var(--pink-text);border-radius:14px;padding:28px 18px;text-align:center;font-weight:700;margin:14px 0}
+    .map-slot .sticker-badge-sm{position:absolute;top:8px;right:10px;float:none;margin:0}
+    .wide-photo{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+    .card-photo{margin-bottom:12px;min-height:110px;background:var(--pink-bg);border:1.5px dashed var(--pink-border);color:var(--pink-text);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;font-size:.88rem;font-weight:700}
+    .logo-slot{margin-top:12px;min-height:64px;background:#f3f4f6;border:1.5px dashed #b9c0c7;color:#66707a;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;font-size:.85rem;font-weight:700;clear:both}
+    .hueco-note{background:var(--pink-bg);border:1.5px dashed var(--pink-border);color:var(--pink-text);border-radius:10px;padding:10px 14px;font-size:.92rem;font-weight:600}
+    .hueco-note code{font-size:.85em;word-break:break-all}
+    .route-flex{display:flex;gap:16px}.route-flex>div:first-child{flex:1;min-width:0}.route-photo{flex:0 0 190px;min-height:160px}
+    .big-h4{font-size:1.5rem;color:var(--accent);margin:26px 0 8px;line-height:1.25}
+    .words{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:12px 0}
+    .words div{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:9px 13px}
+    .words b{color:var(--accent)}.words small{display:block;color:var(--muted);font-size:.85rem}
+    .app-row{margin-bottom:12px}
+    .info-card>.custom-widget-card{clear:both}
+    .highlights-card p{margin-bottom:0}
+    .app-icon{flex:0 0 46px;height:46px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+    .season-montage{background:#fdf6e0;border:1px solid #ead9a8;border-radius:16px;padding:20px 16px 14px;margin:14px 0}
+    .season-montage h4{text-align:center;color:var(--accent);font-size:clamp(1.5rem,4vw,2.1rem);letter-spacing:.02em;margin:0 0 4px}
+    .season-sub{text-align:center;color:var(--muted);font-size:.88rem;margin-bottom:14px}
+    .season-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+    .season-cell{background:#fffdf4;border:1px solid #eee0b8;border-radius:10px;overflow:hidden;text-align:center;font-size:.78rem;line-height:1.35;padding-bottom:8px}
+    .season-cell .m{background:var(--accent);color:#fff;font-weight:800;padding:5px 2px;font-size:.85rem;letter-spacing:.04em}
+    .season-cell .ic{font-size:1.35rem;padding:6px 0 0}
+    .season-cell .est{font-weight:700;color:var(--accent);padding:0 4px}
+    .season-cell .tmp{font-size:.92rem;font-weight:800;padding:3px 0}.season-cell .tmp span{color:var(--terra)}.season-cell .tmp i{color:#2f6d94;font-style:normal}
+    .season-cell .tur{margin:4px 6px;border-radius:6px;color:#fff;font-weight:700;font-size:.68rem;padding:3px 2px}
+    .tur-baja{background:#5da85f}.tur-media{background:#e3b505;color:#4a3a00!important}.tur-alta{background:#d9534f}
+    .season-cell .stars{color:#e8a812;letter-spacing:1px}
+    .season-cell .note{padding:2px 5px;color:var(--muted)}
+    .season-legend{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;font-size:.82rem;margin-top:12px;color:var(--muted)}
+    .season-brand{text-align:center;color:var(--accent);font-weight:800;font-size:1.15rem;margin-top:8px}
+    @media(max-width:640px){.season-grid{grid-template-columns:repeat(3,1fr)}.landscape-grid,.grid2,.words{grid-template-columns:1fr}.route-flex{flex-direction:column}.route-photo{flex:none;min-height:120px}.photo-card{flex-direction:column}.photo-slot{flex:none;min-height:110px}}
+  </style>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute;visibility:hidden" aria-hidden="true">
@@ -1456,13 +1501,13 @@
         </button>
         <nav class="menu-dropdown" id="menuDropdown" aria-label="Secciones de la guía">
           <a href="#bienvenidos">1. Bienvenidos a Japón</a>
-          <a href="#prepara-viaje">2. Prepara tu viaje</a>
-          <a href="#llegar-moverse">3. Cómo llegar y moverse</a>
+          <a href="#prepara">2. Prepara tu viaje</a>
+          <a href="#llegar">3. Cómo llegar y moverse</a>
           <a href="#zonas">4. Qué ver y hacer por zonas</a>
-          <a href="#que-probar">5. Qué tienes que probar</a>
+          <a href="#probar">5. Qué tienes que probar</a>
           <a href="#rutas">6. Rutas recomendadas</a>
-          <a href="#antes-de-descubrir">7. Antes de descubrir Japón</a>
-          <a href="#recursos-japon">8. Enlaces y recursos útiles</a>
+          <a href="#antes">7. Antes de descubrir Japón</a>
+          <a href="#recursos">8. Enlaces y recursos útiles</a>
         </nav>
       </div>
     </div>
@@ -1479,71 +1524,601 @@
         <div class="toc-title">En esta guía</div>
         <ul class="toc-main">
           <li><a href="#bienvenidos">1. Bienvenidos a Japón</a>
-            <ul class="toc-sub"><li><a href="#japon-mapa">Japón en el mapa</a></li><li><a href="#japon-zonas-resumen">Las grandes zonas de la guía</a></li></ul></li>
-          <li><a href="#prepara-viaje">2. Prepara tu viaje</a>
-            <ul class="toc-sub"><li><a href="#cuando-ir">Cuándo ir</a></li><li><a href="#tramites">Trámites y entrada</a></li><li><a href="#dinero-esim-seguro">Dinero, eSIM y seguro</a></li></ul></li>
-          <li><a href="#llegar-moverse">3. Cómo llegar y moverse</a>
-            <ul class="toc-sub"><li><a href="#volar-japon">Volar a Japón</a></li><li><a href="#trenes">Trenes: shinkansen y JR Pass</a></li><li><a href="#moverse-ciudades">Moverse por las ciudades</a></li></ul></li>
-          <li><a href="#zonas">4. Qué ver y hacer por zonas</a>
-            <ul class="toc-sub"><li><a href="#ciudad-tokio">Tokio</a></li><li><a href="#ciudad-kioto">Kioto</a></li><li><a href="#ciudad-osaka">Osaka</a></li><li><a href="#ciudad-nara">Nara</a></li><li><a href="#ciudad-hiroshima">Hiroshima y Miyajima</a></li></ul></li>
-          <li><a href="#que-probar">5. Qué tienes que probar</a></li>
+            <ul class="toc-sub"><li><a href="#japon-mapa">Japón en el mapa</a></li></ul></li>
+          <li><a href="#prepara">2. Prepara tu viaje</a>
+            <ul class="toc-sub"><li><a href="#epocas">Épocas para planear tu viaje</a></li><li><a href="#visados">Visados, documentación y requisitos de entrada</a></li><li><a href="#info-adicional">Información adicional</a></li></ul></li>
+          <li><a href="#llegar">3. Cómo llegar y moverse</a>
+            <ul class="toc-sub"><li><a href="#volar">Volar a Japón</a></li><li><a href="#shinkansen">Shinkansen</a></li><li><a href="#jrpass">JR Pass y pases regionales</a></li><li><a href="#ciudades">Moverse por las ciudades</a></li></ul></li>
+          <li><a href="#zonas">4. Qué ver y hacer por zonas</a></li>
+          <li><a href="#probar">5. Qué tienes que probar</a></li>
           <li><a href="#rutas">6. Rutas recomendadas</a>
-            <ul class="toc-sub"><li><a href="#rutas-zonas">Organiza tu viaje por zonas</a></li><li><a href="#cuantos-dias">¿Cuántos días necesitas?</a></li><li><a href="#mi-ruta">Mi ruta por Japón</a></li></ul></li>
-          <li><a href="#antes-de-descubrir">7. Antes de descubrir Japón</a></li>
-          <li><a href="#recursos-japon">8. Enlaces y recursos útiles</a></li>
+            <ul class="toc-sub"><li><a href="#rutas-zonas">Organiza tu viaje por zonas</a></li><li><a href="#dias">¿Cuántos días necesitas?</a></li><li><a href="#alojamiento">Tipos de alojamiento</a></li><li><a href="#mi-ruta">Mi ruta por Japón</a></li></ul></li>
+          <li><a href="#antes">7. Antes de descubrir Japón</a>
+            <ul class="toc-sub"><li><a href="#cultura">Cultura y costumbres</a></li><li><a href="#experiencias">Tres experiencias que te recomiendo vivir</a></li><li><a href="#seguridad">Seguridad</a></li><li><a href="#salud">Salud</a></li><li><a href="#compras">Compras</a></li></ul></li>
+          <li><a href="#recursos">8. Enlaces y recursos útiles</a>
+            <ul class="toc-sub"><li><a href="#mapa-recursos">Mapa de Japón</a></li><li><a href="#seguro-conexion">Seguro y conexión</a></li><li><a href="#apps">Apps que conviene llevar</a></li></ul></li>
         </ul>
       </nav>
     </div>
   </div>
 
   <main class="container">
-    <section id="bienvenidos" class="guide-section">
-      <h2>1. Bienvenidos a Japón</h2>
-      <p>Japón es de esos viajes que se te quedan grabados: en el mismo día puedes desayunar en un mercado, perderte entre templos centenarios y acabar cenando en una callejuela llena de neones. Y lo mejor es que, aunque al principio imponga un poco, es un país comodísimo para viajar por libre: todo funciona, todo está señalizado y la gente te ayuda aunque no compartáis idioma.</p>
-      <p>Esta es la página general de mi guía de Japón. Aquí tienes lo común a todo el país (trámites, trenes, comida, rutas) y desde el apartado 4 saltas a la guía de cada ciudad que visité: Tokio, Kioto, Osaka, Nara e Hiroshima con Miyajima.</p>
-      <div class="info-card"><div class="info-card-title">Hola, soy Javi 👋</div>
-      <p>Recorrí Japón durante 13 días, del 25 de junio al 7 de julio de 2025, entrando por Tokio y saliendo por Osaka. Esta guía mezcla lo que viví en ese viaje con la información práctica que te conviene saber antes de ir. Mi punto de vista va en las tarjetas de consejos, precauciones y curiosidades, como en el resto de guías de Puro Turisteo.</p></div>
-      <!-- PENDIENTE JAVIER: confirmar si el plan del Excel se cumplió tal cual y qué hizo el domingo 6 jul 2025 (en blanco en el Excel) -->
-      <h3 id="japon-mapa" class="zone-heading">Japón en el mapa</h3>
-      <p>La ruta clásica de un primer viaje se mueve por la isla principal, Honshu: Tokio al este, y hacia el oeste Kioto, Osaka y Nara, muy cerca entre sí. Hiroshima queda más al oeste y se visita en el día desde Kioto u Osaka gracias al tren bala. El monte Fuji se ve, si el día acompaña, en una excursión desde Tokio.</p>
-      <div class="guide-media"><img src="img/japon/mapa-japon-ruta.jpeg" alt="Mapa de la ruta por Japón: Tokio, Kioto, Osaka, Nara e Hiroshima" /></div>
-      <h3 id="japon-zonas-resumen" class="zone-heading">Las grandes zonas de la guía</h3>
-      <p><strong>Tokio</strong> es la capital inabarcable: barrios que parecen ciudades distintas. <strong>Kioto</strong> es el Japón de los templos, las geishas y las callejuelas de madera. <strong>Osaka</strong> es la ciudad de comer sin parar y de ambiente callejero. <strong>Nara</strong> es la excursión tranquila entre ciervos y templos enormes. E <strong>Hiroshima y Miyajima</strong> combinan memoria histórica con uno de los paisajes más bonitos del país, el torii flotante.</p>
-      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> no intentes verlo todo. En un primer viaje vale más repartir bien los días entre pocas ciudades que coleccionar estaciones de tren.</div>
-    </section>
+<section id="bienvenidos" class="guide-section">
+<h2>1. Bienvenidos a Japón</h2>
+<p>Japón es de esos viajes que se te quedan grabados: en el mismo día puedes desayunar en un mercado, perderte entre templos centenarios y acabar cenando en una callejuela llena de neones.</p>
+<p>Y lo mejor es que, aunque al principio imponga un poco, es un país comodísimo para viajar por libre: todo funciona, todo está señalizado y la gente te ayuda aunque no compartáis idioma.</p>
+<p>Esta es la página general de mi guía. Aquí tienes lo común a todo el país y desde el apartado 4 saltas a la guía de cada ciudad: Tokio, Kioto, Osaka, Nara e Hiroshima con Miyajima.</p>
 
-    <section id="prepara-viaje" class="guide-section">
-      <h2>2. Prepara tu viaje</h2>
-      <h3 id="cuando-ir" class="zone-heading">Cuándo ir</h3>
-      <p>La primavera, con los cerezos en flor entre finales de marzo y principios de abril, y el otoño, con los colores rojos de noviembre, son las épocas estrella… y también las más caras y concurridas. El invierno es frío pero despejado, ideal para ver el Fuji. El verano es caluroso y húmedo, con temporada de lluvias en junio y julio.</p>
-      <p>Yo fui a finales de junio y principios de julio, en plena época de lluvias y calor. ¿Se puede? Sí, y con menos gente en muchos sitios. Pero ve mentalizado: paraguas en la mochila, ropa que transpire y planes flexibles por si el Fuji decide esconderse tras las nubes.</p>
-      <!-- PENDIENTE JAVIER: su valoración real del clima de finales de junio (lluvia/calor) para la tarjeta de consejo -->
-      <h3 id="tramites" class="zone-heading">Trámites y entrada</h3>
-      <article class="info-card"><div class="info-card-title">Pasaporte y visado</div>
-      <p>Con pasaporte español no necesitas visado para un viaje turístico corto: al llegar te dan permiso de estancia de hasta 90 días. Lleva el pasaporte en vigor y, como siempre, comprueba los requisitos actualizados en fuentes oficiales antes de volar, porque pueden cambiar.</p>
-      <ul><li><strong>Visit Japan Web:</strong> rellena antes de viajar el registro online de inmigración y aduanas; te genera códigos QR que agilizan mucho la llegada.</li>
-      <li><strong>Dirección de la primera noche:</strong> te la pueden pedir al entrar; tenla a mano en el móvil.</li></ul></article>
-      <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><span class="spot-block-label">Curiosidad:</span> en Japón llevarás el pasaporte encima más de lo habitual: lo necesitas para el tax free en tiendas, así que no lo dejes en el hotel.</div>
-      <h3 id="dinero-esim-seguro" class="zone-heading">Dinero, eSIM y seguro</h3>
-      <p>La moneda es el yen. Japón es cada vez más de tarjeta, sobre todo en ciudades, pero el efectivo sigue siendo rey en templos, mercadillos y restaurantes pequeños. Saca yenes en cajeros de konbini (las tiendas de conveniencia de 24 horas) y lleva siempre algo de suelto para máquinas y ofrendas.</p>
-      <article class="info-card"><div class="info-card-header"><span class="info-card-title">Internet con eSIM de Holafly</span><span class="yellow-tag">5 % dto.: PUROTURISTEO</span></div>
-      <p>Tener datos nada más aterrizar te salva la vida: consultas el tren al hotel, traduces carteles y miras mapas sin depender del wifi. Yo viajo siempre con datos ilimitados, y en Japón, entre mapas, traductor y subir contenido, se nota.</p>
-      <div class="custom-widget-card" role="region" aria-label="Widget de eSIM Holafly">
-        <div class="widget-logo-center"><img src="img/japon/logo-holafly.jpeg" alt="Logo de Holafly" /></div>
-        <div class="custom-widget-heading">eSIM Holafly — Datos ilimitados</div>
-        <div class="custom-widget-sub">5 % de descuento con el código <strong>PUROTURISTEO</strong></div>
-        <div class="widget-days-pill" id="holaflyDaysLabel">7 días de viaje</div>
-        <div class="widget-controls">
-          <div class="widget-field"><label for="holaflyStart">Fecha de inicio</label><input type="date" id="holaflyStart" class="widget-input" /></div>
-          <div class="widget-field"><label for="holaflyEnd">Fecha de fin</label><input type="date" id="holaflyEnd" class="widget-input" /></div>
-          <div class="widget-field widget-controls-full"><label for="holaflyZone">Destino</label>
-            <select id="holaflyZone" class="widget-input"><option value="japon" selected>Japón</option></select></div>
-        </div>
-        <div class="widget-cta-wrap"><a class="btn-holafly" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">Ver eSIM para Japón →</a></div>
-      </div></article>
-      <article class="info-card"><div class="info-card-header"><span class="info-card-title">Seguro de viaje con Heymondo</span><span class="yellow-tag">5 % dto.</span></div>
-      <p>Japón es un país seguro, pero la sanidad para turistas no es gratuita: una urgencia sin seguro puede salir muy cara. Viaja cubierto y a disfrutar. Si lo contratas desde aquí tienes un <strong>5 % de descuento adicional</strong>.</p>
-      <div class="custom-widget-card" role="region" aria-label="Calculadora de seguro Heymondo">
+<h3 id="japon-mapa" class="zone-heading">Japón en el mapa</h3>
+<div class="map-slot"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>🗺️ Hueco para el mapa de Japón<br><small>img/japon/mapa-japon-regiones.jpeg — como el de Bali, con las regiones y las ciudades de la guía</small></div>
+<p>Japón es un archipiélago larguísimo de cuatro islas principales —Honshu, Hokkaido, Kyushu y Shikoku— dividido en <strong>47 prefecturas</strong> agrupadas en <strong>8 regiones</strong>.</p>
+<p>En japonés a las prefecturas se les llama <em>todofuken</em>: Tokio es la única metrópolis (<em>to</em>), Hokkaido el único territorio (<em>do</em>), Kioto y Osaka son prefecturas urbanas (<em>fu</em>) y las otras 43 son <em>ken</em>. </p>
+<p>No necesitas memorizarlo: te sirve para ubicarte cuando veas carteles, pases de tren o partes del tiempo.</p>
+<div class="grid">
+<div class="info-card"><div class="info-card-title">❄️ Hokkaido</div><p>La isla del norte: Sapporo, nieve en invierno, naturaleza y marisco. Una prefectura ella sola.</p></div>
+<div class="info-card"><div class="info-card-title">🌲 Tohoku</div><p>El norte de Honshu: Sendai, Aomori, onsen de montaña y mucho Japón rural y tranquilo.</p></div>
+<div class="info-card"><div class="info-card-title">🏙️ Kanto</div><p>Tokio y alrededores: Yokohama, Kamakura, Hakone y Nikko. Aquí empieza casi todo primer viaje.</p></div>
+<div class="info-card"><div class="info-card-title">🏔️ Chubu</div><p>El centro: Nagoya, el monte Fuji, Kanazawa, Takayama y los Alpes japoneses.</p></div>
+<div class="info-card"><div class="info-card-title">⛩️ Kansai</div><p>Kioto, Osaka, Nara, Kobe e Himeji. El corazón histórico… y el de comer bien.</p></div>
+<div class="info-card"><div class="info-card-title">🍁 Chugoku</div><p>Hiroshima y Miyajima, Okayama y la costa de San'in, la cara más tranquila de Honshu.</p></div>
+<div class="info-card"><div class="info-card-title">🌉 Shikoku</div><p>La isla pequeña y desconocida: Matsuyama, el Dogo Onsen y la ruta de los 88 templos.</p></div>
+<div class="info-card"><div class="info-card-title">🌋 Kyushu y Okinawa</div><p>Fukuoka, Nagasaki, volcanes, onsen… y Okinawa, el Japón de playa y buceo.</p></div>
+</div>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> no intentes verlo todo. En un primer viaje vale más repartir bien los días entre pocas ciudades que coleccionar estaciones de tren.</div>
+
+</section>
+
+<section id="prepara" class="guide-section">
+<h2>2. Prepara tu viaje</h2>
+<p>Todo lo que conviene dejar cerrado antes de subir al avión para entrar al país sin sorpresas y tener un viaje tranquilo.</p>
+
+<h3 id="epocas" class="zone-heading">Épocas para planear tu viaje</h3>
+<div class="season-montage" role="img" aria-label="Montaje de temporadas y clima en Japón por meses, con temperaturas máximas y mínimas medias en Tokio">
+<h4>TEMPORADAS Y CLIMA</h4>
+<p class="season-sub">Temperaturas medias máximas / mínimas en Tokio (normales 1991–2020). Kioto y Osaka van un par de grados por encima en verano; Hokkaido, bastante por debajo todo el año.</p>
+<div class="season-grid"><div class="season-cell"><div class="m">ENE</div><div class="ic">❄️</div><div class="est">Invierno</div><div class="tmp"><span>10°</span> / <i>1°</i></div><div class="tur tur-baja">Temporada BAJA</div><div class="stars">★★★☆☆</div><div class="note">Nieve en el norte</div></div><div class="season-cell"><div class="m">FEB</div><div class="ic">❄️</div><div class="est">Invierno</div><div class="tmp"><span>11°</span> / <i>2°</i></div><div class="tur tur-baja">Temporada BAJA</div><div class="stars">★★★☆☆</div><div class="note">Flor del ciruelo</div></div><div class="season-cell"><div class="m">MAR</div><div class="ic">🌸</div><div class="est">Primavera</div><div class="tmp"><span>14°</span> / <i>5°</i></div><div class="tur tur-alta">Temporada ALTA</div><div class="stars">★★★★☆</div><div class="note">Sakura a fin de mes</div></div><div class="season-cell"><div class="m">ABR</div><div class="ic">🌸</div><div class="est">Primavera</div><div class="tmp"><span>19°</span> / <i>10°</i></div><div class="tur tur-alta">Temporada ALTA</div><div class="stars">★★★★★</div><div class="note">Sakura en Tokio y Kioto</div></div><div class="season-cell"><div class="m">MAY</div><div class="ic">☀️</div><div class="est">Primavera</div><div class="tmp"><span>24°</span> / <i>15°</i></div><div class="tur tur-media">Temporada MEDIA</div><div class="stars">★★★★★</div><div class="note">Verde fresco; ojo, Golden Week</div></div><div class="season-cell"><div class="m">JUN</div><div class="ic">🌧️</div><div class="est">Lluvias (tsuyu)</div><div class="tmp"><span>26°</span> / <i>19°</i></div><div class="tur tur-baja">Temporada BAJA</div><div class="stars">★★☆☆☆</div><div class="note">Temporada de lluvias</div></div><div class="season-cell"><div class="m">JUL</div><div class="ic">☀️</div><div class="est">Verano húmedo</div><div class="tmp"><span>30°</span> / <i>22°</i></div><div class="tur tur-media">Temporada MEDIA</div><div class="stars">★★☆☆☆</div><div class="note">Calor y humedad; festivales</div></div><div class="season-cell"><div class="m">AGO</div><div class="ic">🌀</div><div class="est">Verano</div><div class="tmp"><span>31°</span> / <i>24°</i></div><div class="tur tur-alta">Temporada ALTA</div><div class="stars">★★☆☆☆</div><div class="note">Obon y tifones</div></div><div class="season-cell"><div class="m">SEP</div><div class="ic">🌀</div><div class="est">Fin del verano</div><div class="tmp"><span>28°</span> / <i>20°</i></div><div class="tur tur-media">Temporada MEDIA</div><div class="stars">★★★☆☆</div><div class="note">Tifones; empieza a refrescar</div></div><div class="season-cell"><div class="m">OCT</div><div class="ic">🍂</div><div class="est">Otoño</div><div class="tmp"><span>22°</span> / <i>15°</i></div><div class="tur tur-media">Temporada MEDIA</div><div class="stars">★★★★★</div><div class="note">Momiji en la montaña</div></div><div class="season-cell"><div class="m">NOV</div><div class="ic">🍁</div><div class="est">Otoño</div><div class="tmp"><span>16°</span> / <i>9°</i></div><div class="tur tur-alta">Temporada ALTA</div><div class="stars">★★★★★</div><div class="note">Momiji en Kioto y Tokio</div></div><div class="season-cell"><div class="m">DIC</div><div class="ic">🎄</div><div class="est">Invierno</div><div class="tmp"><span>12°</span> / <i>4°</i></div><div class="tur tur-media">Temporada MEDIA</div><div class="stars">★★★☆☆</div><div class="note">Iluminaciones de Navidad</div></div></div>
+<div class="season-legend"><span>🟥 <strong>Alta:</strong> mucha gente y precios altos, reserva con antelación</span><span>🟨 <strong>Media:</strong> buen equilibrio</span><span>🟩 <strong>Baja:</strong> poca gente y precios bajos</span><span>★★★★★ = mejores meses</span></div>
+<div class="season-brand">@puroturisteo</div>
+</div>
+<p class="hueco-note">🖼️ Hueco imagen: <code>img/japon/temporadas-clima-japon.jpeg</code> — montaje definitivo de épocas estilo Bali (el bloque de arriba es su maqueta de contenido).</p>
+<div class="photo-card"><div class="photo-slot">📷 Hueco foto sakura<br><small>img/japon/foto-sakura.jpeg</small></div><div>
+<div class="info-card-title">🌸 Sakura, los cerezos en flor</div>
+<p>El momento más famoso del año: los cerezos florecen y los parques se llenan de mantas de pícnic bajo un techo rosa. La floración dura apenas una o dos semanas, así que es cuestión de suerte y de mirar el pronóstico.</p>
+<p><strong>Cuándo:</strong> en Tokio, Kioto y Osaka, de finales de marzo a principios de abril. En el norte llega más tarde y en Okinawa, ya en enero-febrero.</p>
+</div></div>
+<div class="photo-card"><div class="photo-slot">📷 Hueco foto momiji<br><small>img/japon/foto-momiji.jpeg</small></div><div>
+<div class="info-card-title">🍁 Momiji, el otoño rojo</div>
+<p>Los arces japoneses se tiñen de rojo intenso y los templos se convierten en postal. Para mí, de las mejores épocas: días agradables, luz preciosa y menos agobio que en primavera.</p>
+<p><strong>Cuándo:</strong> en Kioto y Tokio, durante noviembre (el pico suele caer a finales de mes). En zonas de montaña y en Hokkaido empieza antes, en octubre.</p>
+</div></div>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> yo viajé a finales de junio y principios de julio, justo al finalizar la temporada de lluvias, y te lo digo claro: el calor y la humedad fueron horribles 😅 Se puede hacer, y hay menos gente en muchos sitios, pero ve mentalizado: ropa que transpire, agua siempre encima y planes flexibles.</div>
+<h3 id="visados" class="zone-heading">Visados, documentación y requisitos de entrada</h3>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 110 120">
+            <path d="M22 10 L76 4 C82 3.3 87 7.5 87.5 13.5 L94 94 C94.5 100 90 105.5 84 106.2 L30 112.5 C24 113.2 19 109 18.5 103 L12 22 C11.5 16 16 10.7 22 10 Z" fill="#ffffff" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+            <g transform="rotate(-6.5 53 58)">
+              <rect x="19" y="8" width="68" height="102" rx="9" fill="#2c3556" stroke="#1e2235" stroke-width="3.2"/>
+              <rect x="24" y="13" width="58" height="92" rx="6" fill="none" stroke="#47537d" stroke-width="1.2" opacity="0.65"/>
+              <text x="53" y="34" text-anchor="middle" fill="#f3f5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.1">PASSPORT</text>
+              <circle cx="53" cy="61" r="15.5" fill="none" stroke="#f0c869" stroke-width="2.4"/>
+              <ellipse cx="53" cy="61" rx="7.5" ry="15.5" fill="none" stroke="#f0c869" stroke-width="2"/>
+              <line x1="37.5" y1="61" x2="68.5" y2="61" stroke="#f0c869" stroke-width="2"/>
+              <path d="M40.5 51.5 Q53 55 65.5 51.5" fill="none" stroke="#f0c869" stroke-width="1.8"/>
+              <path d="M40.5 70.5 Q53 67 65.5 70.5" fill="none" stroke="#f0c869" stroke-width="1.8"/>
+              <rect x="44" y="83" width="18" height="11" rx="2.5" fill="#f0c869" stroke="#1e2235" stroke-width="2"/>
+              <circle cx="53" cy="88.5" r="2.3" fill="#2c3556"/>
+            </g>
+          </svg>
+        </div><span class="tag">PASAPORTE</span><div class="info-card-title">Pasaporte</div>
+<p>Tenlo listo y en vigor durante todo el viaje. Llévalo encima también ya en Japón: lo necesitas para el tax free en tiendas, así que no lo dejes en el hotel.</p></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 124 106">
+            <path d="M12 16 Q17 11 22 16 Q27 21 32 16 Q37 11 42 16 Q47 21 52 16 Q57 11 62 16 Q67 21 72 16 Q77 11 82 16 Q87 21 92 16 Q97 11 102 16 Q107 21 112 16 L114 23 Q119 28 114 33 Q109 38 114 43 Q119 48 114 53 Q109 58 114 63 Q119 68 114 73 Q109 78 114 83 L112 90 Q107 95 102 90 Q97 85 92 90 Q87 95 82 90 Q77 85 72 90 Q67 95 62 90 Q57 85 52 90 Q47 95 42 90 Q37 85 32 90 Q27 95 22 90 Q17 85 12 90 L10 83 Q5 78 10 73 Q15 68 10 63 Q5 58 10 53 Q15 48 10 43 Q5 38 10 33 Q15 28 10 23 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+            <g transform="rotate(6 62 53)">
+              <rect x="13" y="16" width="98" height="74" rx="5" fill="#f7f9fc" stroke="#4766a8" stroke-width="2.6"/>
+              <rect x="19" y="22" width="86" height="62" rx="3" fill="none" stroke="#4766a8" stroke-width="1.6" stroke-dasharray="4 3"/>
+              <text x="53" y="47" text-anchor="middle" fill="#2b4580" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="900" letter-spacing="1.2">VISA</text>
+              <line x1="27" y1="62" x2="54" y2="62" stroke="#9db2dc" stroke-width="2.6" stroke-linecap="round"/>
+              <line x1="27" y1="71" x2="46" y2="71" stroke="#9db2dc" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M67 66 L77 63 L86 52 L90 51 L85 62 L95 60 L98 56 L101 56 L99 63 L102 66 L99 68 L96 65 L86 67 L92 77 L88 78 L79 68 L69 70 L66 67 Z" fill="#2b4580"/>
+            </g>
+          </svg>
+        </div><span class="tag">VISADO</span><div class="info-card-title">Visado: no necesitas</div>
+<p><strong>Precio:</strong> gratuito.</p>
+<p><strong>Cómo funciona:</strong> con pasaporte español entras sin visado para turismo y al llegar te dan permiso de estancia de hasta <strong>90 días</strong>.</p>
+<p><strong>Qué te pueden pedir:</strong> la dirección de la primera noche y un billete de salida. Tenlos a mano en el móvil.</p></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 124 106">
+            <path d="M12 16 Q17 11 22 16 Q27 21 32 16 Q37 11 42 16 Q47 21 52 16 Q57 11 62 16 Q67 21 72 16 Q77 11 82 16 Q87 21 92 16 Q97 11 102 16 Q107 21 112 16 L114 23 Q119 28 114 33 Q109 38 114 43 Q119 48 114 53 Q109 58 114 63 Q119 68 114 73 Q109 78 114 83 L112 90 Q107 95 102 90 Q97 85 92 90 Q87 95 82 90 Q77 85 72 90 Q67 95 62 90 Q57 85 52 90 Q47 95 42 90 Q37 85 32 90 Q27 95 22 90 Q17 85 12 90 L10 83 Q5 78 10 73 Q15 68 10 63 Q5 58 10 53 Q15 48 10 43 Q5 38 10 33 Q15 28 10 23 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+            <g transform="rotate(6 62 53)">
+              <rect x="13" y="16" width="98" height="74" rx="5" fill="#f7f9fc" stroke="#4766a8" stroke-width="2.6"/>
+              <rect x="19" y="22" width="86" height="62" rx="3" fill="none" stroke="#4766a8" stroke-width="1.6" stroke-dasharray="4 3"/>
+              <text x="53" y="47" text-anchor="middle" fill="#2b4580" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="900" letter-spacing="1.2">VISA</text>
+              <line x1="27" y1="62" x2="54" y2="62" stroke="#9db2dc" stroke-width="2.6" stroke-linecap="round"/>
+              <line x1="27" y1="71" x2="46" y2="71" stroke="#9db2dc" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M67 66 L77 63 L86 52 L90 51 L85 62 L95 60 L98 56 L101 56 L99 63 L102 66 L99 68 L96 65 L86 67 L92 77 L88 78 L79 68 L69 70 L66 67 Z" fill="#2b4580"/>
+            </g>
+          </svg>
+        </div><span class="tag">QR DE ENTRADA</span><div class="info-card-title">Visit Japan Web</div>
+<p>Es el registro oficial del Gobierno japonés para inmigración y aduanas. Rellenas tus datos antes de volar y te genera un código QR para enseñar al aterrizar.</p>
+<p><strong>Precio:</strong> gratuito (nunca pagues por este trámite; ojo con webs que cobran).</p>
+<p><strong>Cuándo hacerlo:</strong> antes del viaje, desde casa y con calma.</p>
+<p><strong>Web oficial:</strong> <a class="inline-link" href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener">Consigue aquí tu QR de entrada →</a></p>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> no es obligatorio —sigue existiendo el papel—, pero con el QR pasas mucho más rápido. Haz captura de pantalla por si al aterrizar no tienes datos todavía.</div></div>
+<div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad · JESTA:</strong> Japón prepara una autorización previa de viaje tipo ESTA, llamada JESTA. Está aprobada, pero no entrará en vigor hasta el año fiscal 2028 (entre abril de 2028 y marzo de 2029). De momento no tienes que pedir nada antes de volar; cuando llegue, lo actualizaré aquí.</div>
+
+<h3 id="info-adicional" class="zone-heading">Información adicional</h3>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 132 108">
+            <path d="M56 16 L112 34 C117 35.6 119 41 117.3 46.5 L103 87 C101.3 92 96 94.5 90.5 92.8 L76 88 L74 96 C73 100 68.5 102.5 64 101.8 L34 97.5 C29.5 96.8 26.5 93 27 88.5 L27.5 83.5 L19 82.2 C14.5 81.5 11.5 77.5 12 73 L14.5 52 C15 47.5 19 44.5 23.5 45.2 L29 46 L31 28 C31.6 22.5 36.5 18.8 42 19.5 L49 20.5 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+            <g transform="rotate(14 86 58)">
+              <rect x="57" y="34" width="58" height="36" rx="4" fill="#a7c9a0" stroke="#232924" stroke-width="2.4"/>
+              <circle cx="86" cy="52" r="9.5" fill="#d8ecd3" stroke="#232924" stroke-width="1.8"/>
+              <text x="86" y="56.5" text-anchor="middle" fill="#232924" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800">$</text>
+            </g>
+            <ellipse cx="43" cy="85" rx="13.5" ry="5.5" fill="#e5ae49" stroke="#232924" stroke-width="2.4"/>
+            <path d="M29.5 76 L29.5 85 A13.5 5.5 0 0 0 56.5 85 L56.5 76 Z" fill="#f3be5b" stroke="#232924" stroke-width="2.4"/>
+            <ellipse cx="43" cy="76" rx="13.5" ry="5.5" fill="#fbd27a" stroke="#232924" stroke-width="2.4"/>
+            <path d="M29.5 67 L29.5 76 A13.5 5.5 0 0 0 56.5 76 L56.5 67 Z" fill="#f3be5b" stroke="#232924" stroke-width="2.4"/>
+            <ellipse cx="43" cy="67" rx="13.5" ry="5.5" fill="#fbd27a" stroke="#232924" stroke-width="2.4"/>
+            <path d="M29.5 58 L29.5 67 A13.5 5.5 0 0 0 56.5 67 L56.5 58 Z" fill="#f3be5b" stroke="#232924" stroke-width="2.4"/>
+            <ellipse cx="43" cy="58" rx="13.5" ry="5.5" fill="#fbd27a" stroke="#232924" stroke-width="2.4"/>
+            <circle cx="55" cy="80" r="14.5" fill="#fbd27a" stroke="#232924" stroke-width="2.5"/>
+            <circle cx="55" cy="80" r="10.8" fill="none" stroke="#e5ae49" stroke-width="1.6"/>
+            <text x="55" y="85.5" text-anchor="middle" fill="#232924" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800">$</text>
+            <line x1="34" y1="29" x2="38" y2="38" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="48" y1="24" x2="48" y2="34" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="60" y1="29" x2="56" y2="38" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+        </div><span class="tag">TAX FREE</span><div class="info-card-title">Compras tax free: así funciona ahora</div>
+<p>Ojo, porque esto ha cambiado: desde el <strong>1 de noviembre de 2026</strong> ya no te quitan el impuesto en la tienda. Funciona por <strong>reembolso</strong>:</p>
+<ul>
+<li><strong>En la tienda:</strong> enseñas el pasaporte y pagas el precio completo, con impuestos (10 %, u 8 % en alimentos). Compra mínima: 5.000 yenes sin impuestos por tienda y día.</li>
+<li><strong>Al salir de Japón:</strong> antes de facturar las maletas y dentro de los 90 días desde la compra, escaneas tu pasaporte en un terminal de aduanas del aeropuerto (en Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose y Naha también puedes adelantar el trámite en Visit Japan Web).</li>
+<li><strong>El reembolso:</strong> tras la confirmación de aduanas, la tienda o su operador te devuelve el impuesto (puede descontar una pequeña comisión según la tienda).</li>
+</ul>
+<p><strong>¿Puedes usar lo comprado en Japón?</strong> Depende de qué sea:</p>
+<ul>
+<li><strong>Ropa, calzado, electrónica y demás bienes generales: sí.</strong> Puedes ponerte la chaqueta o estrenar la cámara durante el viaje; lo único es que tienen que salir contigo del país y estar localizables por si aduanas quiere verlos.</li>
+<li><strong>Consumibles (comida, bebida, cosmética, medicinas): no.</strong> Si los comes o los usas en Japón, no hay reembolso. Y ojo: si consumes parte de un recibo, ese recibo entero se queda sin reembolso.</li>
+</ul>
+<div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> ya no hay bolsas selladas ni límite de 500.000 ¥ para consumibles, pero la regla de fondo sigue: lo consumible tiene que salir sin tocar. Y llega con tiempo al aeropuerto si has comprado mucho.</div></div>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 132 108">
+            <path d="M56 16 L112 34 C117 35.6 119 41 117.3 46.5 L103 87 C101.3 92 96 94.5 90.5 92.8 L76 88 L74 96 C73 100 68.5 102.5 64 101.8 L34 97.5 C29.5 96.8 26.5 93 27 88.5 L27.5 83.5 L19 82.2 C14.5 81.5 11.5 77.5 12 73 L14.5 52 C15 47.5 19 44.5 23.5 45.2 L29 46 L31 28 C31.6 22.5 36.5 18.8 42 19.5 L49 20.5 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+            <g transform="rotate(14 86 58)">
+              <rect x="57" y="34" width="58" height="36" rx="4" fill="#a7c9a0" stroke="#232924" stroke-width="2.4"/>
+              <circle cx="86" cy="52" r="9.5" fill="#d8ecd3" stroke="#232924" stroke-width="1.8"/>
+              <text x="86" y="56.5" text-anchor="middle" fill="#232924" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800">$</text>
+            </g>
+            <ellipse cx="43" cy="85" rx="13.5" ry="5.5" fill="#e5ae49" stroke="#232924" stroke-width="2.4"/>
+            <path d="M29.5 76 L29.5 85 A13.5 5.5 0 0 0 56.5 85 L56.5 76 Z" fill="#f3be5b" stroke="#232924" stroke-width="2.4"/>
+            <ellipse cx="43" cy="76" rx="13.5" ry="5.5" fill="#fbd27a" stroke="#232924" stroke-width="2.4"/>
+            <path d="M29.5 67 L29.5 76 A13.5 5.5 0 0 0 56.5 76 L56.5 67 Z" fill="#f3be5b" stroke="#232924" stroke-width="2.4"/>
+            <ellipse cx="43" cy="67" rx="13.5" ry="5.5" fill="#fbd27a" stroke="#232924" stroke-width="2.4"/>
+            <path d="M29.5 58 L29.5 67 A13.5 5.5 0 0 0 56.5 67 L56.5 58 Z" fill="#f3be5b" stroke="#232924" stroke-width="2.4"/>
+            <ellipse cx="43" cy="58" rx="13.5" ry="5.5" fill="#fbd27a" stroke="#232924" stroke-width="2.4"/>
+            <circle cx="55" cy="80" r="14.5" fill="#fbd27a" stroke="#232924" stroke-width="2.5"/>
+            <circle cx="55" cy="80" r="10.8" fill="none" stroke="#e5ae49" stroke-width="1.6"/>
+            <text x="55" y="85.5" text-anchor="middle" fill="#232924" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800">$</text>
+            <line x1="34" y1="29" x2="38" y2="38" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="48" y1="24" x2="48" y2="34" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+            <line x1="60" y1="29" x2="56" y2="38" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+        </div><span class="tag">DINERO</span><div class="info-card-title">Moneda y cambio</div>
+<p><strong>Moneda:</strong> yen japonés (¥).</p>
+<p><strong>Efectivo:</strong> hoy se paga con tarjeta en casi todas partes, pero lleva algo de suelto para templos y santuarios, mercadillos, restaurantes pequeños y alguna máquina antigua.</p>
+<p><strong>Dónde sacar:</strong> en los cajeros de los konbinis, que aceptan tarjetas extranjeras sin problema. Los de Seven Bank, en los 7-Eleven, son los que mejor funcionan.</p>
+<p><strong>Comprueba el cambio:</strong> <a class="inline-link" href="https://snapexchangerates.com/eur-to-jpy/" target="_blank" rel="noopener">conversor euro–yen actualizado →</a> Así sabes en todo momento cuánto es 1 € en yenes antes de pagar o sacar efectivo.</p>
+<div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> las monedas de 5 y 50 yenes tienen un agujero en el centro. Guárdate una de 5 yenes: dicen que da buena suerte y es la ofrenda clásica en los santuarios 🍀</div></div>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 132 96">
+            <rect x="11" y="13" width="110" height="70" rx="14" fill="#ffffff" stroke="#ffffff" stroke-width="9"/>
+            <g transform="rotate(-6 66 48)">
+              <rect x="14" y="15" width="104" height="66" rx="10" fill="#4f74b8" stroke="#232738" stroke-width="3"/>
+              <path d="M16 25 Q66 36 116 22 L116 17 L16 17 Z" fill="#6b8fd1" opacity="0.55"/>
+              <rect x="26" y="33" width="18" height="14" rx="3" fill="#f3c669" stroke="#232738" stroke-width="2.2"/>
+              <line x1="32" y1="33" x2="32" y2="47" stroke="#232738" stroke-width="1.6"/>
+              <line x1="38" y1="33" x2="38" y2="47" stroke="#232738" stroke-width="1.6"/>
+              <line x1="26" y1="40" x2="44" y2="40" stroke="#232738" stroke-width="1.6"/>
+              <path d="M90 27 A8 8 0 0 1 90 41" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M95 24 A13 13 0 0 1 95 44" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M100 21 A18 18 0 0 1 100 47" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="26" y1="60" x2="39" y2="60" stroke="#d8e3f8" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="46" y1="60" x2="59" y2="60" stroke="#d8e3f8" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="66" y1="60" x2="79" y2="60" stroke="#d8e3f8" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="94" cy="64" r="7.5" fill="#e85d4a"/>
+              <circle cx="102" cy="64" r="7.5" fill="#f5a642" fill-opacity="0.92"/>
+            </g>
+          </svg>
+        </div><span class="tag">TARJETA</span><div class="info-card-title">Tarjeta sin comisiones</div>
+<p>Lleva siempre, en todos tus viajes, una tarjeta para pagos internacionales sin comisiones. Yo siempre uso Revolut.</p>
+<p>En Japón te sirve para pagar en yenes con buen cambio y para sacar efectivo en los cajeros de los konbinis cuando lo necesites.</p>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> en cajeros y datáfonos elige siempre pagar en yenes si te dan a elegir. Así no te cobrarán comisiones disparatadas.</div></div>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 116 116">
+            <path d="M25 14 L67 14 L88 35 L88 98 C88 102 84.5 105 80 105 L25 105 C20.5 105 17 102 17 98 L17 21 C17 17 20.5 14 25 14 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+            <g transform="rotate(6 52 60)">
+              <path d="M24 18 L63 18 L81 36 L81 95 C81 98 78.5 100 75 100 L24 100 C20.5 100 18 98 18 95 L18 24 C18 20.5 20.5 18 24 18 Z" fill="#ffffff" stroke="#232738" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="28" y="48" width="43" height="38" rx="5" fill="#f4c567" stroke="#232738" stroke-width="2.5"/>
+              <line x1="42.5" y1="48" x2="42.5" y2="86" stroke="#232738" stroke-width="2.2"/>
+              <line x1="56.5" y1="48" x2="56.5" y2="86" stroke="#232738" stroke-width="2.2"/>
+              <line x1="28" y1="61" x2="42.5" y2="61" stroke="#232738" stroke-width="2.2"/>
+              <line x1="28" y1="73" x2="42.5" y2="73" stroke="#232738" stroke-width="2.2"/>
+              <line x1="56.5" y1="61" x2="71" y2="61" stroke="#232738" stroke-width="2.2"/>
+              <line x1="56.5" y1="73" x2="71" y2="73" stroke="#232738" stroke-width="2.2"/>
+              <line x1="74" y1="22" x2="81" y2="14" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="85" y1="26" x2="94" y2="21" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="90" y1="36" x2="99" y2="35" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div><span class="tag">INTERNET</span><div class="info-card-title">eSIM e internet móvil</div>
+<p><strong>eSIM:</strong> recomiendo comprarla antes de viajar para tener datos nada más aterrizar: consultas el tren al hotel, traduces carteles y miras mapas sin depender del wifi. Yo viajo siempre con datos ilimitados de Holafly (<a class="inline-link" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">cómprala aquí</a> y tendrás un 5 % con el código <strong>PUROTURISTEO</strong>).</p>
+<p><strong>SIM física:</strong> si prefieres comprarla allí, en los aeropuertos y en tiendas como Bic Camera o Yodobashi venden SIM de datos para turistas. Se activan con el pasaporte y funcionan bien, aunque sueles perder un rato en el mostrador.</p>
+<p><strong>Router portátil (pocket wifi):</strong> la otra opción clásica de Japón. Lo recoges en el aeropuerto, da wifi a varios dispositivos a la vez y se devuelve al salir. Viene bien si sois varios y compartís datos, pero es un cacharro más que cargar cada noche.</p></div>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 110 116"><use href="#sticker-shield-svg"></use></svg></div><span class="tag">SEGURO</span><div class="info-card-title">Seguro médico y de viaje</div>
+<p>En un destino como Japón, donde combinas trenes, excursiones, días de calor o lluvia y algún parque temático, contar con un seguro de viaje te quita muchos quebraderos de cabeza si surge cualquier imprevisto médico o logístico. </p>
+<p>La sanidad para turistas no es gratuita, y una urgencia sin cobertura puede salir muy cara.</p>
+<ul>
+<li><strong>Asistencia médica:</strong> consultas, hospitalización o pruebas si te sientes mal durante la ruta.</li>
+<li><strong>Repatriación y regreso anticipado:</strong> ante situaciones graves o imprevistos familiares.</li>
+<li><strong>Equipaje y desplazamientos:</strong> respaldo ante incidencias con maletas o retrasos en transportes.</li>
+</ul>
+<p>Yo viajo con Heymondo y desde aquí tienes un 5 % de descuento.</p><div style="margin-top:14px"><a class="btn-heymondo" href="https://heymondo.es/?utm_medium=Afiliado&amp;utm_source=PUROTURISTEO&amp;utm_campaign=PRINCIPAL&amp;cod_descuento=PUROTURISTEO&amp;ag_campaign=BLOGJAPON&amp;agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw" target="_blank" rel="noopener">Ver seguro de viaje en Heymondo →</a></div></div>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 124 124">
+            <path d="M56 14 C61 14 65 18 65 23 L65 33 L74 33 C78 33 81 36 81 40 L81 52 C81 62 74 71 64 74 L64 81 C64 90 56 97 46 99 C37 101 31 105 27 110 C23 114 16 113 13 108 C10 103 11 96 16 93 C24 89 34 86 42 84 L42 74 C32 71 25 62 25 52 L25 40 C25 36 28 33 32 33 L41 33 L41 23 C41 18 45 14 50 14 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+            <g transform="rotate(-12 56 62)">
+              <rect x="39" y="13" width="7" height="22" rx="3" fill="#cfc9be" stroke="#2c2620" stroke-width="2.6"/>
+              <rect x="62" y="13" width="7" height="22" rx="3" fill="#cfc9be" stroke="#2c2620" stroke-width="2.6"/>
+              <path d="M29 41 Q54 34 79 41 L82 54 Q82 67 66 72 L63 81 L45 81 L42 72 Q26 67 26 54 Z" fill="#f7f0df" stroke="#2c2620" stroke-width="2.8" stroke-linejoin="round"/>
+              <path d="M31 44 Q54 38 77 44 L78 49 Q54 44 30 49 Z" fill="#fffaf0" opacity="0.8"/>
+              <path d="M47 81 L61 81 L59 91 Q46 95 34 102 Q24 108 18 113 Q12 115 10 109 Q9 103 15 100 Q28 93 47 88 Z" fill="#c9c2b6" stroke="#2c2620" stroke-width="2.8" stroke-linejoin="round"/>
+              <line x1="91" y1="33" x2="105" y2="25" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
+              <line x1="93" y1="46" x2="109" y2="45" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div><span class="tag">ENCHUFES</span><div class="info-card-title">Enchufes y electricidad</div>
+<p>Japón usa clavijas <strong>tipo A</strong> (dos patillas planas, como en Estados Unidos) y <strong>100 V</strong>: ojo, ni los 230 de España ni 110.</p>
+<p>Lleva adaptador. Los cargadores de móvil y cámara suelen ser 100-240 V y funcionan sin problema, pero revisa la etiqueta de secadores y planchas de pelo antes de meterlos en la maleta.</p>
+<div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> la frecuencia cambia según la zona: 50 Hz en el este (Tokio) y 60 Hz en el oeste (Kioto, Osaka). Para tus cargadores da igual, pero es de esas cosas que solo pasan en Japón.</div></div>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 132 114">
+            <path d="M44 20 L84 20 C89 20 93 24 93 29 L93 34 L105 34 C112 34 117 39 117 46 L117 91 C117 98 112 103 105 103 L27 103 C20 103 15 98 15 91 L15 46 C15 39 20 34 27 34 L35 34 L35 29 C35 24 39 20 44 20 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+            <g transform="rotate(6 66 60)">
+              <path d="M45 36 L45 24 C45 20.5 47.5 18 51 18 L77 18 C80.5 18 83 20.5 83 24 L83 36" fill="none" stroke="#e86f64" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M45 36 L45 24 C45 20.5 47.5 18 51 18 L77 18 C80.5 18 83 20.5 83 24 L83 36" fill="none" stroke="#2c2620" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="33" y="33" width="12" height="7" rx="2" fill="#8d8a84" stroke="#2c2620" stroke-width="2.2"/>
+              <rect x="83" y="33" width="12" height="7" rx="2" fill="#8d8a84" stroke="#2c2620" stroke-width="2.2"/>
+              <rect x="17" y="36" width="94" height="62" rx="13" fill="#faf3e6" stroke="#2c2620" stroke-width="2.8"/>
+              <rect x="22" y="41" width="84" height="52" rx="9" fill="none" stroke="#f0e4ce" stroke-width="2"/>
+              <path d="M58 51 L70 51 L70 61 L80 61 L80 73 L70 73 L70 83 L58 83 L58 73 L48 73 L48 61 L58 61 Z" fill="#e86f64"/>
+              <line x1="104" y1="22" x2="113" y2="12" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
+              <line x1="113" y1="29" x2="124" y2="23" stroke="#f7cf70" stroke-width="3.4" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div><span class="tag">BOTIQUÍN</span><div class="info-card-title">Botiquín básico</div>
+<p><strong>Imprescindibles:</strong> analgésicos, tiritas o antiséptico, protector solar alto y algo para el estómago, por si acaso.</p>
+<p><strong>En verano:</strong> repelente de mosquitos y sales o bebida isotónica: con el calor y la humedad de julio, hidratarse no es opcional.</p>
+<p><strong>Medicación habitual:</strong> llévala en el equipaje de mano, en su caja y, si es algo especial, con la receta. Japón es estricto con algunos medicamentos que en España son normales (ciertos descongestivos, por ejemplo): compruébalo antes de volar.</p></div>
+
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><use href="#sticker-suitcase-svg"></use></svg></div><span class="tag">MALETA</span><div class="info-card-title">¿Qué llevar en la maleta?</div>
+<p>Viaja ligero: vas a caminar muchísimo, las habitaciones de hotel suelen ser pequeñas y, si te falta algo, en un konbini o un Uniqlo lo resuelves en cinco minutos. Según la época:</p>
+<ul>
+<li><strong>Primavera y otoño:</strong> capas. Camiseta de día y chaqueta ligera para primera y última hora, que refresca más de lo que parece.</li>
+<li><strong>Verano:</strong> ropa que transpire, calzado que se pueda mojar, gorra y paraguas viviendo en la mochila.</li>
+<li><strong>Invierno:</strong> abrigo bueno, jerseys y, si subes hacia el norte, ropa térmica sin dudarlo.</li>
+</ul>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> calcetines decentes, sí o sí. Te vas a descalzar en templos, ryokan y probadores más veces de las que imaginas 😅</div></div>
+</section>
+
+<section id="llegar" class="guide-section">
+<h2>3. Cómo llegar y moverse</h2>
+
+<h3 id="volar" class="zone-heading">Volar a Japón</h3>
+<div class="grid">
+<div class="info-card"><span class="tag">DIRECTO DESDE MADRID</span><div class="info-card-title">Tokio-Narita (NRT)</div>
+<p><strong>Iberia vuela directo Madrid–Narita</strong>, unas 14 h a la ida. No es diario: en invierno 2026-27, tres veces por semana.</p>
+<p>Es el aeropuerto internacional grande de Tokio, a una hora aprox. del centro en tren.</p>
+<p><a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+Internacional+de+Narita" target="_blank" rel="noopener">Ver en Google Maps →</a></p></div>
+<div class="info-card"><span class="tag">1 ESCALA FUERA DE JAPÓN</span><div class="info-card-title">Tokio-Haneda (HND)</div>
+<p>Con escala en París, Fráncfort, Múnich, Londres, Helsinki, Estambul, Doha, Dubái, Seúl, Shanghái o Hong Kong.</p>
+<p>El más cómodo para Tokio: a media hora escasa del centro.</p>
+<p><a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+de+Haneda+Tokio" target="_blank" rel="noopener">Ver en Google Maps →</a></p></div>
+<div class="info-card"><span class="tag">1 ESCALA FUERA DE JAPÓN</span><div class="info-card-title">Osaka-Kansai (KIX)</div>
+<p>Con escala en Ámsterdam, Helsinki, Múnich, Estambul, Doha, Dubái, Seúl, Shanghái o Hong Kong.</p>
+<p>Para Osaka, Kioto (1 h 15 en tren directo) y Nara. El aeropuerto para cerrar la ruta clásica.</p>
+<p><a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+Internacional+de+Kansai" target="_blank" rel="noopener">Ver en Google Maps →</a></p></div>
+<div class="info-card"><span class="tag">1 ESCALA FUERA DE JAPÓN</span><div class="info-card-title">Nagoya-Chubu (NGO)</div>
+<p>Con escala en Seúl, Shanghái o Hong Kong todo el año.</p>
+<p>Para Nagoya y los Alpes japoneses: Takayama y Shirakawa-go.</p>
+<p><a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+Internacional+Chubu+Centrair" target="_blank" rel="noopener">Ver en Google Maps →</a></p></div>
+<div class="info-card"><span class="tag">1 ESCALA FUERA DE JAPÓN</span><div class="info-card-title">Fukuoka (FUK)</div>
+<p>Con escala en Seúl, Shanghái o Hong Kong. Sin conexión directa con Europa.</p>
+<p>La puerta a Kyushu, pegado a la ciudad: 5 minutos en metro al centro.</p>
+<p><a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+de+Fukuoka" target="_blank" rel="noopener">Ver en Google Maps →</a></p></div>
+<div class="info-card"><span class="tag">1 ESCALA FUERA DE JAPÓN</span><div class="info-card-title">Sapporo-New Chitose (CTS)</div>
+<p>Con escala en Seúl, Shanghái o Hong Kong. Sin conexión directa con Europa.</p>
+<p>Para Hokkaido: Sapporo, nieve en invierno y naturaleza en verano.</p>
+<p><a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+New+Chitose+Sapporo" target="_blank" rel="noopener">Ver en Google Maps →</a></p></div>
+<div class="info-card"><span class="tag">1 ESCALA FUERA DE JAPÓN</span><div class="info-card-title">Naha, Okinawa (OKA)</div>
+<p>Con escala en Seúl, Shanghái o Hong Kong. Sin conexión directa con Europa.</p>
+<p>Para las islas de Okinawa, el Japón de playa y buceo.</p>
+<p><a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+de+Naha+Okinawa" target="_blank" rel="noopener">Ver en Google Maps →</a></p></div>
+</div>
+<p>Las rutas y frecuencias cambian cada temporada (los horarios de invierno y verano se publican a finales de octubre y de marzo), así que confirma siempre el vuelo concreto para tus fechas antes de cerrar hoteles.</p>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo · ruta abierta:</strong> valora entrar por Tokio y salir por Osaka (o al revés), para no perder un día volviendo sobre tus pasos. Es lo que hice yo. Solo ten en cuenta que el directo de Iberia solo llega a Narita: si sales por Kansai, esa vuelta será con una escala.</div>
+
+<h3 id="shinkansen" class="zone-heading">Trenes: shinkansen</h3>
+<p>Entre ciudades manda el <strong>shinkansen</strong>, el tren bala: puntual al minuto, cómodo, con enchufes y espacio para estirar las piernas.</p>
+<div class="map-slot wide-photo">📷 Hueco foto shinkansen<br><small>img/japon/foto-shinkansen.jpeg — foto del tren bala en la estación</small></div>
+<p>La red une el país de norte a sur. Estas son las líneas y las ciudades principales de cada una:</p>
+<div class="map-slot wide-photo"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div>🗺️ Hueco imagen: esquema de líneas de shinkansen<br><small>img/japon/mapa-lineas-shinkansen.png — líneas y ciudades principales. Sapporo aún no tiene shinkansen: la línea de Hokkaido llega hasta Shin-Hakodate-Hokuto</small></div>
+<div class="grid">
+<div class="info-card"><div class="info-card-title" style="color:#1d6fb8">● Tokaido</div><p>Tokio · Nagoya · Kioto · Shin-Osaka. La de la ruta clásica.</p></div>
+<div class="info-card"><div class="info-card-title" style="color:#0f766e">● Sanyo</div><p>Shin-Osaka · Kobe · Himeji · Okayama · Hiroshima · Hakata.</p></div>
+<div class="info-card"><div class="info-card-title" style="color:#2e8b57">● Tohoku + Hokkaido</div><p>Tokio · Sendai · Morioka · Shin-Aomori · Shin-Hakodate-Hokuto.</p></div>
+<div class="info-card"><div class="info-card-title" style="color:#7a9e43">● Hokuriku</div><p>Tokio · Nagano · Toyama · Kanazawa · Fukui · Tsuruga.</p></div>
+<div class="info-card"><div class="info-card-title" style="color:#c98a2d">● Joetsu</div><p>Tokio · Takasaki · Echigo-Yuzawa · Niigata.</p></div>
+<div class="info-card"><div class="info-card-title" style="color:#b5502a">● Kyushu + Nishi-Kyushu</div><p>Hakata · Kumamoto · Kagoshima. Y el ramal a Nagasaki.</p></div>
+</div>
+<div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> en Osaka el shinkansen para en <strong>Shin-Osaka</strong>, no en la estación de Osaka. Y en Tokio puedes subir en Tokio o en Shinagawa, según dónde duermas.</div>
+
+<h3 id="jrpass" class="zone-heading">JR Pass y pases regionales</h3>
+<p>El <strong>JR Pass</strong> es el pase ilimitado de trenes JR para turistas. Incluye shinkansen, trenes locales JR y algunos ferris, como el de Miyajima.</p>
+<p>No incluye metro ni trenes de compañías privadas, y los shinkansen más rápidos (Nozomi y Mizuho) quedan fuera salvo suplemento.</p>
+<div class="grid">
+<div class="info-card"><div class="info-card-title">JR Pass · 7 días</div><p><strong>50.000 ¥</strong> en la web oficial de JR.</p><p><a class="inline-link" href="https://japanrailpass.net/en/purchase/online/" target="_blank" rel="noopener">Comprar el JR Pass de 7 días →</a></p></div>
+<div class="info-card"><div class="info-card-title">JR Pass · 14 días</div><p><strong>80.000 ¥</strong> en la web oficial de JR.</p><p><a class="inline-link" href="https://japanrailpass.net/en/purchase/online/" target="_blank" rel="noopener">Comprar el JR Pass de 14 días →</a></p></div>
+<div class="info-card"><div class="info-card-title">JR Pass · 21 días</div><p><strong>100.000 ¥</strong> en la web oficial de JR.</p><p><a class="inline-link" href="https://japanrailpass.net/en/purchase/online/" target="_blank" rel="noopener">Comprar el JR Pass de 21 días →</a></p></div>
+</div>
+<div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> desde el 1 de octubre de 2026 las agencias fuera de Japón cobran 53.000 ¥ por el pase de 7 días. Si lo compras, que sea en la web oficial. Y haz números: un Tokio–Kioto ida y vuelta en billetes sueltos ronda los 28.000 ¥, así que en una ruta clásica el JR Pass ya no compensa casi nunca.</div>
+<h4 class="big-h4">Pases regionales: a veces, la jugada inteligente</h4>
+<p>Si tu ruta se concentra en una zona, un pase regional sale mucho más barato. Los principales, con precios de diciembre de 2026:</p>
+<div class="landscape-grid">
+<div class="info-card"><div class="info-card-title">Kansai Mini Pass</div><p><strong>3 días · 3.000 ¥</strong></p><p>Kioto, Osaka, Kobe y Nara en trenes JR locales y rápidos.</p></div>
+<div class="info-card"><div class="info-card-title">Kansai WIDE Area Pass</div><p><strong>5 días · 12.000 ¥</strong></p><p>Kansai hasta Okayama, Himeji, Kinosaki Onsen, Amanohashidate y Shirahama.</p></div>
+<div class="info-card"><div class="info-card-title">Kansai-Hiroshima Area Pass</div><p><strong>5 días · 17.000 ¥</strong></p><p>Shin-Osaka a Hiroshima en shinkansen, con ferri a Miyajima incluido.</p></div>
+<div class="info-card"><div class="info-card-title">Sanyo-San'in Area Pass</div><p><strong>7 días · 23.000 ¥</strong></p><p>De Shin-Osaka a Hakata (Fukuoka) y la costa de San'in: Tottori, Matsue, Izumo.</p></div>
+<div class="info-card"><div class="info-card-title">JR TOKYO Wide Pass</div><p><strong>3 días · 16.000 ¥</strong></p><p>Tokio y escapadas: Nikko, Hakone (parte JR), Kawaguchiko, Karuizawa, Izu.</p></div>
+<div class="info-card"><div class="info-card-title">JR EAST PASS</div><p><strong>5 días · 35.000 ¥ / 10 días · 50.000 ¥</strong></p><p>Todas las líneas JR East: Tokio, Tohoku (Sendai, Aomori), Nagano y Niigata.</p></div>
+<div class="info-card"><div class="info-card-title">Hokuriku Area Pass</div><p><strong>4 días · 7.000 ¥</strong></p><p>Toyama, Kanazawa y Fukui, con shinkansen sin reserva entre Tsuruga y Joetsu-Myoko.</p></div>
+<div class="info-card"><div class="info-card-title">Takayama-Hokuriku Pass</div><p><strong>5 días · 19.800 ¥</strong></p><p>Desde Nagoya u Osaka: Takayama, Shirakawa-go, Kanazawa y Toyama.</p></div>
+<div class="info-card"><div class="info-card-title">Hokkaido Rail Pass</div><p><strong>5 días · 22.000 ¥ / 7 · 28.000 ¥ / 10 · 37.000 ¥</strong></p><p>Sapporo, Otaru, Asahikawa, Hakodate y el resto de la isla (sin shinkansen).</p></div>
+<div class="info-card"><div class="info-card-title">JR Kyushu Rail Pass</div><p><strong>Todo Kyushu: 3 días · 22.000 ¥ / 5 · 24.000 ¥ / 7 · 26.000 ¥</strong></p><p>Fukuoka, Nagasaki, Kumamoto, Kagoshima… Hay versiones norte (15.000 ¥ / 3 días) y sur (12.000 ¥ / 3 días).</p></div>
+<div class="info-card"><div class="info-card-title">ALL SHIKOKU Rail Pass</div><p><strong>3 días · 15.000 ¥ / 7 · 23.000 ¥</strong></p><p>Toda Shikoku: Takamatsu, Matsuyama, Kochi y Tokushima.</p></div>
+<div class="info-card"><div class="info-card-title">JR-WEST All Area Pass</div><p><strong>7 días · 26.000 ¥</strong></p><p>Todo el oeste JR: Kansai, Hiroshima, Hakata y el Hokuriku hasta Joetsu-Myoko.</p></div>
+</div>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo · ¡IMPORTANTE!:</strong> antes de comprar ningún pase, suma tus trayectos sueltos. La mitad de las veces, billetes individuales y a correr.</div>
+
+<h3 id="ciudades" class="zone-heading">Moverse por las ciudades</h3>
+<p>Dentro de las ciudades, metro y trenes urbanos para todo. La llave es la <strong>tarjeta IC</strong>: una tarjeta recargable que acercas al torniquete al entrar y al salir, y te olvidas de billetes sueltos.</p>
+<p>Sirve también para pagar en konbinis y máquinas expendedoras. Y lo mejor: las 10 tarjetas principales funcionan unas en la zona de las otras, así que compra la de la ciudad donde aterrices.</p>
+<div class="grid">
+<div class="info-card"><div class="info-card-title">Suica</div><p><strong>Zona:</strong> Tokio y el este: Kanto, Sendai, Niigata, Nagano y Aomori.</p><p>La de JR East. En iPhone la llevas en la cartera del móvil.</p></div>
+<div class="info-card"><div class="info-card-title">PASMO</div><p><strong>Zona:</strong> área metropolitana de Tokio.</p><p>La de los metros y trenes privados de Tokio. Hace lo mismo que Suica.</p></div>
+<div class="info-card"><div class="info-card-title">ICOCA</div><p><strong>Zona:</strong> Kansai y el oeste: Osaka, Kioto, Kobe, Okayama, Hiroshima y Kanazawa.</p><p>La de JR West. Si aterrizas en Kansai, esta es la tuya.</p></div>
+<div class="info-card"><div class="info-card-title">PiTaPa</div><p><strong>Zona:</strong> Kansai (metros y trenes privados).</p><p>Es de pospago y pensada para residentes: como turista, quédate con ICOCA.</p></div>
+<div class="info-card"><div class="info-card-title">TOICA</div><p><strong>Zona:</strong> Nagoya y la región de Tokai (Shizuoka, Mie).</p><p>La de JR Central.</p></div>
+<div class="info-card"><div class="info-card-title">manaca</div><p><strong>Zona:</strong> Nagoya: metro, autobuses y trenes Meitetsu.</p><p>La compañera local de TOICA.</p></div>
+<div class="info-card"><div class="info-card-title">Kitaca</div><p><strong>Zona:</strong> Hokkaido: Sapporo, Otaru, Asahikawa y Hakodate.</p><p>Ojo: en pueblos pequeños de la isla aún no aceptan IC.</p></div>
+<div class="info-card"><div class="info-card-title">SUGOCA</div><p><strong>Zona:</strong> Kyushu: Fukuoka, Nagasaki, Kumamoto, Kagoshima, Oita y Miyazaki.</p><p>La de JR Kyushu.</p></div>
+<div class="info-card"><div class="info-card-title">nimoca</div><p><strong>Zona:</strong> Fukuoka y parte de Kyushu (tranvías de Nagasaki y Kumamoto).</p><p>La de los trenes y autobuses Nishitetsu.</p></div>
+<div class="info-card"><div class="info-card-title">Hayakaken</div><p><strong>Zona:</strong> metro de Fukuoka.</p><p>La tarjeta de la ciudad; funciona igual en el resto del país.</p></div>
+</div>
+<div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> la Suica en el móvil solo funciona bien en <strong>iPhone</strong>. Si tu Android lo compraste fuera de Japón, no te va a funcionar: compra al aterrizar la tarjeta física <strong>Welcome Suica</strong> en Narita o Haneda (sin depósito, válida 28 días, recargable en efectivo).</div>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> para dormir, mi criterio de siempre en ciudades grandes: <strong>cerca de una estación de una línea importante</strong>, para minimizar transbordos con maletas.</div>
+<div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad · el servicio de maletas (takkyubin):</strong> puedes enviar tus maletas de hotel a hotel y viajar ligero en tren.
+<ul>
+<li><strong>Cómo:</strong> lo pides en recepción el día antes (o en un konbini) y rellenas la etiqueta con el hotel de destino y la fecha.</li>
+<li><strong>Cuándo llega:</strong> al día siguiente, en la recepción del otro hotel.</li>
+<li><strong>Precio:</strong> unos 2.000-2.500 ¥ por maleta, según distancia y tamaño.</li>
+<li><strong>Ojo:</strong> avisa a los dos hoteles y no metas dentro lo que necesites esa noche.</li>
+</ul>
+En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: tú con tu mochila y a disfrutar.</div>
+</section>
+
+<section id="zonas" class="guide-section">
+<h2>4. Qué ver y hacer por zonas</h2>
+<p>Japón no cabe en una sola página, así que cada ciudad tiene su propia guía con transporte, barrios, sitios de interés y dónde dormir. Aquí tienes el resumen de cada una para que decidas cómo repartir tus días.</p>
+<div class="photo-card"><div class="photo-slot">📷 Hueco foto Tokio<br><small>img/japon/ciudad-tokio.jpeg</small></div><div>
+<div class="info-card-title">Tokio</div>
+<p>La capital que no se acaba: Shibuya y Shinjuku de neones, Asakusa y su templo Senso-ji, Harajuku, Akihabara, teamLab, miradores como Shibuya Sky y el Skytree… y la excursión a ver el monte Fuji desde la pagoda Chureito.</p>
+<p><strong>Días recomendados:</strong> 4-5. <a class="inline-link" href="/tokio">Ver la guía de Tokio →</a></p></div></div>
+<div class="photo-card"><div class="photo-slot">📷 Hueco foto Kioto<br><small>img/japon/ciudad-kioto.jpeg</small></div><div>
+<div class="info-card-title">Kioto</div>
+<p>El Japón tradicional: Fushimi Inari y sus miles de torii, Kiyomizu-dera, Higashiyama, Gion al atardecer, el bosque de bambú de Arashiyama y el pabellón dorado. Y sí, aquí está el omurice de Kichi Kichi que tanto os ha gustado.</p>
+<p><strong>Días recomendados:</strong> 3-4. <a class="inline-link" href="/kioto">Ver la guía de Kioto →</a></p></div></div>
+<div class="photo-card"><div class="photo-slot">📷 Hueco foto Osaka<br><small>img/japon/ciudad-osaka.jpeg</small></div><div>
+<div class="info-card-title">Osaka</div>
+<p>La cocina de Japón: Dotonbori y Namba para comer sin parar, su castillo, Shinsekai, Universal Studios y excursiones como Katsuo-ji y las cascadas de Minoh.</p>
+<p><strong>Días recomendados:</strong> 2-3, más si metes Universal. <a class="inline-link" href="/osaka">Ver la guía de Osaka →</a></p></div></div>
+<div class="photo-card"><div class="photo-slot">📷 Hueco foto Nara<br><small>img/japon/ciudad-nara.jpeg</small></div><div>
+<div class="info-card-title">Nara</div>
+<p>La excursión perfecta de un día desde Osaka o Kioto: ciervos campando a sus anchas, el Gran Buda del Todai-ji y santuarios entre bosque.</p>
+<p><strong>Días recomendados:</strong> 1, en excursión. <a class="inline-link" href="/nara">Ver la guía de Nara →</a></p></div></div>
+<div class="photo-card"><div class="photo-slot">📷 Hueco foto Hiroshima<br><small>img/japon/ciudad-hiroshima-miyajima.jpeg</small></div><div>
+<div class="info-card-title">Hiroshima y Miyajima</div>
+<p>Dos caras del mismo día: el Parque Memorial de la Paz en Hiroshima, que hay que visitar con calma y respeto, y la isla de Miyajima con su torii flotante, de lo más bonito que verás en Japón.</p>
+<p><strong>Días recomendados:</strong> 1, en excursión larga. <a class="inline-link" href="/hiroshima">Ver la guía de Hiroshima y Miyajima →</a></p></div></div>
+</section>
+
+<section id="probar" class="guide-section">
+<h2>5. Qué tienes que probar</h2>
+<p>Para mí, una parte importante de viajar es conocer la cultura del país en el que estás, y la gastronomía es la mejor manera que conozco para hacerlo.</p>
+<p>La cocina japonesa va mucho más allá del sushi: caldos que tardan horas, frituras ligerísimas, brasas, planchas y una obsesión sana por el producto de temporada. Y se come bien en casi cualquier sitio, del restaurante de barra al konbini de la esquina.</p>
+<h3 class="zone-heading">Platos típicos que no te puedes perder</h3>
+<p>Mi selección, sin separar por regiones: en la guía de cada ciudad te dejo los sitios concretos donde probarlos.</p>
+<div class="grid">
+<div class="info-card"><div class="info-card-title">🍣 Sushi</div><p>Pescado fresquísimo sobre arroz avinagrado. En barra, pieza a pieza, es otra liga.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en los mercados, como el exterior de Tsukiji en Tokio, desayunar sushi es lo normal.</div></div>
+<div class="info-card"><div class="info-card-title">🍜 Ramen</div><p>Fideos en caldo intenso, con huevo marinado y chashu. Cada región tiene el suyo.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> sorber los fideos haciendo ruido está bien visto: enfría y, dicen, sabe mejor.</div></div>
+<div class="info-card"><div class="info-card-title">🍳 Omurice</div><p>Tortilla jugosa sobre arroz frito con pollo y kétchup, a menudo con salsa demi-glace por encima. En los sitios buenos la tortilla se abre sobre el arroz como una cascada.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es cocina <em>yoshoku</em>, la occidental a la japonesa: el nombre mezcla «omelette» y «rice».</div></div>
+<div class="info-card"><div class="info-card-title">🐙 Takoyaki</div><p>Bolitas de masa con pulpo, salsa dulce y copos de bonito que bailan con el calor.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es el bocado callejero por excelencia de Osaka. Cuidado, quema de verdad.</div></div>
+<div class="info-card"><div class="info-card-title">🥞 Okonomiyaki</div><p>La «pizza japonesa» de col y masa a la plancha, con lo que quieras encima.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en Hiroshima lo hacen por capas, con fideos dentro. Rivalidad sana con Osaka.</div></div>
+<div class="info-card"><div class="info-card-title">🍤 Tempura</div><p>Marisco y verduras con un rebozado tan ligero que casi no existe.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> llegó con los portugueses en el siglo XVI y Japón la hizo suya.</div></div>
+<div class="info-card"><div class="info-card-title">🍱 Tonkatsu</div><p>Chuleta de cerdo empanada y crujiente, con col rallada y salsa espesa.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> se corta en tiras para comerlo con palillos, sin cuchillo.</div></div>
+<div class="info-card"><div class="info-card-title">🍢 Yakitori</div><p>Brochetas de pollo a la brasa, con sal o salsa tare. Imprescindible en un izakaya.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> se aprovecha todo el pollo: muslo, piel, albóndigas (tsukune)…</div></div>
+<div class="info-card"><div class="info-card-title">🍛 Curry japonés</div><p>Espeso, dulzón y reconfortante, con arroz y a menudo tonkatsu encima.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es comida casera de diario, no un plato «exótico» para ellos.</div></div>
+<div class="info-card"><div class="info-card-title">🍵 Matcha y dulces</div><p>Té verde batido, mochi, melonpan recién hecho y la tarta de queso de Rikuro en Osaka.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en Kioto el matcha está en todo: helados, tiramisú y hasta fideos.</div></div>
+<div class="info-card"><div class="info-card-title">🏪 Cena de konbini</div><p>Onigiri, sándwich de huevo, pollo frito y un postre. En Japón, otro nivel.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> el onigiri se abre con un sistema de tres pasos para que el alga quede crujiente.</div></div>
+<div class="info-card"><div class="info-card-title">🥩 Wagyu</div><p>Ternera con grasa infiltrada que se deshace en la boca. Un capricho una vez en el viaje.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> Kobe es la marca famosa, pero hay wagyu excelente en todo el país.</div></div>
+</div>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> muchos restaurantes buenos son pequeños y no aceptan reserva online. Ve a horas raras, apunta tu nombre en la lista de la puerta y ten paciencia: la cola suele merecer la pena. Y si hay máquina expendedora en la entrada, se pide ahí antes de sentarte.</div>
+</section>
+
+<section id="rutas" class="guide-section">
+<h2>6. Rutas recomendadas</h2>
+<p>Japón tiene mucho que ofrecerte y organizar bien los desplazamientos es fundamental. Te propongo varias zonas y rutas que puedes combinar según los días de los que dispongas, tus preferencias y el ritmo que quieras llevar.</p>
+<p>No tienes que seguirlas al pie de la letra: elige tus visitas favoritas y crea tu propio recorrido.</p>
+<h3 id="rutas-zonas" class="zone-heading">Organiza tu viaje por zonas</h3>
+<p>Mi recomendación es establecer varias bases para alojarte y explorar los lugares cercanos desde cada una. Así evitarás cambiar constantemente de hotel y pasar demasiadas horas en tren.</p>
+<div class="grid">
+<div class="info-card"><div class="info-card-title">Tokio</div><p><strong>Tiempo recomendado: 4-5 días</strong></p><p>La base del principio: barrios, miradores, teamLab y la excursión al Fuji.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Asakusa, Shibuya, Shinjuku, Harajuku, Akihabara, Tsukiji.</p></div></div>
+<div class="info-card"><div class="info-card-title">Kioto</div><p><strong>Tiempo recomendado: 3-4 días</strong></p><p>La base tradicional, para templos y callejuelas sin prisas.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Fushimi Inari, Kiyomizu-dera, Higashiyama, Gion, Arashiyama.</p></div></div>
+<div class="info-card"><div class="info-card-title">Osaka</div><p><strong>Tiempo recomendado: 2-3 días</strong></p><p>Para cerrar comiendo y, si te apetece, un día de Universal Studios.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Dotonbori, Namba, castillo, Shinsekai, Kuromon.</p></div></div>
+<div class="info-card"><div class="info-card-title">Excursiones de un día</div><p><strong>Nara</strong> desde Osaka o Kioto. <strong>Hiroshima y Miyajima</strong> en tren bala desde Kioto u Osaka. <strong>Fuji</strong> desde Tokio si el día acompaña.</p></div>
+</div>
+<p>Y ojo, que Japón es mucho más que mi ruta: esta guía es para todos los turistas, no solo para los que vean lo mismo que yo. Salvo Hiroshima y Miyajima, que sí hice en excursión desde Kioto, estas otras ciudades y regiones no formaron parte de mi viaje; te las dejo como bases o excursiones para que montes el tuyo:</p>
+<div class="grid">
+<div class="info-card"><div class="info-card-title">Hakone</div><p><strong>Tiempo recomendado: 1 día en excursión, o 1 noche</strong></p><p>Desde Tokio: onsen, lago Ashi con vistas al Fuji y el museo al aire libre. Dormir allí, en ryokan con baño termal, es el plan redondo.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>lago Ashi, santuario Hakone, valle volcánico Owakudani, Museo al Aire Libre.</p></div></div>
+<div class="info-card"><div class="info-card-title">Kanazawa</div><p><strong>Tiempo recomendado: 1-2 días</strong></p><p>La «pequeña Kioto» de la costa del mar de Japón, en shinkansen directo desde Tokio: jardín Kenroku-en, barrio samurái y geishas sin las multitudes de Kioto.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Kenroku-en, castillo, Nagamachi, Higashi Chaya, mercado Omicho.</p></div></div>
+<div class="info-card"><div class="info-card-title">Takayama y Shirakawa-go</div><p><strong>Tiempo recomendado: 1-2 días</strong></p><p>Los Alpes japoneses: pueblo de época Edo, sake y ternera Hida, con la excursión a las casas de tejado de paja de Shirakawa-go.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Sanmachi Suji, mercados de la mañana, Shirakawa-go, onsen de Hirayu.</p></div></div>
+<div class="info-card"><div class="info-card-title">Hiroshima y Miyajima</div><p><strong>Tiempo recomendado: 1 día largo, o 1-2 con noche</strong></p><p>Yo la hice en excursión en tren bala desde Kioto. Si te quedas a dormir, Miyajima al atardecer, sin excursiones, es otra cosa.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Parque Memorial de la Paz, cúpula Genbaku, torii flotante de Itsukushima, monte Misen.</p></div></div>
+<div class="info-card"><div class="info-card-title">Nagoya</div><p><strong>Tiempo recomendado: 1-2 días</strong></p><p>Base práctica entre Tokio y Kioto, y puerta a Takayama: castillo, museos de Toyota y una cocina propia que merece parada.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>castillo de Nagoya, Museo Toyota, santuario Atsuta, miso katsu e hitsumabushi.</p></div></div>
+<div class="info-card"><div class="info-card-title">Fukuoka</div><p><strong>Tiempo recomendado: 1-2 días, como base de Kyushu</strong></p><p>La ciudad de los puestos callejeros (yatai) y el ramen tonkotsu. Desde aquí saltas a Nagasaki, Kumamoto o Beppu.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>yatai de Nakasu, santuario Kushida, Ohori Park, Dazaifu.</p></div></div>
+<div class="info-card"><div class="info-card-title">Sapporo y Hokkaido</div><p><strong>Tiempo recomendado: 2-4 días</strong></p><p>La isla del norte: nieve y festival de esculturas en invierno, naturaleza y marisco en verano. Mejor en avión desde Tokio u Osaka.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Sapporo, Otaru, Asahikawa, Furano, Noboribetsu Onsen.</p></div></div>
+<div class="info-card"><div class="info-card-title">Okinawa</div><p><strong>Tiempo recomendado: 3-5 días</strong></p><p>El Japón de playa y buceo, con cultura propia, distinta a la de Honshu. En avión, y mejor de abril a octubre evitando tifones.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Naha, castillo Shuri, acuario Churaumi, islas Kerama.</p></div></div>
+</div>
+<h3 id="dias" class="zone-heading">¿Cuántos días necesitas?</h3>
+<ul>
+<li><strong>7 días:</strong> Tokio (3-4) + Kioto (2-3) con una escapada a Nara u Osaka. Justo, pero se hace.</li>
+<li><strong>10 días:</strong> Tokio 4, Kioto 3, Osaka 2 y Nara en el día. La ruta equilibrada.</li>
+<li><strong>13-14 días:</strong> la mía. Añades Hiroshima y Miyajima, Universal Studios y días sin prisas.</li>
+<li><strong>15 días o más:</strong> puedes meter Hokkaido, Kyushu o los Alpes japoneses con calma.</li>
+</ul>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> no intentes verlo todo. Es preferible disfrutar de menos lugares que pasar buena parte del viaje en trenes.</div>
+<h3 id="alojamiento" class="zone-heading">Tipos de alojamiento</h3>
+<p>Estas son las opciones que vas a encontrar, para que elijas con cabeza en cada ciudad:</p>
+<div class="grid">
+<div class="info-card"><div class="card-photo">📷 Hueco foto Business hotel<br><small>img/japon/alojamiento-business-hotel.jpeg</small></div><div class="info-card-title">🏨 Business hotel</div><p>El clásico hotel de negocios japonés: habitación pequeña pero impecable, buena cama y precio contenido. En ciudades grandes, búscalo cerca de una estación de una línea importante.</p></div>
+<div class="info-card"><div class="card-photo">📷 Hueco foto Ryokan<br><small>img/japon/alojamiento-ryokan.jpeg</small></div><div class="info-card-title">🏯 Ryokan</div><p>La posada tradicional: tatami, futón y, en muchos, cena y desayuno incluidos. Más caro, pero una noche merece la pena.</p></div>
+<div class="info-card"><div class="card-photo">📷 Hueco foto Hostal o cápsula<br><small>img/japon/alojamiento-hostal-capsula.jpeg</small></div><div class="info-card-title">🛏️ Hostal o cápsula</div><p>Lo más barato para presupuestos ajustados. La cápsula es una experiencia en sí misma, aunque para varias noches cansa.</p></div>
+<div class="info-card"><div class="card-photo">📷 Hueco foto Apartamento<br><small>img/japon/alojamiento-apartamento.jpeg</small></div><div class="info-card-title">🏠 Apartamento</div><p>Si sois varios o te quedas muchos días en la misma ciudad, la cocina y la lavadora se agradecen un montón.</p></div>
+<div class="info-card"><div class="card-photo">📷 Hueco foto Machiya en Kioto<br><small>img/japon/alojamiento-machiya-kioto.jpeg</small></div><div class="info-card-title">🌸 Machiya en Kioto</div><p>Casas tradicionales de madera reconvertidas en alojamiento. Dormir en una es como meterte dentro de la postal.</p></div>
+<div class="info-card"><div class="card-photo">📷 Hueco foto Onsen con alojamiento<br><small>img/japon/alojamiento-onsen.jpeg</small></div><div class="info-card-title">♨️ Onsen con alojamiento</div><p>Ryokan con aguas termales propias: baño, cena tradicional y a dormir como un tronco.</p></div>
+</div>
+<div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> muchas ciudades cobran una tasa de alojamiento por persona y noche, a veces no incluida en el precio que ves al reservar. En Kioto subió en marzo de 2026: de 200 a 400 ¥ en hoteles normales, y hasta 10.000 ¥ en habitaciones de lujo. No te arruina el viaje, pero que no te pille por sorpresa en recepción.</div>
+<h3 id="mi-ruta" class="zone-heading">Mi ruta por Japón (13 días)</h3>
+<p>Esta fue la ruta que seguí durante mi viaje, del 25 de junio al 7 de julio de 2025, entrando por Tokio y saliendo por Osaka. Puedes utilizarla como referencia o adaptarla a tus gustos.</p>
+<div class="route-day route-flex"><div><strong>Tokio · 5 días</strong><ul><li>Harajuku y Shibuya.</li><li>Senso-ji, Ueno, Akihabara, Palacio Imperial y Roppongi.</li><li>Excursión a Shimoyoshida a ver el Fuji desde la pagoda Chureito y Shibuya Sky de noche.</li><li>Shinjuku e Ikebukuro.</li><li>Cierre con teamLab, Odaiba, Ginza, Tsukiji y el Skytree.</li></ul></div><div class="photo-slot route-photo">📷 Hueco foto mía Tokio (derecha)<br><small>img/japon/ruta-tokio-javier.jpeg</small></div></div>
+<div class="route-day route-flex"><div><strong>Osaka · 4 días</strong><ul><li>Castillo, mercado Kuromon, Namba y Dotonbori.</li><li>Día completo en Universal Studios.</li><li>Excursión a Nara.</li><li>Katsuo-ji con las cascadas de Minoh, antes de Umeda.</li></ul></div><div class="photo-slot route-photo">📷 Hueco foto mía Osaka (derecha)<br><small>img/japon/ruta-osaka-javier.jpeg</small></div></div>
+<div class="route-day route-flex"><div><strong>Kioto · 4 días</strong><ul><li>Fushimi Inari, Kiyomizu-dera e Higashiyama.</li><li>Ginkaku-ji y el Paseo del Filósofo, Pontocho y Gion.</li><li>Excursión a Hiroshima y Miyajima.</li><li>Vuelo de vuelta desde Osaka.</li></ul></div><div class="photo-slot route-photo">📷 Hueco foto mía Kioto (derecha)<br><small>img/japon/ruta-kioto-javier.jpeg</small></div></div>
+<p>Esta es mi experiencia y una forma de organizar el recorrido, pero cada viaje es diferente. ¡Adapta la ruta a tus gustos y disfruta de Japón a tu manera!</p>
+</section>
+
+<section id="antes" class="guide-section">
+<h2>7. Antes de descubrir Japón</h2>
+<p>Un repaso rápido a lo que conviene tener presente en el día a día para moverte con respeto, evitar sustos tontos y cuidarte durante el viaje.</p>
+<h3 id="cultura" class="zone-heading">Cultura y costumbres</h3>
+<h4>Silencio, colas y orden</h4>
+<p>En trenes y metro se habla bajito y no se hacen llamadas. Las colas se respetan a rajatabla, también para subir al tren, donde hay marcas en el suelo para esperar.</p>
+<h4>Templos y santuarios</h4>
+<p>Haz una pequeña reverencia al entrar, no fotografíes donde lo prohíban y sigue el ritual de purificación si te apetece participar, con respeto. Zapatos fuera donde te lo pidan.</p>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> los palillos, con respeto: no los claves en vertical en el arroz ni pases comida de palillo a palillo; son gestos de funeral y quedan fatal.</div>
+<h4>Basura</h4>
+<p>Apenas hay papeleras en la calle: lleva una bolsita en la mochila y tira la basura en el hotel o en un konbini. Si comes algo de un puesto, lo suyo es quedarte junto al puesto y devolverle el envoltorio.</p>
+<h4>Propina</h4>
+<p>Propinas, ninguna: ni en restaurantes ni en taxis; el buen servicio viene de serie y dejar dinero de más puede incomodar. Al pagar, el dinero va en la bandejita junto a la caja, no en la mano.</p>
+<h4>Seis palabras que te abren puertas</h4>
+<p>Nadie espera que hables japonés, pero estas seis cuestan cero y sacan sonrisas:</p>
+<div class="words">
+<div><b>Konnichiwa</b> — hola<small>se pronuncia: kon-ní-chi-wa</small></div><div><b>Arigato gozaimasu</b> — muchas gracias<small>se pronuncia: a-ri-gá-to go-zái-mas</small></div>
+<div><b>Sumimasen</b> — perdón / disculpe<small>se pronuncia: su-mi-má-sen</small></div><div><b>Onegaishimasu</b> — por favor<small>se pronuncia: o-ne-gái-shi-mas</small></div>
+<div><b>Itadakimasu</b> — antes de comer<small>se pronuncia: i-ta-da-ki-más</small></div><div><b>Gochisosama</b> — al terminar de comer<small>se pronuncia: go-chi-so-sá-ma</small></div>
+</div>
+<div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> al entrar en una tienda te gritarán «¡irasshaimase!» (bienvenido). No hace falta contestar nada: una sonrisita y listo.</div>
+<h3 id="experiencias" class="zone-heading">Tres experiencias que te recomiendo vivir ✨</h3>
+<div class="grid">
+<div class="info-card"><div class="info-card-title">🏯 Dormir en un ryokan</div><p>Tatami, futón y desayuno tradicional. Una noche basta para vivirlo.</p></div>
+<div class="info-card"><div class="info-card-title">♨️ Bañarte en un onsen</div><p>Se entra desnudo y separado por sexos. Ducha antes, toalla fuera del agua y a relajarse. Ojo si llevas tatuajes: en algunos aún ponen pegas.</p></div>
+<div class="info-card"><div class="info-card-title">👘 Vestirte de kimono</div><p>Yo lo hice en Kioto y te lo recomiendo sin dudar: te ayudan a ponértelo y las fotos salen espectaculares.</p></div>
+</div>
+<h3 id="seguridad" class="zone-heading">Seguridad</h3>
+<h4>Un país muy seguro, con sentido común</h4>
+<p>Japón es de los países más seguros para viajar: puedes moverte de noche por las ciudades sin problema. Aun así, mochila cerrada en zonas muy concurridas y objetos de valor controlados, como en cualquier sitio.</p>
+<h4>Terremotos y tifones</h4>
+<p>Los temblores pequeños son frecuentes y la gente ni se inmuta. Si suena una alerta en el móvil, sigue las indicaciones del personal y aléjate de estanterías y cristales. En época de tifones (agosto-septiembre), deja algún día de margen en la ruta.</p>
+<div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> instálate la app Safety tips, la oficial para visitantes: avisa de terremotos, tsunamis y temporales en tu idioma.</div>
+<h3 id="salud" class="zone-heading">Salud</h3>
+<h4>Agua y comida</h4>
+<p>El agua del grifo es potable en todo Japón y la higiene alimentaria es altísima. Come sin miedo, también en puestos callejeros con cola.</p>
+<h4>Calor y humedad en verano</h4>
+<p>El riesgo real de julio y agosto es el golpe de calor. Agua siempre encima, sombra en las horas centrales y bebida isotónica de konbini si te notas flojo.</p>
+<h4>Asistencia médica</h4>
+<p>Si tienes síntomas importantes o persistentes, busca atención sanitaria y contacta con tu seguro de viaje. Por eso el seguro no es opcional.</p>
+
+<h3 id="compras" class="zone-heading">Compras 🛍️</h3>
+<p>Comprar en Japón es casi una actividad más del viaje. Estas son las tiendas que vas a ver por todas partes y para qué sirve cada una:</p>
+<h4>La cultura del konbini</h4>
+<p>Las tiendas de conveniencia abren 24 horas y son mucho más que una tienda: comida lista sorprendentemente buena, cajeros, baños, impresoras, entradas y hasta envío de maletas.</p>
+<div class="grid">
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">7-Eleven</div><p>El más extendido. Su cajero Seven Bank es el que mejor acepta tarjetas extranjeras.</p><div class="logo-slot">Hueco logo 7-Eleven<br><small>img/japon/logo-7-eleven.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">FamilyMart</div><p>Famoso por su pollo frito (Famichiki) y sus dulces.</p><div class="logo-slot">Hueco logo FamilyMart<br><small>img/japon/logo-familymart.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Lawson</div><p>Su tarta de queso y sus postres tienen legión de fans. También vende entradas de conciertos y museos.</p><div class="logo-slot">Hueco logo Lawson<br><small>img/japon/logo-lawson.png</small></div></div>
+</div>
+<h4>Supermercados</h4>
+<p>Para fruta, dulces y cenas de hotel, busca un supermercado de barrio: más barato que el konbini y con bandejas de sushi y comida preparada que, a última hora de la tarde, bajan de precio con pegatinas de descuento.</p>
+<p>Las cadenas más comunes que vas a encontrar:</p>
+<ul>
+<li><strong>AEON:</strong> la más grande; supermercados y centros comerciales enormes por todo el país.</li>
+<li><strong>Ito-Yokado:</strong> la clásica de barrio, muy presente en Tokio y alrededores.</li>
+<li><strong>Seiyu:</strong> precios bajos, del grupo Walmart; mucho en zonas residenciales.</li>
+<li><strong>Life:</strong> muy extendida en Kansai (Osaka, Kioto) y también en Tokio.</li>
+<li><strong>OK Store:</strong> de las más baratas, sobre todo en el área de Tokio.</li>
+<li><strong>Gyomu Super:</strong> formato mayorista, ideal para dulces y productos a granel a buen precio.</li>
+</ul>
+<h4>Daiso y Don Quijote</h4>
+<div class="grid2">
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Daiso</div><p>La tienda de todo a 100 yenes (más impuestos): papelería, cocina, souvenirs y cosas que no sabías que necesitabas.</p><div class="logo-slot">Hueco logo Daiso<br><small>img/japon/logo-daiso.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Don Quijote (Donki)</div><p>El caos organizado: cosmética, dulces, electrónica y recuerdos a precios bajos, muchas veces 24 horas. Perfecto para el tax free.</p><div class="logo-slot">Hueco logo Don Quijote (Donki)<br><small>img/japon/logo-don-quijote.png</small></div></div>
+</div>
+<h4>Tiendas de ropa: Uniqlo y GU</h4>
+<div class="grid2">
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Uniqlo</div><p>El básico japonés: camisetas, térmicos de invierno (HEATTECH) y ropa fresca de verano (AIRism) a buen precio. Si te falta algo en la maleta, aquí lo resuelves.</p><div class="logo-slot">Hueco logo Uniqlo<br><small>img/japon/logo-uniqlo.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">GU</div><p>La hermana pequeña de Uniqlo: aún más barata y muy de tendencia. Perfecta para renovar básicos sin que duela la tarjeta.</p><div class="logo-slot">Hueco logo GU<br><small>img/japon/logo-gu.png</small></div></div>
+</div>
+<h4>Segunda mano: el paraíso friki</h4>
+<p>Japón cuida la segunda mano como nadie: todo limpio, revisado y con su caja. Para libros, consolas, videojuegos, juguetes y cartas:</p>
+<div class="grid">
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Hard Off</div><p>Electrónica, consolas retro, instrumentos y cámaras de segunda mano.</p><div class="logo-slot">Hueco logo Hard Off<br><small>img/japon/logo-hard-off.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Hobby Off</div><p>Figuras, juguetes, cartas coleccionables y merchandising anime.</p><div class="logo-slot">Hueco logo Hobby Off<br><small>img/japon/logo-hobby-off.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Mandarake</div><p>El templo del manga, anime y coleccionismo, con tiendas enormes en Nakano y Akihabara.</p><div class="logo-slot">Hueco logo Mandarake<br><small>img/japon/logo-mandarake.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Surugaya</div><p>Videojuegos, cartas, figuras y doujinshi a precios muy buenos.</p><div class="logo-slot">Hueco logo Surugaya<br><small>img/japon/logo-surugaya.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Super Potato</div><p>El paraíso retro de Akihabara: consolas y videojuegos clásicos de todas las épocas, para mirar y para llevarte.</p><div class="logo-slot">Hueco logo Super Potato<br><small>img/japon/logo-super-potato.png</small></div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 112 112"><path d="M26 36 L86 36 L92 96 C92.4 101.5 88.5 106 83 106 L29 106 C23.5 106 19.6 101.5 20 96 Z" fill="#ffffff" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><g transform="rotate(-3 56 70)"><path d="M28 40 L84 40 L89 95 C89.3 99.5 86 103 81.5 103 L30.5 103 C26 103 22.7 99.5 23 95 Z" fill="#0f766e" stroke="#123c38" stroke-width="3" stroke-linejoin="round"/><path d="M42 40 C42 24 70 24 70 40" fill="none" stroke="#123c38" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><circle cx="70" cy="48" r="3.4" fill="#f4c567" stroke="#123c38" stroke-width="2"/><path d="M38 68 L74 68 L70 88 L42 88 Z" fill="#fff3d9" stroke="#123c38" stroke-width="2.4" stroke-linejoin="round"/><circle cx="56" cy="78" r="5" fill="#e86f64" stroke="#123c38" stroke-width="2"/></g></svg></div><div class="info-card-title">Book Off</div><p>Libros y manga de segunda mano baratísimos, también algo de juegos y música.</p><div class="logo-slot">Hueco logo Book Off<br><small>img/japon/logo-book-off.png</small></div></div>
+</div>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> guarda hueco en la maleta. Entre Donki, Daiso y la segunda mano, volverás con más de lo que trajiste 😅 Y recuerda el proceso tax free del apartado 2.</div>
+</section>
+
+<section id="recursos" class="guide-section">
+<h2>8. Enlaces y recursos útiles</h2>
+<p>Todo lo que te ayuda a aterrizar este viaje con calma: el mapa para guardar, lo que yo uso para viajar cubierto y conectado, y las apps que conviene llevar en el móvil.</p>
+<h3 id="mapa-recursos" class="zone-heading">Mapa de Japón</h3>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><span class="tag">LISTO PARA GUARDAR</span><div class="info-card-title">Mis sitios guardados en Google Maps</div>
+<p>He reunido en un mapa los templos, barrios, miradores y puntos de interés de la guía para que puedas consultarlo sobre la marcha o guardarlo en tu cuenta.</p>
+<p class="hueco-note">🗺️ Hueco enlace: mi mapa de Japón en Google Maps, pendiente de crear y enlazar aquí.</p>
+<div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> ábrelo desde el móvil con tu sesión de Google iniciada y pulsa en Seguir o Guardar para tener los pines siempre a mano, incluso sin cobertura si descargas el mapa de la zona.</div></div>
+<h3 id="seguro-conexion" class="zone-heading">Seguro y conexión para el viaje</h3>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true"><svg viewBox="0 0 110 116"><use href="#sticker-shield-svg"></use></svg></div><span class="tag">5 % DTO. ADICIONAL</span><div class="info-card-title">Seguro de viaje con Heymondo</div>
+<p>En un destino donde los traslados son largos y una urgencia médica sin cobertura sale muy cara, llevar un buen seguro da mucha tranquilidad. Desde aquí tienes un 5 % de descuento adicional.</p>
+<div class="custom-widget-card" role="region" aria-label="Calculadora de seguro Heymondo">
         <div class="widget-logo-center"><img src="img/japon/logo-heymondo.jpeg" alt="Logo de Heymondo" /></div>
         <div class="custom-widget-heading">Calcula tu seguro de viaje con 5 % dto.</div>
         <div class="custom-widget-sub">Elige tus fechas y viajeros y te llevamos directo a Heymondo</div>
@@ -1557,113 +2132,49 @@
             <select id="heymondoType" class="widget-input"><option value="viaje" selected>Viaje / Tranquilidad</option><option value="top">Viaje Top</option><option value="premium">Viaje Premium</option></select></div>
         </div>
         <div class="widget-cta-wrap"><a id="heymondoCtaLink" class="btn-heymondo" href="https://heymondo.es/?utm_medium=Afiliado&amp;utm_source=PUROTURISTEO&amp;utm_campaign=PRINCIPAL&amp;cod_descuento=PUROTURISTEO&amp;ag_campaign=BLOGJAPON&amp;agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw" target="_blank" rel="noopener">Calcular precio en Heymondo →</a></div>
-      </div></article>
-      <p><strong>Enchufes:</strong> Japón usa clavijas tipo A y 100 V. Lleva adaptador; la mayoría de cargadores de móvil y cámara funcionan sin problema con ese voltaje.</p>
-      <!-- PENDIENTE JAVIER: presupuesto orientativo de su viaje (vuelos, hoteles, trenes) si quiere publicarlo -->
-    </section>
-
-    <section id="llegar-moverse" class="guide-section">
-      <h2>3. Cómo llegar y moverse</h2>
-      <h3 id="volar-japon" class="zone-heading">Volar a Japón</h3>
-      <p>Desde España no hay vuelo directo, así que tocará una escala. El truco que usé yo y que te recomiendo valorar es la <strong>ruta abierta</strong>: entrar por Tokio y salir por Osaka (o al revés). Así no pierdes un día volviendo sobre tus pasos y la ruta queda en línea recta.</p>
-      <!-- PENDIENTE JAVIER: aeropuertos y aerolíneas de su viaje (llegada Tokio, salida Osaka) -->
-      <h3 id="trenes" class="zone-heading">Trenes: shinkansen y JR Pass</h3>
-      <p>Entre ciudades manda el <strong>shinkansen</strong>, el tren bala: puntual al minuto, cómodo y con vistas. Tokio–Kioto/Osaka son unas dos horas y media que se pasan volando, nunca mejor dicho.</p>
-      <p>¿Y el famoso <strong>JR Pass</strong>? Tras la subida de precios de 2023 ya no compensa casi nunca en una ruta clásica como la de esta guía: suele salir mejor comprar los billetes sueltos. Haz números con tus trayectos concretos antes de comprarlo, y ojo, que los trenes más rápidos (Nozomi) quedan fuera del pase o llevan suplemento.</p>
-      <!-- PENDIENTE JAVIER: ¿usó JR Pass o billetes sueltos? ¿reservó asientos con antelación? -->
-      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> en el shinkansen Tokio–Kioto/Osaka siéntate en el lado derecho en el sentido de la marcha si quieres intentar ver el monte Fuji por la ventanilla.</div>
-      <h3 id="moverse-ciudades" class="zone-heading">Moverse por las ciudades</h3>
-      <p>Dentro de las ciudades, metro y trenes urbanos para todo. Hazte con una <strong>tarjeta IC</strong> (Suica, Pasmo o la equivalente de cada región, también en el móvil): pagas acercándola al torniquete y te olvidas de billetes sueltos. Sirve además para pagar en konbini y máquinas expendedoras.</p>
-      <p>Para dormir, mi criterio de siempre en ciudades grandes: <strong>cerca de una estación de una línea importante</strong>, para minimizar transbordos con maletas y llegar a todo sin rodeos. En la guía de cada ciudad te digo qué zonas cumplen eso.</p>
-      <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><span class="spot-block-label">Curiosidad:</span> en Japón puedes enviar tus maletas de hotel a hotel con el servicio takkyubin y viajar ligero en tren. Cuesta poco y te cambia la vida en días de cambio de ciudad.</div>
-    </section>
-
-    <section id="zonas" class="guide-section">
-      <h2>4. Qué ver y hacer por zonas</h2>
-      <p>Japón no cabe en una sola página, así que cada ciudad tiene su propia guía con transporte, barrios, sitios de interés y dónde dormir. Aquí tienes el resumen de cada una para que decidas cómo repartir tus días.</p>
-      <a class="city-card" id="ciudad-tokio" href="/tokio">
-        <img src="img/japon/ciudad-tokio.jpeg" alt="Cruce de Shibuya en Tokio de noche" />
-        <div class="city-card-body"><div class="city-card-title">Tokio</div>
-        <p>La capital que no se acaba: Shibuya y Shinjuku de neones, Asakusa y su templo Sensō-ji, Harajuku, Akihabara, teamLab, miradores como Shibuya Sky y el Skytree… y la excursión a ver el monte Fuji desde la pagoda Chureito. Dedícale al menos 4 o 5 días.</p>
-        <span class="city-card-link">Ver la guía de Tokio →</span></div></a>
-      <a class="city-card" id="ciudad-kioto" href="/kioto">
-        <img src="img/japon/ciudad-kioto.jpeg" alt="Callejuela tradicional de Kioto con pagoda al fondo" />
-        <div class="city-card-body"><div class="city-card-title">Kioto</div>
-        <p>El Japón tradicional: Fushimi Inari y sus miles de torii, Kiyomizu-dera, Higashiyama, Gion al atardecer, el bosque de bambú de Arashiyama y el pabellón dorado. Y sí, aquí está el omurice de Kichi Kichi que tanto os ha gustado. Con 3 o 4 días vas bien.</p>
-        <span class="city-card-link">Ver la guía de Kioto →</span></div></a>
-      <a class="city-card" id="ciudad-osaka" href="/osaka">
-        <img src="img/japon/ciudad-osaka.jpeg" alt="Dotonbori en Osaka con el cartel de Glico" />
-        <div class="city-card-body"><div class="city-card-title">Osaka</div>
-        <p>La cocina de Japón: Dotonbori y Namba para comer sin parar, su castillo, Shinsekai, Universal Studios y excursiones como Katsuo-ji y las cascadas de Minoh. Dos o tres días, más si metes Universal.</p>
-        <span class="city-card-link">Ver la guía de Osaka →</span></div></a>
-      <a class="city-card" id="ciudad-nara" href="/nara">
-        <img src="img/japon/ciudad-nara.jpeg" alt="Ciervos en el parque de Nara frente al templo Tōdai-ji" />
-        <div class="city-card-body"><div class="city-card-title">Nara</div>
-        <p>La excursión perfecta de un día desde Osaka o Kioto: ciervos campando a sus anchas, el Gran Buda del Tōdai-ji y santuarios entre bosque. Se ve en una jornada tranquila.</p>
-        <span class="city-card-link">Ver la guía de Nara →</span></div></a>
-      <a class="city-card" id="ciudad-hiroshima" href="/hiroshima">
-        <img src="img/japon/ciudad-hiroshima-miyajima.jpeg" alt="Torii flotante de Miyajima sobre el mar" />
-        <div class="city-card-body"><div class="city-card-title">Hiroshima y Miyajima</div>
-        <p>Dos caras del mismo día: el Parque Memorial de la Paz en Hiroshima, que hay que visitar con calma y respeto, y la isla de Miyajima con su torii flotante, de lo más bonito que verás en Japón.</p>
-        <span class="city-card-link">Ver la guía de Hiroshima y Miyajima →</span></div></a>
-    </section>
-
-    <section id="que-probar" class="guide-section">
-      <h2>5. Qué tienes que probar</h2>
-      <p>En Japón se come bien en casi cualquier sitio, y cada ciudad tiene su especialidad. Esto es lo imprescindible, y en la guía de cada ciudad te dejo los sitios concretos.</p>
-      <ul>
-        <li><strong>Sushi y mercados:</strong> el mercado exterior de Tsukiji en Tokio o Kuromon en Osaka para probar de todo a bocados.</li>
-        <li><strong>Ramen:</strong> cada región tiene el suyo; entra donde haya cola de japoneses y no fallarás.</li>
-        <li><strong>Osaka:</strong> takoyaki (bolitas de pulpo), okonomiyaki (la «pizza» japonesa) y la tarta de queso de Rikuro Ojisan recién horneada.</li>
-        <li><strong>Kioto:</strong> tonkatsu, matcha en todas sus formas… y el omurice de Kichi Kichi, que merece su propio apartado en la guía de Kioto.</li>
-        <li><strong>Dulces y konbini:</strong> melonpan recién hecho, mochi, y la experiencia de cenar un día a base de konbini, que en Japón es otro nivel.</li>
-      </ul>
-      <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> muchos restaurantes buenos son pequeños y no aceptan reserva online. Ve a horas raras, apunta tu nombre en la lista de la puerta y ten paciencia: la cola suele merecer la pena.</div>
-      <!-- PENDIENTE JAVIER: veredictos de los sitios que probó (Mizuno, Acchichi Honpo, Rikuro, Katsukura, Kagetsudo, Kua Aina) -->
-    </section>
-
-    <section id="rutas" class="guide-section">
-      <h2>6. Rutas recomendadas</h2>
-      <h3 id="rutas-zonas" class="zone-heading">Organiza tu viaje por zonas</h3>
-      <p>La ruta clásica tiene tres bases: <strong>Tokio</strong> al principio, <strong>Kioto</strong> como base tradicional y <strong>Osaka</strong> para cerrar comiendo. Nara e Hiroshima con Miyajima entran como excursiones de un día desde Kioto u Osaka, y el Fuji como excursión desde Tokio si el tiempo acompaña.</p>
-      <h3 id="cuantos-dias" class="zone-heading">¿Cuántos días necesitas?</h3>
-      <ul>
-        <li><strong>7 días:</strong> Tokio (3-4) + Kioto (2-3) con una escapada a Nara u Osaka. Justo, pero se hace.</li>
-        <li><strong>10 días:</strong> Tokio 4, Kioto 3, Osaka 2 y Nara en el día. La ruta equilibrada.</li>
-        <li><strong>13-14 días:</strong> la mía. Añades Hiroshima y Miyajima, Universal Studios y días sin prisas.</li>
-      </ul>
-      <h3 id="mi-ruta" class="zone-heading">Mi ruta por Japón (13 días)</h3>
-      <p>Entré por Tokio y salí por Osaka, del 25 de junio al 7 de julio de 2025. Así quedó el reparto:</p>
-      <div class="route-day"><strong>Tokio · 5 días.</strong> Harajuku y Shibuya el día de llegada; Sensō-ji, Ueno, Akihabara, Palacio Imperial y Roppongi; excursión a Shimoyoshida a ver el Fuji desde la pagoda Chureito y Shibuya Sky de noche; Shinjuku e Ikebukuro; y cierre con teamLab, Odaiba, Ginza, Tsukiji y el Skytree.</div>
-      <div class="route-day"><strong>Osaka · 4 días.</strong> Castillo, mercado Kuromon, Namba y Dotonbori; día completo en Universal Studios; excursión a Nara; y Katsuo-ji con las cascadas de Minoh antes de Umeda.</div>
-      <div class="route-day"><strong>Kioto · 4 días.</strong> Fushimi Inari, Kiyomizu-dera e Higashiyama, Ginkaku-ji y el Paseo del Filósofo, Pontocho y Gion; excursión a Hiroshima y Miyajima; y vuelo de vuelta desde Osaka.</div>
-      <!-- PENDIENTE JAVIER: domingo 6 jul en blanco en el Excel (¿Arashiyama/Kinkaku-ji/Nijō?) y confirmación de teamLab Borderless vs Planets -->
-    </section>
-
-    <section id="antes-de-descubrir" class="guide-section">
-      <h2>7. Antes de descubrir Japón</h2>
-      <p>Cuatro cosas que te harán el viaje más fácil y te evitarán meter la pata sin querer:</p>
-      <ul>
-        <li><strong>Silencio y orden:</strong> en trenes y metro se habla bajito y no se hacen llamadas. Las colas se respetan a rajatabla.</li>
-        <li><strong>Basura:</strong> apenas hay papeleras en la calle. Lleva una bolsita en la mochila y tira la basura en el hotel o en un konbini.</li>
-        <li><strong>Templos y santuarios:</strong> haz una pequeña reverencia al entrar, no fotografíes donde lo prohíban y sigue el ritual de purificación si te apetece participar, con respeto.</li>
-        <li><strong>Propinas:</strong> no se dejan. Ni en restaurantes ni en taxis; el buen servicio viene de serie.</li>
-        <li><strong>Reservas que vuelan:</strong> miradores como Shibuya Sky, teamLab o restaurantes muy demandados se agotan con semanas de antelación. Reserva en cuanto tengas fechas.</li>
-      </ul>
-      <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><span class="spot-block-label">Curiosidad:</span> en muchos restaurantes se come en la barra frente al cocinero y se pide por máquina expendedora en la entrada. Al principio choca; al segundo día, te encanta.</div>
-    </section>
-
-    <section id="recursos-japon" class="guide-section">
-      <h2>8. Enlaces y recursos útiles</h2>
-      <ul>
-        <li><strong>Guías por ciudad:</strong> <a href="/tokio">Tokio</a> · <a href="/kioto">Kioto</a> · <a href="/osaka">Osaka</a> · <a href="/nara">Nara</a> · <a href="/hiroshima">Hiroshima y Miyajima</a></li>
-        <li><strong>eSIM Holafly:</strong> <a href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">datos ilimitados en Japón</a> con 5 % de descuento con el código PUROTURISTEO.</li>
-        <li><strong>Seguro Heymondo:</strong> <a href="https://heymondo.es/?utm_medium=Afiliado&amp;utm_source=PUROTURISTEO&amp;utm_campaign=PRINCIPAL&amp;cod_descuento=PUROTURISTEO&amp;ag_campaign=BLOGJAPON&amp;agencia=9fMfzVx5lNqCE8GAshU5x7y6xOFXlLJkjNnozcAw" target="_blank" rel="noopener">calcula tu seguro</a> con 5 % de descuento.</li>
-        <li><strong>Instagram:</strong> en <a href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">@puroturisteo</a> tienes los reels del viaje, incluido el de Kichi Kichi en Kioto.</li>
-      </ul>
-      <!-- PENDIENTE JAVIER: enlace a su mapa propio de Japón si lo crea; enlaces oficiales (Visit Japan Web, JR) a confirmar -->
-      <p>¿Te ha servido la guía? Guárdatela y compártela con quien se venga contigo a Japón. ¡A puroturistear! 🇯🇵</p>
-    </section>
+      </div></div>
+<div class="info-card"><div class="sticker-badge" aria-hidden="true">
+          <svg viewBox="0 0 116 116">
+            <path d="M25 14 L67 14 L88 35 L88 98 C88 102 84.5 105 80 105 L25 105 C20.5 105 17 102 17 98 L17 21 C17 17 20.5 14 25 14 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+            <g transform="rotate(6 52 60)">
+              <path d="M24 18 L63 18 L81 36 L81 95 C81 98 78.5 100 75 100 L24 100 C20.5 100 18 98 18 95 L18 24 C18 20.5 20.5 18 24 18 Z" fill="#ffffff" stroke="#232738" stroke-width="3" stroke-linejoin="round"/>
+              <rect x="28" y="48" width="43" height="38" rx="5" fill="#f4c567" stroke="#232738" stroke-width="2.5"/>
+              <line x1="42.5" y1="48" x2="42.5" y2="86" stroke="#232738" stroke-width="2.2"/>
+              <line x1="56.5" y1="48" x2="56.5" y2="86" stroke="#232738" stroke-width="2.2"/>
+              <line x1="28" y1="61" x2="42.5" y2="61" stroke="#232738" stroke-width="2.2"/>
+              <line x1="28" y1="73" x2="42.5" y2="73" stroke="#232738" stroke-width="2.2"/>
+              <line x1="56.5" y1="61" x2="71" y2="61" stroke="#232738" stroke-width="2.2"/>
+              <line x1="56.5" y1="73" x2="71" y2="73" stroke="#232738" stroke-width="2.2"/>
+              <line x1="74" y1="22" x2="81" y2="14" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="85" y1="26" x2="94" y2="21" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+              <line x1="90" y1="36" x2="99" y2="35" stroke="#f7cf70" stroke-width="3.2" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div><span class="tag">5 % DTO.: PUROTURISTEO</span><div class="info-card-title">Internet con eSIM de Holafly</div>
+<p>Tener datos al aterrizar en Narita o Kansai te salva para coger el tren al hotel, revisar reservas o consultar mapas sin depender del wifi del aeropuerto.</p>
+<div class="custom-widget-card" role="region" aria-label="Widget de eSIM Holafly">
+        <div class="widget-logo-center"><img src="img/japon/logo-holafly.jpeg" alt="Logo de Holafly" /></div>
+        <div class="custom-widget-heading">eSIM Holafly — Datos ilimitados</div>
+        <div class="custom-widget-sub">5 % de descuento con el código <strong>PUROTURISTEO</strong></div>
+        <div class="widget-days-pill" id="holaflyDaysLabel">7 días de viaje</div>
+        <div class="widget-controls">
+          <div class="widget-field"><label for="holaflyStart">Fecha de inicio</label><input type="date" id="holaflyStart" class="widget-input" /></div>
+          <div class="widget-field"><label for="holaflyEnd">Fecha de fin</label><input type="date" id="holaflyEnd" class="widget-input" /></div>
+          <div class="widget-field widget-controls-full"><label for="holaflyZone">Destino</label>
+            <select id="holaflyZone" class="widget-input"><option value="japon" selected>Japón</option></select></div>
+        </div>
+        <div class="widget-cta-wrap"><a class="btn-holafly" href="https://holafly.sjv.io/c/8390781/2006335/24764" target="_blank" rel="noopener">Ver eSIM para Japón →</a></div>
+      </div></div>
+<h3 id="apps" class="zone-heading">Apps que conviene llevar en el móvil</h3>
+<div class="app-row"><div class="app-icon">🗺️</div><div><strong>Google Maps</strong><br>Mapas, trenes y metro con andén y salida recomendada. Descarga las zonas sin conexión.</div></div>
+<div class="app-row"><div class="app-icon">🚆</div><div><strong>Japan Travel by NAVITIME</strong><br>Rutas de tren según tu pase, transbordos al detalle y plan B si hay retrasos.</div></div>
+<div class="app-row"><div class="app-icon">💬</div><div><strong>Google Translate</strong><br>Traduce menús y carteles con la cámara; descarga el japonés para usarlo sin conexión.</div></div>
+<div class="app-row"><div class="app-icon">🍜</div><div><strong>Tabelog</strong><br>El buscador de restaurantes que usan los japoneses: fiable para encontrar dónde comer bien.</div></div>
+<div class="app-row"><div class="app-icon">🚕</div><div><strong>GO</strong><br>Para pedir y pagar un taxi cuando el metro ya no da más de sí.</div></div>
+<div class="app-row"><div class="app-icon">⚠️</div><div><strong>Safety tips</strong><br>Avisos oficiales de terremoto, tsunami y temporales, en tu idioma.</div></div>
+<div class="app-row"><div class="app-icon">💳</div><div><strong>Suica en la cartera del móvil</strong><br>En iPhone, paga trenes, metro y konbinis acercando el teléfono. En Android de fuera de Japón, tarjeta física.</div></div>
+<p>¿Te ha servido la guía? Guárdatela y compártela con quien se venga contigo a Japón. ¡A puroturistear! 🇯🇵</p>
+</section>
   </main>
 
 <footer>
