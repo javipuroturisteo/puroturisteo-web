@@ -1392,6 +1392,12 @@
     .season-cell .note{padding:2px 5px;color:var(--muted)}
     .season-legend{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;font-size:.82rem;margin-top:12px;color:var(--muted)}
     .season-brand{text-align:center;color:var(--accent);font-weight:800;font-size:1.15rem;margin-top:8px}
+
+    /* Stickers de tarjetas IC (apartado 3): imagen en la esquina, sobresaliendo */
+    .grid .info-card.ic-card{overflow:visible;padding-right:104px}
+    .ic-sticker{position:absolute;top:-14px;right:-10px;width:84px;aspect-ratio:8/5;object-fit:contain;transform:rotate(6deg);filter:drop-shadow(0 5px 8px rgba(15,23,22,.22));z-index:2;pointer-events:none}
+    .ic-card:nth-child(even) .ic-sticker{transform:rotate(-6deg)}
+    @media(max-width:640px){.grid .info-card.ic-card{padding-right:80px}.ic-sticker{width:64px;top:-10px;right:-6px}}
     @media(max-width:640px){.season-grid{grid-template-columns:repeat(3,1fr)}.landscape-grid,.grid2,.words{grid-template-columns:1fr}.route-flex{flex-direction:column}.route-photo{flex:none;min-height:120px}.photo-card{flex-direction:column}.photo-slot{flex:none;min-height:110px}}
   </style>
 </head>
@@ -1903,16 +1909,16 @@
 <p>Dentro de las ciudades, metro y trenes urbanos para todo. La llave es la <strong>tarjeta IC</strong>: una tarjeta recargable que acercas al torniquete al entrar y al salir, y te olvidas de billetes sueltos.</p>
 <p>Sirve también para pagar en konbinis y máquinas expendedoras. Y lo mejor: las 10 tarjetas principales funcionan unas en la zona de las otras, así que compra la de la ciudad donde aterrices.</p>
 <div class="grid">
-<div class="info-card"><div class="info-card-title">Suica</div><p><strong>Zona:</strong> Tokio y el este: Kanto, Sendai, Niigata, Nagano y Aomori.</p><p>La de JR East. En iPhone la llevas en la cartera del móvil.</p></div>
-<div class="info-card"><div class="info-card-title">PASMO</div><p><strong>Zona:</strong> área metropolitana de Tokio.</p><p>La de los metros y trenes privados de Tokio. Hace lo mismo que Suica.</p></div>
-<div class="info-card"><div class="info-card-title">ICOCA</div><p><strong>Zona:</strong> Kansai y el oeste: Osaka, Kioto, Kobe, Okayama, Hiroshima y Kanazawa.</p><p>La de JR West. Si aterrizas en Kansai, esta es la tuya.</p></div>
-<div class="info-card"><div class="info-card-title">PiTaPa</div><p><strong>Zona:</strong> Kansai (metros y trenes privados).</p><p>Es de pospago y pensada para residentes: como turista, quédate con ICOCA.</p></div>
-<div class="info-card"><div class="info-card-title">TOICA</div><p><strong>Zona:</strong> Nagoya y la región de Tokai (Shizuoka, Mie).</p><p>La de JR Central.</p></div>
-<div class="info-card"><div class="info-card-title">manaca</div><p><strong>Zona:</strong> Nagoya: metro, autobuses y trenes Meitetsu.</p><p>La compañera local de TOICA.</p></div>
-<div class="info-card"><div class="info-card-title">Kitaca</div><p><strong>Zona:</strong> Hokkaido: Sapporo, Otaru, Asahikawa y Hakodate.</p><p>Ojo: en pueblos pequeños de la isla aún no aceptan IC.</p></div>
-<div class="info-card"><div class="info-card-title">SUGOCA</div><p><strong>Zona:</strong> Kyushu: Fukuoka, Nagasaki, Kumamoto, Kagoshima, Oita y Miyazaki.</p><p>La de JR Kyushu.</p></div>
-<div class="info-card"><div class="info-card-title">nimoca</div><p><strong>Zona:</strong> Fukuoka y parte de Kyushu (tranvías de Nagasaki y Kumamoto).</p><p>La de los trenes y autobuses Nishitetsu.</p></div>
-<div class="info-card"><div class="info-card-title">Hayakaken</div><p><strong>Zona:</strong> metro de Fukuoka.</p><p>La tarjeta de la ciudad; funciona igual en el resto del país.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-suica.png" alt="Tarjeta Suica"><div class="info-card-title">Suica</div><p><strong>Zona:</strong> Tokio y el este: Kanto, Sendai, Niigata, Nagano y Aomori.</p><p>La de JR East. En iPhone la llevas en la cartera del móvil.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-pasmo.png" alt="Tarjeta PASMO"><div class="info-card-title">PASMO</div><p><strong>Zona:</strong> área metropolitana de Tokio.</p><p>La de los metros y trenes privados de Tokio. Hace lo mismo que Suica.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-icoca.png" alt="Tarjeta ICOCA"><div class="info-card-title">ICOCA</div><p><strong>Zona:</strong> Kansai y el oeste: Osaka, Kioto, Kobe, Okayama, Hiroshima y Kanazawa.</p><p>La de JR West. Si aterrizas en Kansai, esta es la tuya.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-pitapa.png" alt="Tarjeta PiTaPa"><div class="info-card-title">PiTaPa</div><p><strong>Zona:</strong> Kansai (metros y trenes privados).</p><p>Es de pospago y pensada para residentes: como turista, quédate con ICOCA.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-toica.png" alt="Tarjeta TOICA"><div class="info-card-title">TOICA</div><p><strong>Zona:</strong> Nagoya y la región de Tokai (Shizuoka, Mie).</p><p>La de JR Central.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-manaca.png" alt="Tarjeta manaca"><div class="info-card-title">manaca</div><p><strong>Zona:</strong> Nagoya: metro, autobuses y trenes Meitetsu.</p><p>La compañera local de TOICA.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-kitaca.png" alt="Tarjeta Kitaca"><div class="info-card-title">Kitaca</div><p><strong>Zona:</strong> Hokkaido: Sapporo, Otaru, Asahikawa y Hakodate.</p><p>Ojo: en pueblos pequeños de la isla aún no aceptan IC.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-sugoca.png" alt="Tarjeta SUGOCA"><div class="info-card-title">SUGOCA</div><p><strong>Zona:</strong> Kyushu: Fukuoka, Nagasaki, Kumamoto, Kagoshima, Oita y Miyazaki.</p><p>La de JR Kyushu.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-nimoca.png" alt="Tarjeta nimoca"><div class="info-card-title">nimoca</div><p><strong>Zona:</strong> Fukuoka y parte de Kyushu (tranvías de Nagasaki y Kumamoto).</p><p>La de los trenes y autobuses Nishitetsu.</p></div>
+<div class="info-card ic-card"><img class="ic-sticker" src="img/japon/ic-hayakaken.png" alt="Tarjeta Hayakaken"><div class="info-card-title">Hayakaken</div><p><strong>Zona:</strong> metro de Fukuoka.</p><p>La tarjeta de la ciudad; funciona igual en el resto del país.</p></div>
 </div>
 <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> la Suica en el móvil solo funciona bien en <strong>iPhone</strong>. Si tu Android lo compraste fuera de Japón, no te va a funcionar: compra al aterrizar la tarjeta física <strong>Welcome Suica</strong> en Narita o Haneda (sin depósito, válida 28 días, recargable en efectivo).</div>
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> para dormir, mi criterio de siempre en ciudades grandes: <strong>cerca de una estación de una línea importante</strong>, para minimizar transbordos con maletas.</div>
