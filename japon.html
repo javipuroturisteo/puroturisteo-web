@@ -1420,7 +1420,45 @@
     .shop-card .logo-slot{margin-top:auto;height:88px;min-height:88px;flex:0 0 88px;align-items:center;justify-content:center}
     .shop-card p{margin-bottom:14px}
     @media(max-width:640px){.photo-slot img{min-height:180px}.route-photo img{min-height:220px}}
-  </style>
+  
+/* === Mejoras visuales === */
+.guide-section.alt-bg{background:linear-gradient(180deg,#fdf3e7,#faf8f5);border-radius:18px;padding:22px 18px;margin:26px -6px}
+.zone-heading{position:relative}
+.sticker-sep{display:flex;align-items:center;gap:12px;margin:26px 0 4px;color:var(--accent);font-size:1.15rem}
+.sticker-sep::before,.sticker-sep::after{content:"";flex:1;border-top:2.5px dotted #f2a9c4}
+.region-grid .info-card{border:none}
+.region-grid .info-card-title{font-size:1.12rem}
+.r-hokkaido{background:#e3f2fd}.r-tohoku{background:#e6f4ea}.r-kanto{background:#fde7ef}.r-chubu{background:#e8eaf6}
+.r-kansai{background:#fff3d9}.r-chugoku{background:#f9eae3}.r-shikoku{background:#e6f4f1}.r-kyushu{background:#fdecea}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.step{background:#fff;border:1.5px solid var(--vanilla-border);border-radius:14px;padding:16px 14px;position:relative}
+.step-num{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.05rem;margin-bottom:8px}
+.step b{display:block;margin-bottom:4px}
+@media(max-width:640px){.steps{grid-template-columns:1fr}}
+.pass-group{margin:18px 0 6px;font-weight:800;color:var(--accent);font-size:1.02rem}
+.pass-card{position:relative}
+.pass-card.featured{border:2.5px solid var(--accent);background:var(--accent-soft)}
+.pass-badge{position:absolute;top:12px;right:12px;background:var(--accent);color:#fff;border-radius:12px;padding:6px 10px;font-weight:800;text-align:center;line-height:1.25;font-size:.95rem;max-width:46%}
+.pass-badge small{display:block;font-weight:600;font-size:.78rem;opacity:.92}
+.pass-card .info-card-title{padding-right:48%}
+.pass-star{display:inline-block;background:#f5c400;color:#5c4300;border-radius:999px;padding:1px 10px;font-size:.78rem;font-weight:800;margin-bottom:6px}
+.days-bar{margin:14px 0 20px;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px}
+.days-row{margin-bottom:14px}.days-row:last-child{margin-bottom:2px}
+.days-label{font-weight:800;margin-bottom:5px}.days-label span{color:var(--muted);font-weight:600}
+.days-track{display:flex;gap:3px;height:30px}
+.days-seg{border-radius:8px;color:#fff;font-weight:700;font-size:.8rem;display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap;padding:0 4px}
+.d-tokio{background:#0f766e}.d-kioto{background:#b5502a}.d-osaka{background:#e75480}.d-nara{background:#7a9e43}.d-extra{background:#5b7fb8}
+.words div{border:none;border-radius:14px;padding:14px 16px}
+.words b{font-size:1.18rem;display:block}
+.words .w1{background:#fde7ef}.words .w2{background:#e6f4f1}.words .w3{background:#fff3d9}
+.words .w4{background:#e3f2fd}.words .w5{background:#f9eae3}.words .w6{background:#e8eaf6}
+.dish-card{overflow:hidden;padding:0}
+.dish-photo{height:150px;background:repeating-linear-gradient(45deg,#fde7ef,#fde7ef 14px,#fbd9e7 14px,#fbd9e7 28px);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#8a2a4d;font-weight:800;gap:2px;text-align:center;padding:10px}
+.dish-photo small{font-weight:600;font-size:.78rem;word-break:break-all}
+.dish-body{padding:16px 18px 18px}
+.city-photo-wrap{position:relative}
+.days-tag{position:absolute;top:10px;left:10px;background:rgba(15,118,110,.94);color:#fff;font-weight:800;border-radius:999px;padding:3px 12px;font-size:.85rem;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+</style>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute;visibility:hidden" aria-hidden="true">
@@ -1582,25 +1620,25 @@
 <p>Japón es un archipiélago larguísimo de cuatro islas principales —Honshu, Hokkaido, Kyushu y Shikoku— dividido en <strong>47 prefecturas</strong> agrupadas en <strong>8 regiones</strong>.</p>
 <p>En japonés a las prefecturas se les llama <em>todofuken</em>: Tokio es la única metrópolis (<em>to</em>), Hokkaido el único territorio (<em>do</em>), Kioto y Osaka son prefecturas urbanas (<em>fu</em>) y las otras 43 son <em>ken</em>. </p>
 <p>No necesitas memorizarlo: te sirve para ubicarte cuando veas carteles, pases de tren o partes del tiempo.</p>
-<div class="grid">
-<div class="info-card"><div class="info-card-title">❄️ Hokkaido</div><p>La isla del norte: Sapporo, nieve en invierno, naturaleza y marisco. Una prefectura ella sola.</p></div>
-<div class="info-card"><div class="info-card-title">🌲 Tohoku</div><p>El norte de Honshu: Sendai, Aomori, onsen de montaña y mucho Japón rural y tranquilo.</p></div>
-<div class="info-card"><div class="info-card-title">🏙️ Kanto</div><p>Tokio y alrededores: Yokohama, Kamakura, Hakone y Nikko. Aquí empieza casi todo primer viaje.</p></div>
-<div class="info-card"><div class="info-card-title">🏔️ Chubu</div><p>El centro: Nagoya, el monte Fuji, Kanazawa, Takayama y los Alpes japoneses.</p></div>
-<div class="info-card"><div class="info-card-title">⛩️ Kansai</div><p>Kioto, Osaka, Nara, Kobe e Himeji. El corazón histórico… y el de comer bien.</p></div>
-<div class="info-card"><div class="info-card-title">🍁 Chugoku</div><p>Hiroshima y Miyajima, Okayama y la costa de San'in, la cara más tranquila de Honshu.</p></div>
-<div class="info-card"><div class="info-card-title">🌉 Shikoku</div><p>La isla pequeña y desconocida: Matsuyama, el Dogo Onsen y la ruta de los 88 templos.</p></div>
-<div class="info-card"><div class="info-card-title">🌋 Kyushu y Okinawa</div><p>Fukuoka, Nagasaki, volcanes, onsen… y Okinawa, el Japón de playa y buceo.</p></div>
+<div class="grid region-grid">
+<div class="info-card r-hokkaido"><div class="info-card-title">❄️ Hokkaido</div><p>La isla del norte: Sapporo, nieve en invierno, naturaleza y marisco. Una prefectura ella sola.</p></div>
+<div class="info-card r-tohoku"><div class="info-card-title">🌲 Tohoku</div><p>El norte de Honshu: Sendai, Aomori, onsen de montaña y mucho Japón rural y tranquilo.</p></div>
+<div class="info-card r-kanto"><div class="info-card-title">🏙️ Kanto</div><p>Tokio y alrededores: Yokohama, Kamakura, Hakone y Nikko. Aquí empieza casi todo primer viaje.</p></div>
+<div class="info-card r-chubu"><div class="info-card-title">🏔️ Chubu</div><p>El centro: Nagoya, el monte Fuji, Kanazawa, Takayama y los Alpes japoneses.</p></div>
+<div class="info-card r-kansai"><div class="info-card-title">⛩️ Kansai</div><p>Kioto, Osaka, Nara, Kobe e Himeji. El corazón histórico… y el de comer bien.</p></div>
+<div class="info-card r-chugoku"><div class="info-card-title">🍁 Chugoku</div><p>Hiroshima y Miyajima, Okayama y la costa de San'in, la cara más tranquila de Honshu.</p></div>
+<div class="info-card r-shikoku"><div class="info-card-title">🌉 Shikoku</div><p>La isla pequeña y desconocida: Matsuyama, el Dogo Onsen y la ruta de los 88 templos.</p></div>
+<div class="info-card r-kyushu"><div class="info-card-title">🌋 Kyushu y Okinawa</div><p>Fukuoka, Nagasaki, volcanes, onsen… y Okinawa, el Japón de playa y buceo.</p></div>
 </div>
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> no intentes verlo todo. En un primer viaje vale más repartir bien los días entre pocas ciudades que coleccionar estaciones de tren.</div>
 
 </section>
 
-<section id="prepara" class="guide-section">
+<section id="prepara" class="guide-section alt-bg">
 <h2>2. Prepara tu viaje</h2>
 <p>Todo lo que conviene dejar cerrado antes de subir al avión para entrar al país sin sorpresas y tener un viaje tranquilo.</p>
 
-<h3 id="epocas" class="zone-heading">Épocas para planear tu viaje</h3>
+<div class="sticker-sep" aria-hidden="true">🌸</div><h3 id="epocas" class="zone-heading">Épocas para planear tu viaje</h3>
 <figure class="guide-figure"><img class="season-img" src="img/japon/temporadas-clima-japon.jpeg" alt="Montaje de temporadas y clima en Japón por meses, con temperaturas medias en Tokio" loading="lazy"></figure>
 <div class="photo-card"><div class="photo-slot"><img src="img/japon/foto-sakura.jpeg" alt="Cerezos en flor, sakura, en Japón" loading="lazy"></div><div>
 <div class="info-card-title">🌸 Sakura, los cerezos en flor</div>
@@ -1668,7 +1706,7 @@
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> no es obligatorio —sigue existiendo el papel—, pero con el QR pasas mucho más rápido. Haz captura de pantalla por si al aterrizar no tienes datos todavía.</div></div>
 <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad · JESTA:</strong> Japón prepara una autorización previa de viaje tipo ESTA, llamada JESTA. Está aprobada, pero no entrará en vigor hasta el año fiscal 2028 (entre abril de 2028 y marzo de 2029). De momento no tienes que pedir nada antes de volar; cuando llegue, lo actualizaré aquí.</div>
 
-<h3 id="info-adicional" class="zone-heading">Información adicional</h3>
+<div class="sticker-sep" aria-hidden="true">🧾</div><h3 id="info-adicional" class="zone-heading">Información adicional</h3>
 
 <div class="info-card"><div class="sticker-badge" aria-hidden="true">
           <svg viewBox="0 0 132 108">
@@ -1694,11 +1732,11 @@
           </svg>
         </div><span class="tag">TAX FREE</span><div class="info-card-title">Compras tax free: así funciona ahora</div>
 <p>Ojo, porque esto ha cambiado: desde el <strong>1 de noviembre de 2026</strong> ya no te quitan el impuesto en la tienda. Funciona por <strong>reembolso</strong>:</p>
-<ul>
-<li><strong>En la tienda:</strong> enseñas el pasaporte y pagas el precio completo, con impuestos (10 %, u 8 % en alimentos). Compra mínima: 5.000 yenes sin impuestos por tienda y día.</li>
-<li><strong>Al salir de Japón:</strong> antes de facturar las maletas y dentro de los 90 días desde la compra, escaneas tu pasaporte en un terminal de aduanas del aeropuerto (en Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose y Naha también puedes adelantar el trámite en Visit Japan Web).</li>
-<li><strong>El reembolso:</strong> tras la confirmación de aduanas, la tienda o su operador te devuelve el impuesto (puede descontar una pequeña comisión según la tienda).</li>
-</ul>
+<div class="steps">
+<div class="step"><div class="step-num">1</div><b>🏪 En la tienda</b>enseñas el pasaporte y pagas el precio completo, con impuestos (10 %, u 8 % en alimentos). Compra mínima: 5.000 yenes sin impuestos por tienda y día.</div>
+<div class="step"><div class="step-num">2</div><b>🛂 Al salir de Japón</b>antes de facturar las maletas y dentro de los 90 días desde la compra, escaneas tu pasaporte en un terminal de aduanas del aeropuerto (en Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose y Naha también puedes adelantar el trámite en Visit Japan Web).</div>
+<div class="step"><div class="step-num">3</div><b>💴 El reembolso</b>tras la confirmación de aduanas, la tienda o su operador te devuelve el impuesto (puede descontar una pequeña comisión según la tienda).</div>
+</div>
 <p><strong>¿Puedes usar lo comprado en Japón?</strong> Depende de qué sea:</p>
 <ul>
 <li><strong>Ropa, calzado, electrónica y demás bienes generales: sí.</strong> Puedes ponerte la chaqueta o estrenar la cámara durante el viaje; lo único es que tienen que salir contigo del país y estar localizables por si aduanas quiere verlos.</li>
@@ -1877,7 +1915,7 @@
 <p>Las rutas y frecuencias cambian cada temporada (los horarios de invierno y verano se publican a finales de octubre y de marzo), así que confirma siempre el vuelo concreto para tus fechas antes de cerrar hoteles.</p>
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo · ruta abierta:</strong> valora entrar por Tokio y salir por Osaka (o al revés), para no perder un día volviendo sobre tus pasos. Es lo que hice yo. Solo ten en cuenta que el directo de Iberia solo llega a Narita: si sales por Kansai, esa vuelta será con una escala.</div>
 
-<h3 id="shinkansen" class="zone-heading">Trenes: shinkansen</h3>
+<div class="sticker-sep" aria-hidden="true">🚄</div><h3 id="shinkansen" class="zone-heading">Trenes: shinkansen</h3>
 <p>Entre ciudades manda el <strong>shinkansen</strong>, el tren bala: puntual al minuto, cómodo, con enchufes y espacio para estirar las piernas.</p>
 <figure class="guide-figure"><img class="wide-img" src="img/japon/foto-shinkansen.jpeg" alt="Tren bala shinkansen en una estación de Japón" loading="lazy"></figure>
 <p>La red une el país de norte a sur. Estas son las líneas y las ciudades principales de cada una:</p>
@@ -1892,7 +1930,7 @@
 </div>
 <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> en Osaka el shinkansen para en <strong>Shin-Osaka</strong>, no en la estación de Osaka. Y en Tokio puedes subir en Tokio o en Shinagawa, según dónde duermas.</div>
 
-<h3 id="jrpass" class="zone-heading">JR Pass y pases regionales</h3>
+<div class="sticker-sep" aria-hidden="true">🎫</div><h3 id="jrpass" class="zone-heading">JR Pass y pases regionales</h3>
 <p>El <strong>JR Pass</strong> es el pase ilimitado de trenes JR para turistas. Incluye shinkansen, trenes locales JR y algunos ferris, como el de Miyajima.</p>
 <p>No incluye metro ni trenes de compañías privadas, y los shinkansen más rápidos (Nozomi y Mizuho) quedan fuera salvo suplemento.</p>
 <div class="grid">
@@ -1903,23 +1941,37 @@
 <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> desde el 1 de octubre de 2026 las agencias fuera de Japón cobran 53.000 ¥ por el pase de 7 días. Si lo compras, que sea en la web oficial. Y haz números: un Tokio–Kioto ida y vuelta en billetes sueltos ronda los 28.000 ¥, así que en una ruta clásica el JR Pass ya no compensa casi nunca.</div>
 <h4 class="big-h4">Pases regionales: a veces, la jugada inteligente</h4>
 <p>Si tu ruta se concentra en una zona, un pase regional sale mucho más barato. Los principales, con precios de diciembre de 2026:</p>
-<div class="landscape-grid">
-<div class="info-card"><div class="info-card-title">Kansai Mini Pass</div><p><strong>3 días · 3.000 ¥</strong></p><p>Kioto, Osaka, Kobe y Nara en trenes JR locales y rápidos.</p></div>
-<div class="info-card"><div class="info-card-title">Kansai WIDE Area Pass</div><p><strong>5 días · 12.000 ¥</strong></p><p>Kansai hasta Okayama, Himeji, Kinosaki Onsen, Amanohashidate y Shirahama.</p></div>
-<div class="info-card"><div class="info-card-title">Kansai-Hiroshima Area Pass</div><p><strong>5 días · 17.000 ¥</strong></p><p>Shin-Osaka a Hiroshima en shinkansen, con ferri a Miyajima incluido.</p></div>
-<div class="info-card"><div class="info-card-title">Sanyo-San'in Area Pass</div><p><strong>7 días · 23.000 ¥</strong></p><p>De Shin-Osaka a Hakata (Fukuoka) y la costa de San'in: Tottori, Matsue, Izumo.</p></div>
-<div class="info-card"><div class="info-card-title">JR TOKYO Wide Pass</div><p><strong>3 días · 16.000 ¥</strong></p><p>Tokio y escapadas: Nikko, Hakone (parte JR), Kawaguchiko, Karuizawa, Izu.</p></div>
-<div class="info-card"><div class="info-card-title">JR EAST PASS</div><p><strong>5 días · 35.000 ¥ / 10 días · 50.000 ¥</strong></p><p>Todas las líneas JR East: Tokio, Tohoku (Sendai, Aomori), Nagano y Niigata.</p></div>
-<div class="info-card"><div class="info-card-title">Hokuriku Area Pass</div><p><strong>4 días · 7.000 ¥</strong></p><p>Toyama, Kanazawa y Fukui, con shinkansen sin reserva entre Tsuruga y Joetsu-Myoko.</p></div>
-<div class="info-card"><div class="info-card-title">Takayama-Hokuriku Pass</div><p><strong>5 días · 19.800 ¥</strong></p><p>Desde Nagoya u Osaka: Takayama, Shirakawa-go, Kanazawa y Toyama.</p></div>
-<div class="info-card"><div class="info-card-title">Hokkaido Rail Pass</div><p><strong>5 días · 22.000 ¥ / 7 · 28.000 ¥ / 10 · 37.000 ¥</strong></p><p>Sapporo, Otaru, Asahikawa, Hakodate y el resto de la isla (sin shinkansen).</p></div>
-<div class="info-card"><div class="info-card-title">JR Kyushu Rail Pass</div><p><strong>Todo Kyushu: 3 días · 22.000 ¥ / 5 · 24.000 ¥ / 7 · 26.000 ¥</strong></p><p>Fukuoka, Nagasaki, Kumamoto, Kagoshima… Hay versiones norte (15.000 ¥ / 3 días) y sur (12.000 ¥ / 3 días).</p></div>
-<div class="info-card"><div class="info-card-title">ALL SHIKOKU Rail Pass</div><p><strong>3 días · 15.000 ¥ / 7 · 23.000 ¥</strong></p><p>Toda Shikoku: Takamatsu, Matsuyama, Kochi y Tokushima.</p></div>
-<div class="info-card"><div class="info-card-title">JR-WEST All Area Pass</div><p><strong>7 días · 26.000 ¥</strong></p><p>Todo el oeste JR: Kansai, Hiroshima, Hakata y el Hokuriku hasta Joetsu-Myoko.</p></div>
+<div class="pass-group">📍 Kansai</div><div class="landscape-grid">
+<div class="info-card pass-card featured"><div class="pass-badge">3.000 ¥<small>3 días</small></div><span class="pass-star">⭐ Útil en un primer viaje</span><div class="info-card-title">Kansai Mini Pass</div><p>Kioto, Osaka, Kobe y Nara en trenes JR locales y rápidos.</p></div>
+<div class="info-card pass-card featured"><div class="pass-badge">12.000 ¥<small>5 días</small></div><span class="pass-star">⭐ Útil en un primer viaje</span><div class="info-card-title">Kansai WIDE Area Pass</div><p>Kansai hasta Okayama, Himeji, Kinosaki Onsen, Amanohashidate y Shirahama.</p></div>
+<div class="info-card pass-card"><div class="pass-badge">17.000 ¥<small>5 días</small></div><div class="info-card-title">Kansai-Hiroshima Area Pass</div><p>Shin-Osaka a Hiroshima en shinkansen, con ferri a Miyajima incluido.</p></div>
+</div>
+<div class="pass-group">📍 Kansai y oeste</div><div class="landscape-grid">
+<div class="info-card pass-card"><div class="pass-badge">23.000 ¥<small>7 días</small></div><div class="info-card-title">Sanyo-San'in Area Pass</div><p>De Shin-Osaka a Hakata (Fukuoka) y la costa de San'in: Tottori, Matsue, Izumo.</p></div>
+</div>
+<div class="pass-group">📍 Tokio y alrededores</div><div class="landscape-grid">
+<div class="info-card pass-card featured"><div class="pass-badge">16.000 ¥<small>3 días</small></div><span class="pass-star">⭐ Útil en un primer viaje</span><div class="info-card-title">JR TOKYO Wide Pass</div><p>Tokio y escapadas: Nikko, Hakone (parte JR), Kawaguchiko, Karuizawa, Izu.</p></div>
+</div>
+<div class="pass-group">📍 Tokio y norte</div><div class="landscape-grid">
+<div class="info-card pass-card"><div class="pass-badge">35.000 / 50.000 ¥<small>5 / 10 días</small></div><div class="info-card-title">JR EAST PASS</div><p>Todas las líneas JR East: Tokio, Tohoku (Sendai, Aomori), Nagano y Niigata.</p></div>
+</div>
+<div class="pass-group">📍 Centro</div><div class="landscape-grid">
+<div class="info-card pass-card"><div class="pass-badge">7.000 ¥<small>4 días</small></div><div class="info-card-title">Hokuriku Area Pass</div><p>Toyama, Kanazawa y Fukui, con shinkansen sin reserva entre Tsuruga y Joetsu-Myoko.</p></div>
+<div class="info-card pass-card"><div class="pass-badge">19.800 ¥<small>5 días</small></div><div class="info-card-title">Takayama-Hokuriku Pass</div><p>Desde Nagoya u Osaka: Takayama, Shirakawa-go, Kanazawa y Toyama.</p></div>
+</div>
+<div class="pass-group">📍 Norte</div><div class="landscape-grid">
+<div class="info-card pass-card"><div class="pass-badge">22.000–37.000 ¥<small>5 / 7 / 10 días</small></div><div class="info-card-title">Hokkaido Rail Pass</div><p>Sapporo, Otaru, Asahikawa, Hakodate y el resto de la isla (sin shinkansen).</p></div>
+</div>
+<div class="pass-group">📍 Sur</div><div class="landscape-grid">
+<div class="info-card pass-card"><div class="pass-badge">22.000–26.000 ¥<small>3 / 5 / 7 días</small></div><div class="info-card-title">JR Kyushu Rail Pass</div><p>Fukuoka, Nagasaki, Kumamoto, Kagoshima… Hay versiones norte (15.000 ¥ / 3 días) y sur (12.000 ¥ / 3 días).</p></div>
+<div class="info-card pass-card"><div class="pass-badge">15.000 / 23.000 ¥<small>3 / 7 días</small></div><div class="info-card-title">ALL SHIKOKU Rail Pass</div><p>Toda Shikoku: Takamatsu, Matsuyama, Kochi y Tokushima.</p></div>
+</div>
+<div class="pass-group">📍 Oeste</div><div class="landscape-grid">
+<div class="info-card pass-card"><div class="pass-badge">26.000 ¥<small>7 días</small></div><div class="info-card-title">JR-WEST All Area Pass</div><p>Todo el oeste JR: Kansai, Hiroshima, Hakata y el Hokuriku hasta Joetsu-Myoko.</p></div>
 </div>
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo · ¡IMPORTANTE!:</strong> antes de comprar ningún pase, suma tus trayectos sueltos. La mitad de las veces, billetes individuales y a correr.</div>
 
-<h3 id="ciudades" class="zone-heading">Moverse por las ciudades</h3>
+<div class="sticker-sep" aria-hidden="true">🚇</div><h3 id="ciudades" class="zone-heading">Moverse por las ciudades</h3>
 <p>Dentro de las ciudades, metro y trenes urbanos para todo. La llave es la <strong>tarjeta IC</strong>: una tarjeta recargable que acercas al torniquete al entrar y al salir, y te olvidas de billetes sueltos.</p>
 <p>Sirve también para pagar en konbinis y máquinas expendedoras. Y lo mejor: las 10 tarjetas principales funcionan unas en la zona de las otras, así que compra la de la ciudad donde aterrices.</p>
 <div class="grid">
@@ -1946,26 +1998,26 @@
 En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: tú con tu mochila y a disfrutar.</div>
 </section>
 
-<section id="zonas" class="guide-section">
+<section id="zonas" class="guide-section alt-bg">
 <h2>4. Qué ver y hacer por zonas</h2>
 <p>Japón no cabe en una sola página, así que cada ciudad tiene su propia guía con transporte, barrios, sitios de interés y dónde dormir. Aquí tienes el resumen de cada una para que decidas cómo repartir tus días.</p>
-<div class="photo-card"><div class="photo-slot"><img src="img/japon/ciudad-tokio.jpeg" alt="Tokio, capital de Japón" loading="lazy"></div><div>
+<div class="photo-card"><div class="photo-slot city-photo-wrap"><img src="img/japon/ciudad-tokio.jpeg" alt="Tokio, capital de Japón" loading="lazy"><span class="days-tag">🗓️ 4-5 días</span></div><div>
 <div class="info-card-title">Tokio</div>
 <p>La capital que no se acaba: Shibuya y Shinjuku de neones, Asakusa y su templo Senso-ji, Harajuku, Akihabara, teamLab, miradores como Shibuya Sky y el Skytree… y la excursión a ver el monte Fuji desde la pagoda Chureito.</p>
 <p><strong>Días recomendados:</strong> 4-5. <a class="inline-link" href="/tokio">Ver la guía de Tokio →</a></p></div></div>
-<div class="photo-card"><div class="photo-slot"><img src="img/japon/ciudad-kioto.jpeg" alt="Kioto, el Japón tradicional" loading="lazy"></div><div>
+<div class="photo-card"><div class="photo-slot city-photo-wrap"><img src="img/japon/ciudad-kioto.jpeg" alt="Kioto, el Japón tradicional" loading="lazy"><span class="days-tag">🗓️ 3-4 días</span></div><div>
 <div class="info-card-title">Kioto</div>
 <p>El Japón tradicional: Fushimi Inari y sus miles de torii, Kiyomizu-dera, Higashiyama, Gion al atardecer, el bosque de bambú de Arashiyama y el pabellón dorado. Y sí, aquí está el omurice de Kichi Kichi que tanto os ha gustado.</p>
 <p><strong>Días recomendados:</strong> 3-4. <a class="inline-link" href="/kioto">Ver la guía de Kioto →</a></p></div></div>
-<div class="photo-card"><div class="photo-slot"><img src="img/japon/ciudad-osaka.jpeg" alt="Osaka y su ambiente nocturno" loading="lazy"></div><div>
+<div class="photo-card"><div class="photo-slot city-photo-wrap"><img src="img/japon/ciudad-osaka.jpeg" alt="Osaka y su ambiente nocturno" loading="lazy"><span class="days-tag">🗓️ 2-3 días</span></div><div>
 <div class="info-card-title">Osaka</div>
 <p>La cocina de Japón: Dotonbori y Namba para comer sin parar, su castillo, Shinsekai, Universal Studios y excursiones como Katsuo-ji y las cascadas de Minoh.</p>
 <p><strong>Días recomendados:</strong> 2-3, más si metes Universal. <a class="inline-link" href="/osaka">Ver la guía de Osaka →</a></p></div></div>
-<div class="photo-card"><div class="photo-slot"><img src="img/japon/ciudad-nara.jpeg" alt="Ciervos y templos de Nara" loading="lazy"></div><div>
+<div class="photo-card"><div class="photo-slot city-photo-wrap"><img src="img/japon/ciudad-nara.jpeg" alt="Ciervos y templos de Nara" loading="lazy"><span class="days-tag">🗓️ 1 día</span></div><div>
 <div class="info-card-title">Nara</div>
 <p>La excursión perfecta de un día desde Osaka o Kioto: ciervos campando a sus anchas, el Gran Buda del Todai-ji y santuarios entre bosque.</p>
 <p><strong>Días recomendados:</strong> 1, en excursión. <a class="inline-link" href="/nara">Ver la guía de Nara →</a></p></div></div>
-<div class="photo-card"><div class="photo-slot"><img src="img/japon/ciudad-hiroshima-miyajima.jpeg" alt="Torii flotante de Miyajima, en Hiroshima" loading="lazy"></div><div>
+<div class="photo-card"><div class="photo-slot city-photo-wrap"><img src="img/japon/ciudad-hiroshima-miyajima.jpeg" alt="Torii flotante de Miyajima, en Hiroshima" loading="lazy"><span class="days-tag">🗓️ 1 día largo</span></div><div>
 <div class="info-card-title">Hiroshima y Miyajima</div>
 <p>Dos caras del mismo día: el Parque Memorial de la Paz en Hiroshima, que hay que visitar con calma y respeto, y la isla de Miyajima con su torii flotante, de lo más bonito que verás en Japón.</p>
 <p><strong>Días recomendados:</strong> 1, en excursión larga. <a class="inline-link" href="/hiroshima">Ver la guía de Hiroshima y Miyajima →</a></p></div></div>
@@ -1978,23 +2030,23 @@ En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: t
 <h3 class="zone-heading">Platos típicos que no te puedes perder</h3>
 <p>Mi selección, sin separar por regiones: en la guía de cada ciudad te dejo los sitios concretos donde probarlos.</p>
 <div class="grid">
-<div class="info-card"><div class="info-card-title">🍣 Sushi</div><p>Pescado fresquísimo sobre arroz avinagrado. En barra, pieza a pieza, es otra liga.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en los mercados, como el exterior de Tsukiji en Tokio, desayunar sushi es lo normal.</div></div>
-<div class="info-card"><div class="info-card-title">🍜 Ramen</div><p>Fideos en caldo intenso, con huevo marinado y chashu. Cada región tiene el suyo.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> sorber los fideos haciendo ruido está bien visto: enfría y, dicen, sabe mejor.</div></div>
-<div class="info-card"><div class="info-card-title">🍳 Omurice</div><p>Tortilla jugosa sobre arroz frito con pollo y kétchup, a menudo con salsa demi-glace por encima. En los sitios buenos la tortilla se abre sobre el arroz como una cascada.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es cocina <em>yoshoku</em>, la occidental a la japonesa: el nombre mezcla «omelette» y «rice».</div></div>
-<div class="info-card"><div class="info-card-title">🐙 Takoyaki</div><p>Bolitas de masa con pulpo, salsa dulce y copos de bonito que bailan con el calor.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es el bocado callejero por excelencia de Osaka. Cuidado, quema de verdad.</div></div>
-<div class="info-card"><div class="info-card-title">🥞 Okonomiyaki</div><p>La «pizza japonesa» de col y masa a la plancha, con lo que quieras encima.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en Hiroshima lo hacen por capas, con fideos dentro. Rivalidad sana con Osaka.</div></div>
-<div class="info-card"><div class="info-card-title">🍤 Tempura</div><p>Marisco y verduras con un rebozado tan ligero que casi no existe.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> llegó con los portugueses en el siglo XVI y Japón la hizo suya.</div></div>
-<div class="info-card"><div class="info-card-title">🍱 Tonkatsu</div><p>Chuleta de cerdo empanada y crujiente, con col rallada y salsa espesa.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> se corta en tiras para comerlo con palillos, sin cuchillo.</div></div>
-<div class="info-card"><div class="info-card-title">🍢 Yakitori</div><p>Brochetas de pollo a la brasa, con sal o salsa tare. Imprescindible en un izakaya.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> se aprovecha todo el pollo: muslo, piel, albóndigas (tsukune)…</div></div>
-<div class="info-card"><div class="info-card-title">🍛 Curry japonés</div><p>Espeso, dulzón y reconfortante, con arroz y a menudo tonkatsu encima.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es comida casera de diario, no un plato «exótico» para ellos.</div></div>
-<div class="info-card"><div class="info-card-title">🍵 Matcha y dulces</div><p>Té verde batido, mochi, melonpan recién hecho y la tarta de queso de Rikuro en Osaka.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en Kioto el matcha está en todo: helados, tiramisú y hasta fideos.</div></div>
-<div class="info-card"><div class="info-card-title">🏪 Cena de konbini</div><p>Onigiri, sándwich de huevo, pollo frito y un postre. En Japón, otro nivel.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> el onigiri se abre con un sistema de tres pasos para que el alga quede crujiente.</div></div>
-<div class="info-card"><div class="info-card-title">🥩 Wagyu</div><p>Ternera con grasa infiltrada que se deshace en la boca. Un capricho una vez en el viaje.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> Kobe es la marca famosa, pero hay wagyu excelente en todo el país.</div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍣 Foto pendiente<small>img/japon/plato-sushi.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍣 Sushi</div><p>Pescado fresquísimo sobre arroz avinagrado. En barra, pieza a pieza, es otra liga.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en los mercados, como el exterior de Tsukiji en Tokio, desayunar sushi es lo normal.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍜 Foto pendiente<small>img/japon/plato-ramen.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍜 Ramen</div><p>Fideos en caldo intenso, con huevo marinado y chashu. Cada región tiene el suyo.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> sorber los fideos haciendo ruido está bien visto: enfría y, dicen, sabe mejor.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍳 Foto pendiente<small>img/japon/plato-omurice.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍳 Omurice</div><p>Tortilla jugosa sobre arroz frito con pollo y kétchup, a menudo con salsa demi-glace por encima. En los sitios buenos la tortilla se abre sobre el arroz como una cascada.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es cocina <em>yoshoku</em>, la occidental a la japonesa: el nombre mezcla «omelette» y «rice».</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🐙 Foto pendiente<small>img/japon/plato-takoyaki.jpeg</small></div><div class="dish-body"><div class="info-card-title">🐙 Takoyaki</div><p>Bolitas de masa con pulpo, salsa dulce y copos de bonito que bailan con el calor.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es el bocado callejero por excelencia de Osaka. Cuidado, quema de verdad.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🥞 Foto pendiente<small>img/japon/plato-okonomiyaki.jpeg</small></div><div class="dish-body"><div class="info-card-title">🥞 Okonomiyaki</div><p>La «pizza japonesa» de col y masa a la plancha, con lo que quieras encima.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en Hiroshima lo hacen por capas, con fideos dentro. Rivalidad sana con Osaka.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍤 Foto pendiente<small>img/japon/plato-tempura.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍤 Tempura</div><p>Marisco y verduras con un rebozado tan ligero que casi no existe.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> llegó con los portugueses en el siglo XVI y Japón la hizo suya.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍱 Foto pendiente<small>img/japon/plato-tonkatsu.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍱 Tonkatsu</div><p>Chuleta de cerdo empanada y crujiente, con col rallada y salsa espesa.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> se corta en tiras para comerlo con palillos, sin cuchillo.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍢 Foto pendiente<small>img/japon/plato-yakitori.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍢 Yakitori</div><p>Brochetas de pollo a la brasa, con sal o salsa tare. Imprescindible en un izakaya.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> se aprovecha todo el pollo: muslo, piel, albóndigas (tsukune)…</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍛 Foto pendiente<small>img/japon/plato-curry.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍛 Curry japonés</div><p>Espeso, dulzón y reconfortante, con arroz y a menudo tonkatsu encima.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> es comida casera de diario, no un plato «exótico» para ellos.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🍵 Foto pendiente<small>img/japon/plato-matcha-dulces.jpeg</small></div><div class="dish-body"><div class="info-card-title">🍵 Matcha y dulces</div><p>Té verde batido, mochi, melonpan recién hecho y la tarta de queso de Rikuro en Osaka.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> en Kioto el matcha está en todo: helados, tiramisú y hasta fideos.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🏪 Foto pendiente<small>img/japon/plato-cena-konbini.jpeg</small></div><div class="dish-body"><div class="info-card-title">🏪 Cena de konbini</div><p>Onigiri, sándwich de huevo, pollo frito y un postre. En Japón, otro nivel.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> el onigiri se abre con un sistema de tres pasos para que el alga quede crujiente.</div></div></div>
+<div class="info-card dish-card"><div class="dish-photo">🥩 Foto pendiente<small>img/japon/plato-wagyu.jpeg</small></div><div class="dish-body"><div class="info-card-title">🥩 Wagyu</div><p>Ternera con grasa infiltrada que se deshace en la boca. Un capricho una vez en el viaje.</p><div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> Kobe es la marca famosa, pero hay wagyu excelente en todo el país.</div></div></div>
 </div>
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> muchos restaurantes buenos son pequeños y no aceptan reserva online. Ve a horas raras, apunta tu nombre en la lista de la puerta y ten paciencia: la cola suele merecer la pena. Y si hay máquina expendedora en la entrada, se pide ahí antes de sentarte.</div>
 </section>
 
-<section id="rutas" class="guide-section">
+<section id="rutas" class="guide-section alt-bg">
 <h2>6. Rutas recomendadas</h2>
 <p>Japón tiene mucho que ofrecerte y organizar bien los desplazamientos es fundamental. Te propongo varias zonas y rutas que puedes combinar según los días de los que dispongas, tus preferencias y el ritmo que quieras llevar.</p>
 <p>No tienes que seguirlas al pie de la letra: elige tus visitas favoritas y crea tu propio recorrido.</p>
@@ -2015,15 +2067,15 @@ En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: t
 <div class="info-card"><div class="info-card-title">Sapporo y Hokkaido</div><p><strong>Tiempo recomendado: 2-4 días</strong></p><p>La isla del norte: nieve y festival de esculturas en invierno, naturaleza y marisco en verano. Mejor en avión desde Tokio u Osaka.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Sapporo, Otaru, Asahikawa, Furano, Noboribetsu Onsen.</p></div></div>
 <div class="info-card"><div class="info-card-title">Okinawa</div><p><strong>Tiempo recomendado: 3-5 días</strong></p><p>El Japón de playa y buceo, con cultura propia, distinta a la de Honshu. En avión, y mejor de abril a octubre evitando tifones.</p><div class="highlights-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 106"><use href="#sticker-map-svg"></use></svg></div><div class="highlights-card-title">Visitas destacadas:</div><p>Naha, castillo Shuri, acuario Churaumi, islas Kerama.</p></div></div>
 </div>
-<h3 id="dias" class="zone-heading">¿Cuántos días necesitas?</h3>
-<ul>
-<li><strong>7 días:</strong> Tokio (3-4) + Kioto (2-3) con una escapada a Nara u Osaka. Justo, pero se hace.</li>
-<li><strong>10 días:</strong> Tokio 4, Kioto 3, Osaka 2 y Nara en el día. La ruta equilibrada.</li>
-<li><strong>13-14 días:</strong> la mía. Añades Hiroshima y Miyajima, Universal Studios y días sin prisas.</li>
-<li><strong>15 días o más:</strong> puedes meter Hokkaido, Kyushu o los Alpes japoneses con calma.</li>
-</ul>
+<div class="sticker-sep" aria-hidden="true">🗓️</div><h3 id="dias" class="zone-heading">¿Cuántos días necesitas?</h3>
+<div class="days-bar">
+<div class="days-row"><div class="days-label">7 días <span>· justo, pero se hace</span></div><div class="days-track"><div class="days-seg d-tokio" style="flex:4">Tokio 3-4</div><div class="days-seg d-kioto" style="flex:3">Kioto 2-3</div><div class="days-seg d-nara" style="flex:1">Nara/Osaka</div></div></div>
+<div class="days-row"><div class="days-label">10 días <span>· la ruta equilibrada</span></div><div class="days-track"><div class="days-seg d-tokio" style="flex:4">Tokio 4</div><div class="days-seg d-kioto" style="flex:3">Kioto 3</div><div class="days-seg d-osaka" style="flex:2">Osaka 2</div><div class="days-seg d-nara" style="flex:1">Nara 1</div></div></div>
+<div class="days-row"><div class="days-label">13-14 días <span>· la mía: Hiroshima y Miyajima, Universal y días sin prisas</span></div><div class="days-track"><div class="days-seg d-tokio" style="flex:5">Tokio 5</div><div class="days-seg d-osaka" style="flex:4">Osaka 4</div><div class="days-seg d-kioto" style="flex:4">Kioto 4</div><div class="days-seg d-extra" style="flex:1">+1</div></div></div>
+<div class="days-row"><div class="days-label">15 días o más <span>· suma Hokkaido, Kyushu o los Alpes japoneses con calma</span></div><div class="days-track"><div class="days-seg d-tokio" style="flex:5">Tokio</div><div class="days-seg d-kioto" style="flex:4">Kioto</div><div class="days-seg d-osaka" style="flex:3">Osaka</div><div class="days-seg d-extra" style="flex:4">Hokkaido / Kyushu / Alpes</div></div></div>
+</div>
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> no intentes verlo todo. Es preferible disfrutar de menos lugares que pasar buena parte del viaje en trenes.</div>
-<h3 id="alojamiento" class="zone-heading">Tipos de alojamiento</h3>
+<div class="sticker-sep" aria-hidden="true">🏨</div><h3 id="alojamiento" class="zone-heading">Tipos de alojamiento</h3>
 <p>Estas son las opciones que vas a encontrar, para que elijas con cabeza en cada ciudad:</p>
 <div class="grid">
 <div class="info-card"><div class="card-photo"><img src="img/japon/alojamiento-business-hotel.jpeg" alt="Habitación de un business hotel en Japón" loading="lazy"></div><div class="info-card-title">🏨 Business hotel</div><p>El clásico hotel de negocios japonés: habitación pequeña pero impecable, buena cama y precio contenido. En ciudades grandes, búscalo cerca de una estación de una línea importante.</p></div>
@@ -2034,7 +2086,7 @@ En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: t
 <div class="info-card"><div class="card-photo"><img src="img/japon/alojamiento-onsen.jpeg" alt="Onsen, baño termal japonés con alojamiento" loading="lazy"></div><div class="info-card-title">♨️ Onsen con alojamiento</div><p>Ryokan con aguas termales propias: baño, cena tradicional y a dormir como un tronco.</p></div>
 </div>
 <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> muchas ciudades cobran una tasa de alojamiento por persona y noche, a veces no incluida en el precio que ves al reservar. En Kioto subió en marzo de 2026: de 200 a 400 ¥ en hoteles normales, y hasta 10.000 ¥ en habitaciones de lujo. No te arruina el viaje, pero que no te pille por sorpresa en recepción.</div>
-<h3 id="mi-ruta" class="zone-heading">Mi ruta por Japón (13 días)</h3>
+<div class="sticker-sep" aria-hidden="true">🗺️</div><h3 id="mi-ruta" class="zone-heading">Mi ruta por Japón (13 días)</h3>
 <p>Esta fue la ruta que seguí durante mi viaje, del 25 de junio al 7 de julio de 2025, entrando por Tokio y saliendo por Osaka. Puedes utilizarla como referencia o adaptarla a tus gustos.</p>
 <div class="route-day route-flex"><div><strong>Tokio · 5 días</strong><ul><li>Harajuku y Shibuya.</li><li>Senso-ji, Ueno, Akihabara, Palacio Imperial y Roppongi.</li><li>Excursión a Shimoyoshida a ver el Fuji desde la pagoda Chureito y Shibuya Sky de noche.</li><li>Shinjuku e Ikebukuro.</li><li>Cierre con teamLab, Odaiba, Ginza, Tsukiji y el Skytree.</li></ul></div><div class="photo-slot route-photo"><img src="img/japon/ruta-tokio-javier.jpeg" alt="Javier en Tokio durante su ruta por Japón" loading="lazy"></div></div>
 <div class="route-day route-flex"><div><strong>Osaka · 4 días</strong><ul><li>Castillo, mercado Kuromon, Namba y Dotonbori.</li><li>Día completo en Universal Studios.</li><li>Excursión a Nara.</li><li>Katsuo-ji con las cascadas de Minoh, antes de Umeda.</li></ul></div><div class="photo-slot route-photo"><img src="img/japon/ruta-osaka-javier.jpeg" alt="Javier en Osaka durante su ruta por Japón" loading="lazy"></div></div>
@@ -2045,7 +2097,7 @@ En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: t
 <section id="antes" class="guide-section">
 <h2>7. Antes de descubrir Japón</h2>
 <p>Un repaso rápido a lo que conviene tener presente en el día a día para moverte con respeto, evitar sustos tontos y cuidarte durante el viaje.</p>
-<h3 id="cultura" class="zone-heading">Cultura y costumbres</h3>
+<div class="sticker-sep" aria-hidden="true">⛩️</div><h3 id="cultura" class="zone-heading">Cultura y costumbres</h3>
 <h4>Silencio, colas y orden</h4>
 <p>En trenes y metro se habla bajito y no se hacen llamadas. Las colas se respetan a rajatabla, también para subir al tren, donde hay marcas en el suelo para esperar.</p>
 <h4>Templos y santuarios</h4>
@@ -2057,19 +2109,15 @@ En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: t
 <p>Propinas, ninguna: ni en restaurantes ni en taxis; el buen servicio viene de serie y dejar dinero de más puede incomodar. Al pagar, el dinero va en la bandejita junto a la caja, no en la mano.</p>
 <h4>Seis palabras que te abren puertas</h4>
 <p>Nadie espera que hables japonés, pero estas seis cuestan cero y sacan sonrisas:</p>
-<div class="words">
-<div><b>Konnichiwa</b> — hola<small>se pronuncia: kon-ní-chi-wa</small></div><div><b>Arigato gozaimasu</b> — muchas gracias<small>se pronuncia: a-ri-gá-to go-zái-mas</small></div>
-<div><b>Sumimasen</b> — perdón / disculpe<small>se pronuncia: su-mi-má-sen</small></div><div><b>Onegaishimasu</b> — por favor<small>se pronuncia: o-ne-gái-shi-mas</small></div>
-<div><b>Itadakimasu</b> — antes de comer<small>se pronuncia: i-ta-da-ki-más</small></div><div><b>Gochisosama</b> — al terminar de comer<small>se pronuncia: go-chi-so-sá-ma</small></div>
-</div>
+<div class="words"><div class="w1"><b>Konnichiwa</b> — hola<small>se pronuncia: kon-ní-chi-wa</small></div><div class="w2"><b>Arigato gozaimasu</b> — muchas gracias<small>se pronuncia: a-ri-gá-to go-zái-mas</small></div><div class="w3"><b>Sumimasen</b> — perdón / disculpe<small>se pronuncia: su-mi-má-sen</small></div><div class="w4"><b>Onegaishimasu</b> — por favor<small>se pronuncia: o-ne-gái-shi-mas</small></div><div class="w5"><b>Itadakimasu</b> — antes de comer<small>se pronuncia: i-ta-da-ki-más</small></div><div class="w6"><b>Gochisosama</b> — al terminar de comer<small>se pronuncia: go-chi-so-sá-ma</small></div></div>
 <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Curiosidad:</strong> al entrar en una tienda te gritarán «¡irasshaimase!» (bienvenido). No hace falta contestar nada: una sonrisita y listo.</div>
-<h3 id="experiencias" class="zone-heading">Tres experiencias que te recomiendo vivir ✨</h3>
+<div class="sticker-sep" aria-hidden="true">✨</div><h3 id="experiencias" class="zone-heading">Tres experiencias que te recomiendo vivir ✨</h3>
 <div class="grid">
 <div class="info-card"><div class="info-card-title">🏯 Dormir en un ryokan</div><p>Tatami, futón y desayuno tradicional. Una noche basta para vivirlo.</p></div>
 <div class="info-card"><div class="info-card-title">♨️ Bañarte en un onsen</div><p>Se entra desnudo y separado por sexos. Ducha antes, toalla fuera del agua y a relajarse. Ojo si llevas tatuajes: en algunos aún ponen pegas.</p></div>
 <div class="info-card"><div class="info-card-title">👘 Vestirte de kimono</div><p>Yo lo hice en Kioto y te lo recomiendo sin dudar: te ayudan a ponértelo y las fotos salen espectaculares.</p></div>
 </div>
-<h3 id="seguridad" class="zone-heading">Seguridad</h3>
+<div class="sticker-sep" aria-hidden="true">🛟</div><h3 id="seguridad" class="zone-heading">Seguridad</h3>
 <h4>Un país muy seguro, con sentido común</h4>
 <p>Japón es de los países más seguros para viajar: puedes moverte de noche por las ciudades sin problema. Aun así, mochila cerrada en zonas muy concurridas y objetos de valor controlados, como en cualquier sitio.</p>
 <h4>Terremotos y tifones</h4>
@@ -2083,7 +2131,7 @@ En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: t
 <h4>Asistencia médica</h4>
 <p>Si tienes síntomas importantes o persistentes, busca atención sanitaria y contacta con tu seguro de viaje. Por eso el seguro no es opcional.</p>
 
-<h3 id="compras" class="zone-heading">Compras 🛍️</h3>
+<div class="sticker-sep" aria-hidden="true">🛍️</div><h3 id="compras" class="zone-heading">Compras 🛍️</h3>
 <p>Comprar en Japón es casi una actividad más del viaje. Estas son las tiendas que vas a ver por todas partes y para qué sirve cada una:</p>
 <h4>La cultura del konbini</h4>
 <p>Las tiendas de conveniencia abren 24 horas y son mucho más que una tienda: comida lista sorprendentemente buena, cajeros, baños, impresoras, entradas y hasta envío de maletas.</p>
@@ -2126,7 +2174,7 @@ En días de cambio de ciudad, con shinkansen y transbordos, te cambia la vida: t
 <div class="tip-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div><strong>Consejo:</strong> guarda hueco en la maleta. Entre Donki, Daiso y la segunda mano, volverás con más de lo que trajiste 😅 Y recuerda el proceso tax free del apartado 2.</div>
 </section>
 
-<section id="recursos" class="guide-section">
+<section id="recursos" class="guide-section alt-bg">
 <h2>8. Enlaces y recursos útiles</h2>
 <p>Todo lo que te ayuda a aterrizar este viaje con calma: el mapa para guardar, lo que yo uso para viajar cubierto y conectado, y las apps que conviene llevar en el móvil.</p>
 <h3 id="mapa-recursos" class="zone-heading">Mapa de Japón</h3>
