@@ -1342,6 +1342,15 @@
       font-size: 0.9rem;
     }
   </style>
+
+<style>
+.author-block{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid #eadfce;border-left:5px solid #0f766e;border-radius:16px;padding:18px;margin:24px 0;box-shadow:0 4px 18px rgba(15,118,110,.08)}
+.author-block img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #fde68a;flex:0 0 auto}
+.author-title{font-weight:800;font-size:19px}.author-title a{color:#0f766e;text-decoration:none}
+.author-block p{margin:6px 0 0;color:#4b5563;line-height:1.5}
+.map-embed{width:100%;height:450px;border:0;border-radius:14px;margin:14px 0}
+@media(max-width:560px){.author-block{align-items:flex-start}.author-block img{width:80px;height:80px}.map-embed{height:380px}}
+</style>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute;visibility:hidden" aria-hidden="true">
@@ -1484,7 +1493,12 @@
         <p class="lead">Cómo organizar el viaje por libre, repartir bases sin ir a las carreras y qué ver en Bali y Nusa Penida contado desde nuestra experiencia.</p>
       </section>
 
-         <!-- ÍNDICE DESGLOSADO -->
+         
+<div class="author-block"><!-- Bloque autor -->
+<img src="img/autor-javi.jpeg" alt="Javi, de Puro Turisteo" width="96" height="96">
+<div><div class="author-title">Guía redactada por Javi · <a href="https://www.instagram.com/puroturisteo/" target="_blank" rel="noopener">@puroturisteo</a></div>
+<p>Viajé a Bali en julio de 2026 y esto es lo que me hubiera gustado saber antes de ir.</p></div></div>
+<!-- ÍNDICE DESGLOSADO -->
       <nav class="toc" aria-label="Contenido de la guía">
         <div class="toc-title">En esta guía</div>
         <ul class="toc-main">
@@ -2967,15 +2981,16 @@
       <h2>8. Enlaces y recursos útiles</h2>
       <p class="muted-p">Todo lo que te ayuda a aterrizar este viaje con calma: el mapa para guardar, nuestros vídeos y posts de la ruta, lo que yo uso para viajar cubierto y conectado, y las apps que conviene llevar en el móvil.</p>
 
-      <h3 class="zone-heading">Mapa de Bali y Nusa Penida</h3>
+      <h3 id="recurso-mapa" class="zone-heading">Mapa de Bali y Nusa Penida</h3>
       <article class="info-card">
         <div class="info-card-header">
           <span class="info-card-title">Mis sitios guardados en Google Maps</span>
           <span class="yellow-tag">Listo para guardar</span>
         </div>
         <p>He reunido en un mapa los templos, playas, cascadas, miradores y puntos de interés de la guía para que puedas consultarlo sobre la marcha o guardarlo en tu cuenta y armar tu propio mapa del viaje.</p>
-        <!-- Sustituye el # por el enlace público de tu lista/mapa de Google Maps -->
-        <a class="inline-link" href="#" target="_blank" rel="noopener">Abrir el mapa de Bali en Google Maps →</a>
+        
+        <iframe class="map-embed" src="https://www.google.com/maps/d/embed?mid=19Z8VJjlcDhRPfOgynuYB0Cc1XOlS7jA&ehbc=2E312F" loading="lazy" title="Mapa de Bali, Nusa Penida y Gili de Puro Turisteo"></iframe>
+        <a class="inline-link" href="https://www.google.com/maps/d/viewer?mid=19Z8VJjlcDhRPfOgynuYB0Cc1XOlS7jA" target="_blank" rel="noopener">Abrir mi mapa de Bali →</a>
         <div class="tip-card">
           <div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 100 96"><use href="#sticker-bubble-svg"></use></svg></div>
           <strong>Consejo:</strong> Ábrelo desde el móvil con tu sesión de Google iniciada y pulsa en <em>Seguir</em> o <em>Guardar</em> para tener los pines siempre a mano, incluso sin cobertura si descargas el mapa de la zona.
