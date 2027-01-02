@@ -304,19 +304,17 @@
     .guide-hero::before {
       content: "";
       position: absolute;
-      inset: 0 0 auto 0;
-      height: 540px;
+      inset: 0;
       background-image: var(--hero-image);
       background-size: cover;
-      background-position: 75% 60%;
+      background-position: center;
       z-index: 0;
     }
 
     .guide-hero::after {
       content: "";
       position: absolute;
-      inset: 0 0 auto 0;
-      height: 540px;
+      inset: 0;
       background: linear-gradient(
         to bottom,
         rgba(12, 20, 18, 0.42) 0%,
@@ -334,13 +332,6 @@
 
     .guide-header {
       padding: 6px 0 22px;
-      min-height: 450px;
-    }
-
-    @media (max-width: 640px) {
-      .guide-hero::before, .guide-hero::after { height: 730px; }
-      .guide-hero::before { background-position: 82% 58%; }
-      .guide-header { min-height: 630px; }
     }
 
     .breadcrumb {
