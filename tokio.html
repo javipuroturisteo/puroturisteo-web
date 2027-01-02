@@ -1686,6 +1686,12 @@
       .tokio-photo{width:100%;max-width:520px;height:auto;border-radius:14px;display:block;margin:14px 0 16px}
     .tokio-wide-photo{width:100%;height:auto;border-radius:14px;display:block;margin:14px 0 16px}
     .tokio-card-photo{width:100%;height:160px;object-fit:cover;border-radius:12px;display:block;margin-bottom:12px}
+
+    .foto-marca{position:relative;display:block;max-width:520px;margin:14px 0 16px}
+    .foto-marca .tokio-photo{margin:0}
+    .foto-marca-card{max-width:none;margin:0 0 12px}
+    .foto-marca-card .tokio-card-photo{margin-bottom:0}
+    .foto-marca::after{content:"@puroturisteo";position:absolute;right:10px;bottom:8px;color:#fff;font-size:12px;font-weight:600;letter-spacing:.02em;text-shadow:0 1px 4px rgba(0,0,0,.65);pointer-events:none}
     .tokio-logo{max-width:180px;max-height:72px;object-fit:contain;display:block;margin:0 auto 12px}
   </style>
 </head>
@@ -1922,37 +1928,37 @@
     <p>Con esa idea en la cabeza, te dejo los barrios que yo miraría si fuera tú, según el plan que traigas y lo que quieras gastarte 👇</p>
     <div class="grid2">
       <div class="info-card">
-        <img class="tokio-card-photo" src="img/tokio/dormir-shinjuku.jpeg" alt="Shinjuku para dormir" loading="lazy">
+        <span class="foto-marca foto-marca-card"><img class="tokio-card-photo" src="img/tokio/dormir-shinjuku.jpeg" alt="Shinjuku para dormir" loading="lazy"></span>
         <div class="info-card-title">🏙️ Shinjuku</div>
         <p>Aquí tienes la estación más grande del mundo y conexiones para moverte a todo, incluidos trenes a Hakone y el Fuji. Tendrás ambiente nocturno y mucho donde cenar. Eso sí, prepárate: es intenso; si buscas un barrio tranquilo, este no es el tuyo.</p>
         <span class="encaja-tag">🏷️ Te encaja si quieres moverte en tren a todas partes.</span>
       </div>
       <div class="info-card">
-        <img class="tokio-card-photo" src="img/tokio/dormir-shibuya.jpeg" alt="Shibuya para dormir" loading="lazy">
+        <span class="foto-marca foto-marca-card"><img class="tokio-card-photo" src="img/tokio/dormir-shibuya.jpeg" alt="Shibuya para dormir" loading="lazy"></span>
         <div class="info-card-title">🚦 Shibuya</div>
         <p>Aquí estás en el Tokio joven y de neones. Te viene perfecto para salir a cenar andando y para acercarte a Harajuku y Daikanyama. Eso sí, prepara la cartera: suele ser de lo más caro.</p>
         <span class="encaja-tag">🏷️ Te encaja si tu plan es más nocturno que madrugador.</span>
       </div>
       <div class="info-card">
-        <img class="tokio-card-photo" src="img/tokio/dormir-asakusa.jpeg" alt="Asakusa para dormir" loading="lazy">
+        <span class="foto-marca foto-marca-card"><img class="tokio-card-photo" src="img/tokio/dormir-asakusa.jpeg" alt="Asakusa para dormir" loading="lazy"></span>
         <div class="info-card-title">🏮 Asakusa</div>
         <p>Aquí tienes el Tokio tradicional, con el templo Senso-ji a mano y precios más amables. Te moverás muy bien hacia Ginza y hacia Nikko (Tobu), algo peor hacia el oeste (Shibuya/Shinjuku).</p>
         <span class="encaja-tag">🏷️ Te encaja si buscas calma y cuidar el presupuesto.</span>
       </div>
       <div class="info-card">
-        <img class="tokio-card-photo" src="img/tokio/dormir-ikebukuro.jpeg" alt="Ikebukuro para dormir" loading="lazy">
+        <span class="foto-marca foto-marca-card"><img class="tokio-card-photo" src="img/tokio/dormir-ikebukuro.jpeg" alt="Ikebukuro para dormir" loading="lazy"></span>
         <div class="info-card-title">🎮 Ikebukuro</div>
         <p>Tienes un gran nudo de trenes al norte, ambiente friki y precios más bajos que en Shinjuku o Shibuya. Desde aquí puedes salir en tren a Kawagoe y Chichibu.</p>
         <span class="encaja-tag">🏷️ Te encaja si quieres cuidar el presupuesto sin renunciar a buenas conexiones.</span>
       </div>
       <div class="info-card">
-        <img class="tokio-card-photo" src="img/tokio/dormir-ginza.jpeg" alt="Ginza / Tokyo Station para dormir" loading="lazy">
+        <span class="foto-marca foto-marca-card"><img class="tokio-card-photo" src="img/tokio/dormir-ginza.jpeg" alt="Ginza / Tokyo Station para dormir" loading="lazy"></span>
         <div class="info-card-title">🛍️ Ginza / Tokyo Station</div>
         <p>Si duermes aquí, estás en una zona elegante y muy práctica si llegas o te vas en shinkansen: la estación de Tokio la tienes al lado. De noche tendrás más calma (y pagarás más).</p>
         <span class="encaja-tag">🏷️ Te encaja si tu ruta sigue hacia Kioto u Osaka.</span>
       </div>
       <div class="info-card">
-        <img class="tokio-card-photo" src="img/tokio/dormir-akasaka.jpeg" alt="Akasaka / Roppongi para dormir" loading="lazy">
+        <span class="foto-marca foto-marca-card"><img class="tokio-card-photo" src="img/tokio/dormir-akasaka.jpeg" alt="Akasaka / Roppongi para dormir" loading="lazy"></span>
         <div class="info-card-title">🌿 Akasaka / Roppongi</div>
         <p>Aquí duermes en una zona céntrica y más residencial, con varias líneas de metro cruzándose (Ginza, Marunouchi, Chiyoda, Namboku…). Tendrás tranquilidad de noche sin estar lejos de nada.</p>
         <span class="encaja-tag">🏷️ Es donde dormí yo</span>
@@ -2046,7 +2052,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Puerta Kaminarimon y calle Nakamise</div>
         <p class="spot-summary">La entrada clásica a Asakusa, con su farolillo gigante, y la calle que te lleva en línea recta hasta el templo. Tu primera foto del barrio, sí o sí 📷 Una calle corta y muy fotogénica, con la puerta a un extremo y el templo al otro. Recórrela sin prisa y mira hacia atrás al llegar: la vista de la puerta con la pagoda es de postal.</p>
-        <img class="tokio-photo" src="img/tokio/kaminarimon-nakamise.jpeg" alt="La puerta Kaminarimon (el farolillo gigante)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/kaminarimon-nakamise.jpeg" alt="La puerta Kaminarimon (el farolillo gigante)" loading="lazy"></span>
         <p>La puerta original se levantó en 942, pero la que ves hoy es de 1960: la anterior ardió en un incendio en 1865 y estuvo casi un siglo sin reconstruirse, hasta que la pagó Konosuke Matsushita, el fundador de Panasonic. A los lados del farolillo te vigilan Fujin, dios del viento, y Raijin, dios del trueno.</p>
         <p><strong>Cómo visitarlo:</strong> Es una calle abierta, sin entrada. A media mañana se llena muchísimo: si puedes, llega antes de las 9:00 y recórrela con poca gente.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kaminarimon+Nakamise+Asakusa+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2055,7 +2061,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Templo Senso-ji</div>
         <p class="spot-summary">El templo más antiguo de la ciudad y el corazón de Asakusa. Al final de Nakamise te espera el recinto completo, con su pabellón principal, la pagoda de cinco pisos y las callejuelas de alrededor. Y quédate con el ambiente: es un templo de toda la vida, no un museo; el Tokio tradicional que te imaginas antes de venir.</p>
-        <img class="tokio-photo" src="img/tokio/senso-ji.jpeg" alt="Templo Senso-ji (el pabellón o la pagoda, si puede ser de noche iluminado)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/senso-ji.jpeg" alt="Templo Senso-ji (el pabellón o la pagoda, si puede ser de noche iluminado)" loading="lazy"></span>
         <p>Su historia se remonta a 628, cuando, según la tradición, dos hermanos pescadores sacaron del río Sumida una estatua de Kannon, la bodhisattva de la compasión. En 645 se construyó aquí su pabellón, con la imagen escondida para siempre: ni los propios sacerdotes la han visto. El pabellón que vas a ver hoy es de 1958, reconstruido con donaciones tras el bombardeo de 1945.</p>
         <p><strong>Cómo visitarlo:</strong> El recinto está abierto y la visita es gratuita. Llega pronto y lo vas a disfrutar de otra manera, con mucha menos gente.</p>
         <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Recomendación:</strong> Visítalo también de noche 🌙 Yo lo vi iluminado y te lo recomiendo mucho: al anochecer el recinto se queda casi vacío y el templo cambia por completo.</div>
@@ -2065,7 +2071,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Tokyo Skytree</div>
         <p class="spot-summary">La torre que domina el este de Tokio y que vas a tener presente desde Asakusa. Cruzando el río Sumida la tienes a un paseo del templo, y se merece su propio hueco en tu plan. Si te apetece subir, tienes la ciudad entera a tus pies desde una de las torres más altas del mundo. Es el mirador para entender de golpe lo enorme que es Tokio.</p>
-        <img class="tokio-photo" src="img/tokio/tokyo-skytree.jpeg" alt="Tokyo Skytree" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/tokyo-skytree.jpeg" alt="Tokyo Skytree" loading="lazy"></span>
         <p>El Skytree se inauguró en 2012 como torre de emisiones de televisión digital, porque la Torre de Tokio se había quedado corta entre tanto rascacielos. Mide 634 metros: es la torre más alta del mundo, y su altura no es casual, porque 6-3-4 se lee «mu-sa-shi», el nombre histórico de esta región.</p>
         <p><strong>Cómo visitarlo:</strong> Si vas a subir a la torre, reserva tu entrada con antelación, que es de los planes que se llenan.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Tokyo+Skytree" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2083,7 +2089,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Parque de Ueno</div>
         <p class="spot-summary">El pulmón verde del barrio: caminos anchos, árboles enormes y templos repartidos por el parque. Te da para bajar el ritmo a mitad de la ruta por el norte de Tokio. Paseo tranquilo, templos pequeños y museos alrededor. En época de cerezos se pone precioso, pero cualquier día te sirve como respiro.</p>
-        <img class="tokio-photo" src="img/tokio/parque-ueno.jpeg" alt="Parque de Ueno (caminos y árboles del parque)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/parque-ueno.jpeg" alt="Parque de Ueno (caminos y árboles del parque)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> El parque es abierto y gratuito. Combínalo con Asakusa el mismo día: están cerca y te queda una mañana redonda.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ueno+Park+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2091,7 +2097,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Santuario Toshogu de Ueno</div>
         <p class="spot-summary">El santuario dorado escondido entre los árboles del parque. Yo sí entré, y te lo recomiendo: es pequeño, muy cuidado y mucho más tranquilo de lo que te esperas. Un recinto de santuario con detalles dorados y tallas de colores, en pleno parque. Se visita en un rato corto y te deja una de las fotos bonitas de Ueno.</p>
-        <img class="tokio-photo" src="img/tokio/toshogu-ueno.jpeg" alt="Santuario Toshogu de Ueno (el pabellón dorado entre árboles)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/toshogu-ueno.jpeg" alt="Santuario Toshogu de Ueno (el pabellón dorado entre árboles)" loading="lazy"></span>
         <p>Se fundó en 1627 en honor a Tokugawa Ieyasu, el shogun que unificó Japón y convirtió Edo, la actual Tokio, en su capital. El pabellón dorado que ves es de 1651, obra del tercer shogun, Iemitsu, pensado como una versión en miniatura del Toshogu de Nikko para quien no pudiera viajar hasta allí. Y ojo al mérito: sobrevivió a la batalla de Ueno de 1868, al terremoto de 1923 y a los bombardeos de 1945.</p>
         <p><strong>Cómo visitarlo:</strong> Está dentro del parque, así que lo metes en el mismo paseo sin desviarte. Respeta el ambiente: es un lugar de culto, no solo un decorado para fotos.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ueno+Toshogu+Shrine+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2112,7 +2118,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">La calle principal de Akihabara</div>
         <p class="spot-summary">Neones, carteles imposibles y edificios enteros dedicados al anime, el manga y los videojuegos. Aunque no seas muy otaku, el espectáculo de la calle en sí ya te merece la visita. Una avenida de edificios con carteles gigantes y neones, y callejuelas alrededor con el mismo ambiente en versión pequeña. Es para pasearla mirando hacia arriba.</p>
-        <img class="tokio-photo" src="img/tokio/calle-principal-akihabara.jpeg" alt="La calle principal de Akihabara (de noche, con los neones)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/calle-principal-akihabara.jpeg" alt="La calle principal de Akihabara (de noche, con los neones)" loading="lazy"></span>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Akihabara+Chuo+Dori+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
 
@@ -2144,7 +2150,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">El cruce principal y la avenida de Ginza</div>
         <p class="spot-summary">La milla de oro de Tokio: el cruce principal, con su reloj y sus edificios históricos a ambos lados de la avenida. Es un paseo elegante, de mirar fachadas. Arquitectura y fachadas para mirar sin prisa. Si es fin de semana, verás la avenida principal peatonalizada, con mesas en plena calle.</p>
-        <img class="tokio-photo" src="img/tokio/cruce-ginza.jpeg" alt="Cruce principal de Ginza (la avenida y sus edificios)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/cruce-ginza.jpeg" alt="Cruce principal de Ginza (la avenida y sus edificios)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Calle abierta, para pasearla de arriba abajo. Ven a última hora de la tarde y quédate a verla iluminada.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ginza+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2152,7 +2158,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Teatro Kabuki-za</div>
         <p class="spot-summary">El teatro de kabuki de Ginza, con su fachada inconfundible en plena calle principal. Aunque no entres a una función, párate a verlo: es historia de Tokio en mitad de la milla de oro. Funciones de kabuki, el teatro tradicional japonés, y una zona de exposición para asomarte al mundo del kabuki sin ver la obra entera.</p>
-        <img class="tokio-photo" src="img/tokio/kabuki-za.jpeg" alt="Teatro Kabuki-za (la fachada en plena Ginza)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/kabuki-za.jpeg" alt="Teatro Kabuki-za (la fachada en plena Ginza)" loading="lazy"></span>
         <p>El primer Kabuki-za abrió en 1889, cuando el kabuki buscaba dejar de verse como teatro popular y ganarse el respeto oficial. El edificio actual es ya el quinto en este mismo sitio: el de 2013, tras incendios, el terremoto de 1923 y los bombardeos de 1945. La fachada que ves reproduce la del teatro anterior, así que en realidad estás mirando dos épocas a la vez.</p>
         <p><strong>Cómo visitarlo:</strong> Si te apetece ver un acto suelto, infórmate en taquilla el mismo día; si no, con ver la fachada y entrar a curiosear ya te llevas la visita.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kabuki-za+Ginza+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2161,7 +2167,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Palacio Imperial</div>
         <p class="spot-summary">El palacio del emperador, rodeado de fosos, puentes y jardines, a un paseo de Ginza y de la estación de Tokio. Es el Tokio sereno que no te esperas en pleno centro. Los jardines del este, abiertos al público, y las vistas del puente Nijubashi con el palacio al fondo. Paseo verde y tranquilo entre rascacielos.</p>
-        <img class="tokio-photo" src="img/tokio/palacio-imperial.jpeg" alt="Palacio Imperial (el puente Nijubashi o los jardines)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/palacio-imperial.jpeg" alt="Palacio Imperial (el puente Nijubashi o los jardines)" loading="lazy"></span>
         <p>Estás pisando el antiguo castillo de Edo, la fortaleza desde la que los Tokugawa gobernaron Japón entre 1603 y 1868. Cuando cayó el shogunato, el emperador se mudó aquí desde Kioto y el castillo se convirtió en palacio imperial. Los fosos, las murallas de piedra y las torres que ves son herencia directa de aquella fortaleza.</p>
         <p><strong>Cómo visitarlo:</strong> El palacio en sí no se visita por dentro como un museo: lo tuyo es pasear los jardines y verlo desde fuera. Mira el día de cierre de los jardines antes de ir.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Imperial+Palace+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2170,7 +2176,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Estación Central de Tokio (Tokyo Station)</div>
         <p class="spot-summary">La gran estación de Tokio, a un paseo de Ginza, y mucho más que un sitio para coger trenes: su fachada de ladrillo rojo del lado de Marunouchi es de los edificios más bonitos de la ciudad. Aunque no cojas ningún shinkansen, acércate a verla, que te merece la pena 🚄</p>
-        <img class="tokio-photo" src="img/tokio/estacion-central-tokio.jpeg" alt="La Estación Central de Tokio (la fachada de ladrillo rojo de Marunouchi)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/estacion-central-tokio.jpeg" alt="La Estación Central de Tokio (la fachada de ladrillo rojo de Marunouchi)" loading="lazy"></span>
         <p>Se inauguró el 20 de diciembre de 1914 como la estación central que unía las líneas que hasta entonces terminaban en sitios distintos de Tokio. El edificio de Marunouchi, obra de Kingo Tatsuno, padre de la arquitectura moderna japonesa, quedó muy dañado en los bombardeos de 1945 y perdió su tercera planta y sus cúpulas; en 2012 se restauró tal y como era en 1914. Está en Marunouchi, ya en el distrito de Chiyoda, justo enfrente del Palacio Imperial; el lado contrario, Yaesu, es el que mira hacia Ginza y Chuo.</p>
         <p><strong>Cómo visitarlo:</strong> Para la foto, sal por el lado de Marunouchi y mírala desde la plaza. Por dentro es una ciudad: shinkansen hacia todo Japón, líneas JR y metro, y calles enteras de tiendas y restaurantes dentro de la propia estación.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Tokyo+Station+Marunouchi+Building" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2190,7 +2196,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Santuario Hie</div>
         <p class="spot-summary">El santuario de Akasaka, al que subes entre torii rojos y con escaleras mecánicas, sí, mecánicas 😅 Es de esos sitios que te sorprenden en mitad de la ciudad. Un recinto de santuario muy cuidado, con su túnel de torii para la foto y mucha calma a dos minutos de las oficinas de Akasaka.</p>
-        <img class="tokio-photo" src="img/tokio/santuario-hie.jpeg" alt="Santuario Hie (el túnel de torii rojos)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/santuario-hie.jpeg" alt="Santuario Hie (el túnel de torii rojos)" loading="lazy"></span>
         <p>Nació como santuario guardián del castillo de Edo: en 1478, Ota Dokan, el señor que construyó el castillo, lo instaló dentro de la fortaleza, y los Tokugawa lo veneraron como protector de la ciudad. Está en esta colina desde 1659; los edificios actuales son de 1958, reconstruidos tras los bombardeos de 1945. Su festival, el Sanno Matsuri, es uno de los tres grandes festivales del antiguo Edo.</p>
         <p><strong>Cómo visitarlo:</strong> Se visita en un rato corto y encaja perfecto si duermes por la zona o pasas camino de Roppongi. Sube sin prisa y baja por el otro lado.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hie+Shrine+Akasaka+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2199,7 +2205,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Roppongi: torres y calles</div>
         <p class="spot-summary">El barrio de las torres y los museos de Tokio. De día te da paseo entre rascacielos; al anochecer, las calles se llenan de ambiente. Tú eliges tu versión. Las torres de Roppongi Hills y Tokyo Midtown, con sus miradores, y calles con mucho ambiente al caer el sol.</p>
-        <img class="tokio-photo" src="img/tokio/roppongi.jpeg" alt="Roppongi (las torres o las calles al anochecer)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/roppongi.jpeg" alt="Roppongi (las torres o las calles al anochecer)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Ven a media tarde y quédate hasta que se enciendan las luces. Si te apetece un mirador, reserva tu entrada con antelación.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Roppongi+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2207,7 +2213,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Torre de Tokio</div>
         <p class="spot-summary">La torre roja y blanca de toda la vida, la de las películas. Verla de cerca, y sobre todo iluminada al anochecer, es de esos momentos que te dicen «estoy en Tokio» 🗼 Puedes subir a sus miradores para ver la ciudad, o simplemente verla desde la calle y desde los alrededores de Roppongi y Shiba.</p>
-        <img class="tokio-photo" src="img/tokio/torre-tokio.jpeg" alt="La Torre de Tokio (iluminada al anochecer)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/torre-tokio.jpeg" alt="La Torre de Tokio (iluminada al anochecer)" loading="lazy"></span>
         <p>Se inauguró en 1958 como torre de emisiones de radio y televisión, inspirada en la Torre Eiffel pero 9 metros más alta que ella en su momento: 333 metros. Fue la estructura más alta de Japón hasta que el Skytree la superó en 2012, y aun así sigue siendo el símbolo clásico de la ciudad, el de las películas.</p>
         <p><strong>Cómo visitarlo:</strong> Si subes, compra tu entrada con tiempo; si no, acércate al atardecer, que es cuando se enciende y mejor foto te llevas.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Tokyo+Tower+Japan" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2227,7 +2233,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Gobierno Metropolitano</div>
         <p class="spot-summary">Los rascacielos del oeste de Shinjuku, con miradores gratuitos en el edificio del Gobierno Metropolitano. Vistas de la ciudad entera desde lo alto, y en días claros, con suerte, hasta el Fuji a lo lejos.</p>
-        <img class="tokio-photo" src="img/tokio/gobierno-metropolitano.jpeg" alt="Gobierno Metropolitano (las dos torres desde la plaza)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/gobierno-metropolitano.jpeg" alt="Gobierno Metropolitano (las dos torres desde la plaza)" loading="lazy"></span>
         <p>Es obra del arquitecto Kenzo Tange, uno de los grandes nombres de la arquitectura japonesa del siglo XX, y se terminó en 1991. Sus dos torres, de 243 metros, recuerdan a una catedral gótica partida en dos, y al abrir fue el edificio más alto de Tokio.</p>
         <p><strong>Cómo visitarlo:</strong> Miradores gratuitos, con horario de edificio público: comprueba el día de cierre de cada mirador antes de ir.</p>
         <div class="curiosity-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 100"><use href="#sticker-bulb-svg"></use></svg></div><strong>Recomendación:</strong> Quédate por la zona al anochecer para el videomapping 🌃 La fachada este del edificio se convierte en una pantalla enorme con el espectáculo <strong>TOKYO Night &amp; Light</strong>, gratuito y desde la plaza de delante. Hay pases cada 30 minutos hasta las 21:30; la hora del primero cambia según el mes, así que mira el horario del día antes de ir. <a class="map-link" href="https://www.instagram.com/reel/DVg56qojUf9/" target="_blank" rel="noopener">Ver mi reel del videomapping →</a></div>
@@ -2237,7 +2243,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Kabukicho y la cabeza de Godzilla</div>
         <p class="spot-summary">La zona de neones de Shinjuku, con pantallas, cines y ambiente a todas horas. Y sobre un edificio, asomando entre los carteles, la cabeza de Godzilla: búscala, que la foto es obligatoria 🦖 Calles para pasear mirando hacia arriba, entre neones y carteles imposibles. Es el Shinjuku de película.</p>
-        <img class="tokio-photo" src="img/tokio/kabukicho-godzilla.jpeg" alt="Kabukicho (los neones y la cabeza de Godzilla)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/kabukicho-godzilla.jpeg" alt="Kabukicho (los neones y la cabeza de Godzilla)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Pasea sin rumbo fijo, pero ignora a quien te ofrezca «bares especiales» por la calle: entra solo en sitios que elijas tú y con precios claros en la puerta.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kabukicho+Godzilla+Head+Shinjuku+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2245,7 +2251,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">La pantalla del gato de Shinjuku</div>
         <p class="spot-summary">En la salida este de la estación de Shinjuku, una pantalla curva gigante esconde a su habitante más famoso: un gato tricolor en 3D que se despierta, maúlla, se estira y te mira desde arriba entre anuncio y anuncio 🐱 Apareció en julio de 2021 en la pantalla Cross Shinjuku Vision y se convirtió en un símbolo del barrio casi de la noche a la mañana.</p>
-        <img class="tokio-photo" src="img/tokio/pantalla-gato-shinjuku.jpeg" alt="La pantalla del gato de Shinjuku (el gato 3D en la salida este)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/pantalla-gato-shinjuku.jpeg" alt="La pantalla del gato de Shinjuku (el gato 3D en la salida este)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Es gratis y se ve desde la plaza de la salida este, que es donde el efecto 3D funciona de verdad. La pantalla emite de 7:00 a 1:00 y el gato tiene su propio «canal» cada cuarto de hora, además de asomarse entre los anuncios: quédate unos minutos y lo pillas seguro.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cross+Shinjuku+Vision+Giant+3D+Cat+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2253,17 +2259,17 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Shinjuku Gyoen</div>
         <p class="spot-summary">El jardín para respirar verde de día, entre tanto rascacielos. Ideal si necesitas bajar el ritmo a mitad del viaje. Césped, árboles enormes y dos paradas que no te puedes saltar dentro del propio jardín: el <strong>pabellón de Taiwán</strong> y el <strong>gran invernadero</strong>. En época de cerezos o de hojas rojas se pone precioso 🌸</p>
-        <img class="tokio-photo" src="img/tokio/shinjuku-gyoen.jpeg" alt="Shinjuku Gyoen (el jardín con los rascacielos detrás)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/shinjuku-gyoen.jpeg" alt="Shinjuku Gyoen (el jardín con los rascacielos detrás)" loading="lazy"></span>
 
         <div class="spot-subname">El pabellón de Taiwán</div>
         <p>En el jardín japonés, junto al estanque, te encuentras este pabellón de tejado rojizo reflejándose en el agua. Es de esos rincones que te obligan a parar un momento en mitad del paseo.</p>
-        <img class="tokio-photo" src="img/tokio/pabellon-taiwan-shinjuku-gyoen.jpeg" alt="Pabellón de Taiwán (en Shinjuku Gyoen, junto al estanque)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/pabellon-taiwan-shinjuku-gyoen.jpeg" alt="Pabellón de Taiwán (en Shinjuku Gyoen, junto al estanque)" loading="lazy"></span>
         <p>Se construyó en 1927 para conmemorar la boda del entonces príncipe heredero Hirohito, el futuro emperador Showa, pagado por residentes japoneses en Taiwán tras su visita a la isla en 1923. Por eso su estilo es el Binnan, propio de Taiwán, y hasta la madera vino de allí: cedro taiwanés en los pilares y ciprés taiwanés en el techo. Y ojo al mérito: fue uno de los dos únicos edificios del jardín que sobrevivieron a los bombardeos de 1945.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kyu-Goryotei+Taiwan+Pavilion+Shinjuku+Gyoen" target="_blank" rel="noopener">Ver el pabellón en Google Maps →</a>
 
         <div class="spot-subname">El gran invernadero</div>
         <p>Cerca de la puerta Okido te espera la otra gran parada del jardín: un invernadero de cristal enorme, de unos 2.750 m², con cerca de 1.000 tipos de plantas en exposición. Dentro cambias de mundo: plantas tropicales y subtropicales, orquídeas y especies en peligro de extinción que aquí se conservan y se cultivan 🌿</p>
-        <img class="tokio-photo" src="img/tokio/invernadero-shinjuku-gyoen.jpeg" alt="Gran invernadero de Shinjuku Gyoen (la estructura de cristal o las plantas tropicales de dentro)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/invernadero-shinjuku-gyoen.jpeg" alt="Gran invernadero de Shinjuku Gyoen (la estructura de cristal o las plantas tropicales de dentro)" loading="lazy"></span>
         <p>Su historia viene de lejos: el primer invernadero del jardín se levantó en 1875 y el de estilo occidental, con calefacción para cultivar orquídeas y plantas tropicales, en 1892. Los bombardeos de 1945 lo destruyeron; se reconstruyó en 1958, cuando fue uno de los más grandes de Asia, y en 2012 se remodeló a fondo como invernadero más sostenible, dedicado también a preservar plantas en peligro.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shinjuku+Gyoen+Greenhouse+Tokyo" target="_blank" rel="noopener">Ver el invernadero en Google Maps →</a>
 
@@ -2287,7 +2293,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">El cruce de Shibuya</div>
         <p class="spot-summary">El cruce más famoso del mundo, con pantallas por todas partes y una marabunta cruzando en todas direcciones cada vez que el semáforo se pone en verde. Cruza con la gente una vez, que tienes que hacerlo: es el Tokio de neones que traías en la cabeza.</p>
-        <img class="tokio-photo" src="img/tokio/cruce-shibuya.jpeg" alt="Cruce de Shibuya (el cruce con la marabunta)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/cruce-shibuya.jpeg" alt="Cruce de Shibuya (el cruce con la marabunta)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Espacio abierto, sin entrada. Al atardecer y de noche, con todo encendido, es cuando más impresiona.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shibuya+Crossing+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2295,7 +2301,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">La estatua de Hachiko</div>
         <p class="spot-summary">Junto a la estación, a un paso del cruce, te espera Hachiko, el perro fiel que cada día iba a esperar a su dueño a la estación, y siguió yendo durante años después de que este muriera. Hoy su estatua es el punto de encuentro de medio Tokio: «quedamos en Hachiko» y todo el mundo sabe dónde es.</p>
-        <img class="tokio-photo" src="img/tokio/hachiko.jpeg" alt="La estatua de Hachiko (junto a la estación)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/hachiko.jpeg" alt="La estatua de Hachiko (junto a la estación)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Está en la plaza de la salida Hachiko de la estación de Shibuya, frente al cruce. Suele haber cola para la foto, así que ten un poco de paciencia y hazla, que es de las obligatorias.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hachiko+Statue+Shibuya+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2303,7 +2309,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Shibuya Sky</div>
         <p class="spot-summary">El mirador en la azotea de Shibuya Scramble Square, justo encima de la estación y del cruce, a 229 metros sobre la calle. Desde arriba entiendes de golpe la magnitud del invento: el cruce a tus pies, la ciudad en 360 grados y, en días claros, hasta el Skytree y el Fuji a lo lejos.</p>
-        <img class="tokio-photo" src="img/tokio/shibuya-sky.jpeg" alt="Shibuya Sky (la azotea con el cruce abajo)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/shibuya-sky.jpeg" alt="Shibuya Sky (la azotea con el cruce abajo)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Entrada con día y hora, y se compra online: salen a la venta dos semanas antes y las horas del atardecer vuelan, así que no lo dejes para el último día. Si en la web se agota, en taquilla tampoco te venden la de adulto. Se entra por la planta 14 del edificio, abre de 10:00 a 22:30 (última entrada 21:20) y la azotea puede cerrar si hace mal tiempo.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shibuya+Sky+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2316,7 +2322,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Calle Takeshita</div>
         <p class="spot-summary">La calle más loca de Harajuku: corta, estrecha, siempre llena de gente y con el ambiente juvenil más famoso de Tokio. Una calle de colores y carteles que no verás en ningún otro sitio. Es para recorrerla entera, de principio a fin, sin prisa, mirando el ambiente.</p>
-        <img class="tokio-photo" src="img/tokio/calle-takeshita.jpeg" alt="La calle Takeshita (el ambiente de la calle)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/calle-takeshita.jpeg" alt="La calle Takeshita (el ambiente de la calle)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Calle abierta, sin entrada. Los fines de semana se pone a reventar: si puedes, ve entre semana o a primera hora.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Takeshita+Street+Harajuku+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2324,7 +2330,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Santuario Meiji Jingu</div>
         <p class="spot-summary">A dos minutos de Takeshita, silencio absoluto entre árboles enormes. Dos mundos pegados: haz los dos en el mismo paseo y notarás el contraste de verdad. Un bosque enorme en plena ciudad y el santuario al final del camino de grava. Es de los sitios que más paz dan en Tokio.</p>
-        <img class="tokio-photo" src="img/tokio/meiji-jingu.jpeg" alt="Santuario Meiji Jingu (el camino del bosque o el torii grande)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/meiji-jingu.jpeg" alt="Santuario Meiji Jingu (el camino del bosque o el torii grande)" loading="lazy"></span>
         <p>Se inauguró en 1920 en honor al emperador Meiji, bajo cuyo reinado Japón pasó de país feudal a potencia moderna, y de su esposa, la emperatriz Shoken. El bosque que lo rodea no es natural: se plantó con unos 100.000 árboles donados de todo Japón, pensados para convertirse con los siglos en un bosque eterno. Los edificios actuales son de 1958, reconstruidos tras los bombardeos de 1945, pero el bosque sobrevivió.</p>
         <p><strong>Cómo visitarlo:</strong> Recinto abierto y gratuito, con horario diurno. Entra por la mañana, con calma, y después recorre Takeshita.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Meiji+Jingu+Harajuku+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2333,7 +2339,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Parque Yoyogi</div>
         <p class="spot-summary">El parque grande pegado a Meiji Jingu y Harajuku, para tumbarte en el césped y ver la vida tokiota pasar. Es el respiro perfecto entre tanto neón. Césped, árboles, gente haciendo deporte, ensayando o de pícnic. Los fines de semana tiene un ambiente buenísimo.</p>
-        <img class="tokio-photo" src="img/tokio/parque-yoyogi.jpeg" alt="Parque Yoyogi (el césped y los árboles)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/parque-yoyogi.jpeg" alt="Parque Yoyogi (el césped y los árboles)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Parque abierto y gratuito. Combínalo con Meiji Jingu y Takeshita en la misma mañana y te queda el plan completo.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Yoyogi+Park+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2341,7 +2347,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Omotesando</div>
         <p class="spot-summary">La avenida elegante que baja de Harajuku, con edificios de arquitectura imposible y árboles a ambos lados. Es el Ginza con otro aire, para pasear mirando hacia arriba. Edificios de autor y fachadas que parecen esculturas. El paseo, sin más, ya te merece la pena.</p>
-        <img class="tokio-photo" src="img/tokio/omotesando.jpeg" alt="Omotesando (la avenida arbolada y sus edificios)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/omotesando.jpeg" alt="Omotesando (la avenida arbolada y sus edificios)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Calle abierta. Úsala para bajar andando hacia Shibuya y enlazas barrios sin coger el tren.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Omotesando+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2349,7 +2355,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Cat Street</div>
         <p class="spot-summary">La calle estrecha que baja de Harajuku hacia Shibuya, mucho más tranquila y con otro aire que Takeshita: boutiques, tiendas vintage, cafés y galerías en un paseo de algo menos de un kilómetro. Es el Harajuku de detrás, el que se pasea sin empujones 🐈</p>
-        <img class="tokio-photo" src="img/tokio/cat-street.jpeg" alt="Cat Street (la calle entre Harajuku y Shibuya)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/cat-street.jpeg" alt="Cat Street (la calle entre Harajuku y Shibuya)" loading="lazy"></span>
         <p>Su nombre oficial es paseo del antiguo río Shibuya, y no es casualidad: la calle va sobre el cauce del río, que se soterró en los años de los Juegos Olímpicos de 1964. El río sigue corriendo bajo tus pies mientras paseas, y la calle conserva hasta sus curvas.</p>
         <p><strong>Cómo visitarlo:</strong> Calle abierta, sin entrada. Úsala como camino entre Harajuku y Shibuya en vez de bajar por la avenida grande; las tiendas suelen abrir sobre las 11:00, así que no madrugues demasiado para este paseo.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cat+Street+Harajuku+Shibuya+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2365,7 +2371,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Yurikamome y Rainbow Bridge</div>
         <p class="spot-summary">El tren sin conductor que une Odaiba con el centro cruzando la bahía por el Rainbow Bridge. Llegar ya te va a encantar: el trayecto justifica la visita 🚝 Vistas de la bahía y de los rascacielos desde el tren, sobre todo al atardecer, cuando se encienden las luces de la ciudad al otro lado del agua.</p>
-        <img class="tokio-photo" src="img/tokio/yurikamome-rainbow-bridge.jpeg" alt="Rainbow Bridge (desde el Yurikamome o desde la bahía)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/yurikamome-rainbow-bridge.jpeg" alt="Rainbow Bridge (desde el Yurikamome o desde la bahía)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Siéntate delante, en la primera fila, y disfruta. Ojo: el pase de metro no te cubre esta línea; se paga con Suica o billete.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Yurikamome+Rainbow+Bridge+Odaiba+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2373,7 +2379,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Odaiba Marine Park y Estatua de la Libertad</div>
         <p class="spot-summary">El paseo junto a la playa artificial de la isla, con la ciudad al otro lado del agua, y la estatua de la Libertad con el puente y los rascacielos de fondo. Sí, hay una: esa foto te la tienes que hacer 📷 Paseo junto al agua, playa artificial para sentarte un rato y el atardecer frente al Rainbow Bridge, de los momentos bonitos del viaje.</p>
-        <img class="tokio-photo" src="img/tokio/odaiba-marine-park.jpeg" alt="Odaiba Marine Park (la Estatua de la Libertad con el puente de fondo)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/odaiba-marine-park.jpeg" alt="Odaiba Marine Park (la Estatua de la Libertad con el puente de fondo)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Espacio abierto, sin entrada. Ven a media tarde y quédate al atardecer, que es cuando Odaiba se pone bonita de verdad.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Odaiba+Marine+Park+Statue+of+Liberty+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2381,7 +2387,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Fuji TV y mirador Hachitama</div>
         <p class="spot-summary">El edificio imposible de Fuji TV con su esfera gigante, el icono arquitectónico de la isla. Sigue ahí, tal cual lo vas a ver en las fotos de todo el mundo. Puedes subir a su mirador Hachitama, dentro de la esfera, para ver la bahía desde arriba.</p>
-        <img class="tokio-photo" src="img/tokio/fuji-tv-hachitama.jpeg" alt="Edificio de Fuji TV (la esfera Hachitama)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/fuji-tv-hachitama.jpeg" alt="Edificio de Fuji TV (la esfera Hachitama)" loading="lazy"></span>
         <p>Es obra de Kenzo Tange, terminada en 1996, de sus últimos grandes proyectos. La esfera de la Hachitama, de 32 metros de diámetro, está suspendida dentro de la estructura como una bola en una jaula: es el mirador, y el edificio entero se pensó para que Odaiba tuviera un icono reconocible desde la bahía.</p>
         <p><strong>Cómo visitarlo:</strong> El mirador tiene entrada y horario propio, y suele cerrar los lunes: compruébalo antes de ir.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Fuji+TV+Building+Odaiba+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2390,7 +2396,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">DiverCity Tokyo Plaza</div>
         <p class="spot-summary">El centro comercial grande de Odaiba, abierto en 2012 como una «ciudad teatral»: siete plantas de tiendas, restaurantes y ocio en plena isla. Es tu parada para comer, descansar, refugiarte si el tiempo se tuerce o curiosear tiendas japonesas de souvenirs sin salir de la bahía.</p>
-        <img class="tokio-photo" src="img/tokio/divercity-odaiba.jpeg" alt="DiverCity Tokyo Plaza (la entrada o el interior)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/divercity-odaiba.jpeg" alt="DiverCity Tokyo Plaza (la entrada o el interior)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Entrada libre, como cualquier centro comercial, a unos cinco minutos a pie de la estación de Daiba del Yurikamome. Dentro tienes patio de comidas grande y, en la planta alta, ocio tipo bolera, karaoke y recreativos: encaja perfecto entre el paseo por la bahía y el atardecer.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=DiverCity+Tokyo+Plaza+Odaiba" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2401,7 +2407,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">teamLab Planets</div>
         <p class="spot-summary">El museo inmersivo donde caminas descalzo por agua, salas de espejos y jardines flotantes. Yo fui y te lo digo claro: en foto se queda corto, tienes que vivirlo. Salas donde el agua te llega hasta la rodilla, espejos infinitos y jardines que flotan. Dedícale hora y media o dos horas, sin correr.</p>
-        <img class="tokio-photo" src="img/tokio/teamlab-planets.jpeg" alt="TeamLab Planets (la tuya dentro, en Toyosu)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/teamlab-planets.jpeg" alt="TeamLab Planets (la tuya dentro, en Toyosu)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Reserva online con días de antelación, que se agota, y ve con pantalón que puedas remangar hasta la rodilla 💦 Lo tienes a unos minutos a pie de la estación de Shin-Toyosu del Yurikamome.</p>
         <a class="map-link" href="https://www.teamlab.art/e/planets/" target="_blank" rel="noopener">Comprar entradas en la web oficial →</a><br>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=teamLab+Planets+Toyosu+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2416,7 +2422,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Las calles de Ikebukuro</div>
         <p class="spot-summary">Las calles del barrio saliendo de la estación, con ambiente friki en versión más local y menos turística que Akihabara. Es un centro de gravedad del norte de Tokio que se recorre andando, sin un monumento concreto: el plan es la calle misma, sus carteles y su ambiente.</p>
-        <img class="tokio-photo" src="img/tokio/calles-ikebukuro.jpeg" alt="Las calles de Ikebukuro (el ambiente del barrio)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/calles-ikebukuro.jpeg" alt="Las calles de Ikebukuro (el ambiente del barrio)" loading="lazy"></span>
         <p><strong>Cómo visitarlo:</strong> Paseo abierto desde la estación de Ikebukuro. Combínalo con la llegada o la salida del tren y no te desvías: todo lo gordo del barrio está a unos minutos a pie.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ikebukuro+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
       </article>
@@ -2424,7 +2430,7 @@
       <article class="spot-entry spot-site">
         <div class="spot-name">Sunshine City</div>
         <p class="spot-summary">El complejo que preside Ikebukuro, con la torre Sunshine 60 como brújula visual del barrio. Dentro tienes de todo: centro comercial, un acuario en la azotea, planetario, parque temático interior y un mirador en la planta 60. Es una ciudad dentro de la ciudad, y se nota.</p>
-        <img class="tokio-photo" src="img/tokio/sunshine-city-ikebukuro.jpeg" alt="Sunshine City (la torre Sunshine 60)" loading="lazy">
+        <span class="foto-marca"><img class="tokio-photo" src="img/tokio/sunshine-city-ikebukuro.jpeg" alt="Sunshine City (la torre Sunshine 60)" loading="lazy"></span>
         <p>Abrió en 1978, y su torre Sunshine 60 fue en su momento el rascacielos más alto de Oriente. El complejo son cinco edificios con acuario, mirador, tiendas, restaurantes, hotel, museo y teatro, y recibe unos 30 millones de visitantes al año: casi nada.</p>
         <p><strong>Cómo visitarlo:</strong> Entrar a pasear por las tiendas es gratis; el acuario y el mirador de la planta 60 van con su propia entrada. Está a unos minutos andando de la estación de Ikebukuro, siguiendo la calle que lleva su nombre.</p>
         <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sunshine+City+Ikebukuro+Tokyo" target="_blank" rel="noopener">Ver en Google Maps →</a>
@@ -2462,7 +2468,7 @@
       </div>
       <p>Es la excursión estrella: vas a ver el monte Fuji reflejado en el lago Kawaguchi, con la pagoda Chureito para tu foto de postal. Esta sí la hice yo, y te aseguro que se te queda grabada.</p>
       <p>El Fuji es tímido: si te toca nublado, desaparece, y a primera hora de la mañana suele dejarse ver mejor. Y ojo con el plan: aquí no vale improvisar ni cambiar el día sobre la marcha, porque los trenes buenos se agotan. Mira bien la previsión antes de cerrar el día y reserva con antelación, que el Fuji no espera a nadie.</p>
-      <img class="tokio-photo" src="img/tokio/excursion-fuji.jpeg" alt="Fuji (tu foto, la buena)" loading="lazy">
+      <span class="foto-marca"><img class="tokio-photo" src="img/tokio/excursion-fuji.jpeg" alt="Fuji (tu foto, la buena)" loading="lazy"></span>
       <p>Para la pagoda Chureito, tu parada es <strong>Shimoyoshida</strong>: el Fuji Excursion va directo desde Shinjuku en unas 1 h 45, por 4.010 ¥ el trayecto, y desde la estación tienes unos 25 minutos andando hasta la pagoda, incluidos los 398 escalones de subida 🗻 Si tu plan es el lago, el mismo tren sigue hasta Kawaguchiko: unas 1 h 55 y 4.200 ¥ por trayecto.</p>
       <p>Hay cuatro trenes diarios regulares (y extras en temporada), todos con plaza reservada. La venta abre a las 10:00 hora de Japón un mes antes, y los horarios buenos vuelan, sobre todo en fin de semana y temporada alta: reserva ida y vuelta con antelación en cuanto sepas tu día. ¿Que el Fuji Excursion está agotado? Te queda ir vía Otsuki y cambiar al tren local de Fujikyu, o el bus, pero sin promesas: también se llenan.</p>
       <div class="warn-card"><div class="sticker-badge-sm" aria-hidden="true"><svg viewBox="0 0 110 92"><use href="#sticker-warn-svg"></use></svg></div><strong>Precaución:</strong> Te puedes quedar sin sitio: el Fuji Excursion se agota, sobre todo en fin de semana y temporada alta, y los buses a Kawaguchiko también se llenan. Reserva ida y vuelta con antelación o te quedas en Shinjuku mirando la pantalla de salidas 😬</div>
@@ -2602,10 +2608,10 @@
     <h3 id="konbini" class="zone-heading">Konbini y depachika</h3>
     <p>Te van a salvar más de una vez: las tiendas de conveniencia (7-Eleven, Lawson, FamilyMart) son parte del viaje, con onigiri, sándwiches de huevo legendarios, pollo frito de madrugada y postres que no te parecerán de gasolinera. Pruébalos sin vergüenza, que aquí todo el mundo lo hace 😋</p>
     <p>Y no te pierdas los <strong>depachika</strong>, las plantas de comida de los grandes almacenes: ahí tienes el paraíso para montarte un picnic o cenar en el hotel como un rey por poco dinero.</p>
-    <img class="tokio-photo" src="img/tokio/konbini.jpeg" alt="Konbini (tu botín de una noche, por ejemplo)" loading="lazy">
+    <span class="foto-marca"><img class="tokio-photo" src="img/tokio/konbini.jpeg" alt="Konbini (tu botín de una noche, por ejemplo)" loading="lazy"></span>
 
     <h3 id="restaurantes-javier" class="zone-heading">Mis sitios, para ti</h3>
-    <img class="tokio-photo" src="img/tokio/comer-tokio.jpeg" alt="Comiendo en Tokio (ramen, sushi, lo que sea)" loading="lazy">
+    <span class="foto-marca"><img class="tokio-photo" src="img/tokio/comer-tokio.jpeg" alt="Comiendo en Tokio (ramen, sushi, lo que sea)" loading="lazy"></span>
     <p>Aquí te dejo mi mapa de restaurantes de Tokio: 102 sitios que tengo guardados para comer por la ciudad. Ábrelo en el móvil y mira qué te pilla cerca según el barrio donde estés, que en Tokio se come bien en todas partes 🍜</p>
     <iframe class="map-frame" style="height:450px" title="Mapa de restaurantes de Tokio de Puroturisteo"
       src="https://www.google.com/maps/d/embed?mid=1IVaSft7OlxVziQ0vju5X_J3navAYmHI&amp;ehbc=2E312F"
